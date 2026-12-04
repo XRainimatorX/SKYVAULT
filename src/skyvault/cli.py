@@ -307,7 +307,7 @@ def virtual_test_command(args: argparse.Namespace) -> None:
         if path.suffix == ".json"
         else load_profile(args.profile)
     )
-    found = virtual_test(profile)
+    found = virtual_test(profile, cosim=args.cosim)
     judgement = found["final_judgement"]
     print(
         f"{profile['equipment_id']}"
@@ -465,6 +465,11 @@ def parser() -> argparse.ArgumentParser:
     virtual = commands.add_parser("virtual-test", help="screen an equipment profile")
     virtual.add_argument("profile", help="a committed profile name or a .json file")
     virtual.add_argument("--out")
+    virtual.add_argument(
+        "--cosim",
+        action="store_true",
+        help="co-simulate the equipment's battery and heat (FMU) in the tactical runs",
+    )
     virtual.set_defaults(handler=virtual_test_command)
     accept = commands.add_parser("acceptance", help="run the v2.0 acceptance")
     accept.add_argument("--out")

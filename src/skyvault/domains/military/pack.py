@@ -29,10 +29,11 @@ class MilitaryPack:
     def upkeep(self, world: WorldState) -> list[Action]:
         """
         A rally for every living unit with suppression to shed or morale to
-        regain, in registry order.
+        regain, in registry order; then a cosim_step for every living unit
+        whose capabilities bind a co-simulated model (Phase 24).
         """
         start = int(military_rules(world)["morale"]["start"])
-        return [
+        rallies = [
             Action(
                 action_id=world.ids.action(),
                 actor_id=unit.entity_id,
@@ -45,6 +46,20 @@ class MilitaryPack:
             if int(unit.state.get("suppression", 0)) > 0
             or int(unit.state.get("morale", start)) < start
         ]
+        # Phase 24: every co-simulated unit's model steps once a tick
+        steps = [
+            Action(
+                action_id=world.ids.action(),
+                actor_id=unit.entity_id,
+                action_type="cosim_step",
+                target=ActionTarget(entity_id=unit.entity_id),
+                intent="cosimulate",
+                expected_effect="the bound model's outputs in the unit's state",
+            )
+            for unit in world.active_entities()
+            if isinstance(unit.capabilities.get("cosim"), dict)
+        ]
+        return rallies + steps
 
     def mission_outcome(
         self, package: dict[str, Any], scenario: dict[str, Any]

@@ -116,7 +116,11 @@ def path_cost(
 def exhausted(world: WorldState, unit: Any) -> bool:
     """
     Whether a unit has spent its endurance (capabilities.endurance_ticks,
-    Phase 16: the ticks its power lasts). Without it, never.
+    Phase 16: the ticks its power lasts), or its co-simulated model has run
+    out of power or overheated (state power_spent / overheated, Phase 24).
+    Without either, never.
     """
+    if unit.state.get("power_spent") or unit.state.get("overheated"):
+        return True  # a co-simulated model says so (Phase 24)
     limit = unit.capabilities.get("endurance_ticks")
     return limit is not None and world.tick > int(limit)

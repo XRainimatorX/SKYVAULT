@@ -35,6 +35,8 @@ dependencies = [
     "rq>=1.16",
     "redis>=5",
     "psycopg[binary]>=3.1",
+    # External engineering simulation (Phase 24): FMUs (FMI 2.0) run with FMPy.
+    "fmpy>=0.3.20",
 ]
 
 [project.scripts]
@@ -58,6 +60,8 @@ dev = [
     # FastAPI's TestClient and reading briefing PDFs in tests (Phase 17).
     "httpx",
     "pypdf",
+    # Rebuilding data/fmu/*.fmu from data/fmu/src (Phase 24); running them needs only fmpy.
+    "pythonfmu>=0.6",
 ]
 
 [tool.black]
@@ -67,6 +71,9 @@ target-version = ["py310"]
 [tool.ruff]
 line-length = 88
 target-version = "py310"
+# The FMU model sources are packed verbatim into the committed .fmu files
+# (Phase 24); reformatting one would need a rebuild with a new GUID.
+extend-exclude = ["data/fmu/src"]
 
 [tool.ruff.lint]
 select = ["E", "F", "W", "I", "UP", "B", "SIM"]
@@ -84,6 +91,11 @@ python_version = "3.10"
 files = ["src"]
 warn_unused_ignores = true
 warn_redundant_casts = true
+
+[[tool.mypy.overrides]]
+# FMPy ships no type information (Phase 24)
+module = ["fmpy", "fmpy.*"]
+ignore_missing_imports = true
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]

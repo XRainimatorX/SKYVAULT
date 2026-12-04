@@ -19,6 +19,7 @@ from skyvault.interface.api import run_submission
 from skyvault.interface.systems import to_request
 from skyvault.runtime.world import create_world
 from skyvault.scenario_loader import load_scenario
+from skyvault.virtualtest.external import StandInSimulator
 from skyvault.virtualtest.profile import load_profile, load_rules
 from skyvault.virtualtest.report import virtual_test_report
 from skyvault.virtualtest.run import virtual_test
@@ -244,7 +245,17 @@ def test_a_near_line_design_worth_building_is_sent_to_external_simulation():
     close["physical_parameters"]["energy_capacity"] = 1.2 * 4 * 1.05  # 5 % to spare
     result = virtual_test(close, tactical=False)
     assert result["final_judgement"]["status"] == "require_external_simulation"
-    assert result["require_external_simulation"]["adapter"]["status"] == "not_run"
+    # Phase 24: the EquipmentPower FMU answers the question physics-lite cannot:
+    # 90 % of 5.04 kWh at 1.2 kW lasts 3.78 h, short of the declared 4 h
+    adapter = result["require_external_simulation"]["adapter"]
+    assert adapter["status"] == "answered"
+    assert adapter["model"]["model"] == "EquipmentPower"
+    assert adapter["answers"]["energy"]["hours_powered"] == pytest.approx(
+        3.78, abs=0.02
+    )
+    assert adapter["answers"]["first_limit"] == "energy"
+    stand_in = virtual_test(close, tactical=False, simulator=StandInSimulator())
+    assert stand_in["require_external_simulation"]["adapter"]["status"] == "not_run"
 
 
 # ── the surrogate ────────────────────────────────────────────────────────────

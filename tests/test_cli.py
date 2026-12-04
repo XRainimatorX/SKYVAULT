@@ -150,6 +150,10 @@ def test_virtual_test_runs_here(capsys, tmp_path):
     out = tmp_path / "found.json"
     assert cli.main(["virtual-test", str(profile), "--out", str(out)]) == 0
     assert json.loads(out.read_text())["final_judgement"]["status"] == "continue"
+    cosim = tmp_path / "cosim.json"
+    assert cli.main(["virtual-test", str(profile), "--cosim", "--out", str(cosim)]) == 0
+    unit = json.loads(cosim.read_text())["tactical_usefulness"]["unit"]
+    assert unit["capabilities"]["cosim"]["fmu"] == "EquipmentPower"
 
 
 def test_acceptance_runs_here_and_writes_its_report(capsys, tmp_path):

@@ -13,7 +13,8 @@ says when they are needed. require_external_simulation is raised for:
 
 The adapter is a protocol (simulate(profile, questions)); the stand-in
 returns "not_run" with the questions it was asked. It never invents a
-result. FMI / FMU co-simulation is a later adapter behind the same call.
+result. Phase 24: fmu.FmuSimulator runs a real FMU behind the same call and
+is what virtual_test uses by default.
 """
 
 from typing import Any, Protocol
@@ -40,7 +41,7 @@ class StandInSimulator:
             "simulator": self.name,
             "status": "not_run",
             "questions": list(questions),
-            "note": "no external simulation adapter is attached (FMI / FMU later)",
+            "note": "no external simulation adapter is attached",
         }
 
 

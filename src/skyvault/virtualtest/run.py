@@ -13,6 +13,7 @@ from typing import Any
 from ..contracts import validate_equipment_profile, validate_equipment_test_result
 from .engineering import engineering_feasibility
 from .external import ExternalSimulator, external_simulation
+from .fmu import FmuSimulator
 from .physics import physical_possibility
 from .profile import load_rules, with_param
 from .solver import redesign_triggers
@@ -43,20 +44,28 @@ def virtual_test(
     surrogate: bool = False,
     simulator: ExternalSimulator | None = None,
     replace: str | None = None,
+    cosim: bool = False,
 ) -> dict[str, Any]:
-    """The equipment_test_result for profile (replace: the unit it stands in for)."""
+    """
+    The equipment_test_result for profile (replace: the unit it stands in for).
+
+    Phase 24: when a margin calls for external simulation the EquipmentPower
+    FMU answers it (fmu.FmuSimulator) unless another simulator is given;
+    cosim=True also co-simulates the equipment's battery and heat in the
+    tactical runs.
+    """
     profile = validate_equipment_profile(profile)
     rules = rules or load_rules()
     physics = physical_possibility(profile, rules)
     engineering = engineering_feasibility(profile, rules)
     usefulness = (
-        tactical_usefulness(profile, rules, scenarios, seeds, replace)
+        tactical_usefulness(profile, rules, scenarios, seeds, replace, cosim)
         if tactical
         else _not_tested(profile, rules)
     )
     explored = explore_equipment(profile, rules)
     triggers = redesign_triggers(profile, rules)
-    external = external_simulation(profile, rules, simulator)
+    external = external_simulation(profile, rules, simulator or FmuSimulator())
     from .judgement import final_judgement
 
     result: dict[str, Any] = {

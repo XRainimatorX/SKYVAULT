@@ -14,6 +14,7 @@ from ...actions import ActionContext, ActionHandler
 from ...actions.handlers import SupplyHandler, WaitHandler
 from ...actions.validation import ActionValidation
 from ...consequence import ChainReaction, Consequence, DirectEffect, EvaluationImpact
+from ...cosim import session_for
 from ...world_state import WorldState
 from .terrain import (
     allowed_terrain,
@@ -25,7 +26,7 @@ from .terrain import (
     terrain_name,
 )
 
-ACTION_TYPES = ("move", "attack", "supply", "wait", "rally")
+ACTION_TYPES = ("move", "attack", "supply", "wait", "rally", "cosim_step")
 
 
 def enemy_cells(world: WorldState, faction: str | None) -> set[Any]:
@@ -332,6 +333,61 @@ class RallyHandler:
         )
 
 
+class CoSimStepHandler:
+    """
+    cosim_step: the start-of-tick step of a unit's co-simulated model (Phase 24).
+
+    The unit's capabilities.cosim binds an FMU (cosim.session); the FMU
+    advances one tick under the load of the unit's last action and its bound
+    outputs are written to the unit's state. The FMU runs outside the world;
+    only this event brings its result in, so a replay rebuilds the state
+    without it.
+    """
+
+    action_type = "cosim_step"
+
+    def validate(
+        self, world: WorldState, action: Action, context: ActionContext
+    ) -> ActionValidation:
+        unit = world.get_entity(action.actor_id)
+        if not isinstance(unit.capabilities.get("cosim"), dict):
+            return ActionValidation.reject("No co-simulated model bound")
+        return ActionValidation.ok()
+
+    def resolve(
+        self, world: WorldState, action: Action, context: ActionContext
+    ) -> Consequence:
+        unit = world.get_entity(action.actor_id)
+        binding = unit.capabilities["cosim"]
+        step = session_for(world).step(
+            unit.entity_id, binding, unit.state.get("last_action")
+        )
+        after = dict(step["outputs"])
+        before = {key: unit.state.get(key) for key in after}
+        return Consequence(
+            action_id=action.action_id,
+            accepted=True,
+            reason="Co-simulation step",
+            effects=[
+                DirectEffect(
+                    group="entity",
+                    event_type="ENTITY_STATE_CHANGED",
+                    entity_id=unit.entity_id,
+                    changes={"state": after},
+                    target_entity_id=unit.entity_id,
+                    affected_entities=[unit.entity_id],
+                    data={
+                        "changes": {key: [before[key], after[key]] for key in after},
+                        "reason": "co-simulation",
+                        "fmu": str(binding["fmu"]),
+                        "input": {step["input"]: step["load"]},
+                    },
+                    tags=["cosimulation", "fmu"],
+                )
+            ],
+        )
+
+
 def military_handlers() -> dict[str, ActionHandler]:
     """The pack's handlers by action type; supply and wait are the core's."""
     return {
@@ -340,4 +396,5 @@ def military_handlers() -> dict[str, ActionHandler]:
         "supply": SupplyHandler(),
         "wait": WaitHandler(),
         "rally": RallyHandler(),
+        "cosim_step": CoSimStepHandler(),
     }

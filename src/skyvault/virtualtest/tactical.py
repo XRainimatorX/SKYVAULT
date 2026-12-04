@@ -73,8 +73,16 @@ def unit_changes(
     rules: dict[str, Any],
     unit: dict[str, Any],
     max_ticks: int,
+    cosim: bool = False,
 ) -> dict[str, Any]:
-    """{name, capabilities, state}: the replaced unit as the equipment."""
+    """
+    {name, capabilities, state}: the replaced unit as the equipment.
+
+    cosim=True (Phase 24) binds the EquipmentPower FMU instead of a fixed
+    endurance_ticks: the battery and heat are stepped every tick under the
+    load of what the unit did (cosim_binding), so a unit that moves a lot
+    runs out sooner than one that waits.
+    """
     tactical = rules["tactical"]
     envelope = rules["categories"].get(profile["category"], {})
     capabilities = copy.deepcopy(unit["capabilities"])
@@ -98,7 +106,10 @@ def unit_changes(
         capabilities["accuracy"] = round(aim, 4)
     capabilities["terrain_access"] = accessible_terrain(profile, rules)
     hours_left = effective_endurance(profile)
-    if hours_left is not None:
+    binding = cosim_binding(profile, rules) if cosim else None
+    if binding is not None:
+        capabilities["cosim"] = binding
+    elif hours_left is not None:
         capabilities["endurance_ticks"] = math.floor(
             hours_left * 60 / float(rules["tick_minutes"])
         )
@@ -109,6 +120,41 @@ def unit_changes(
         "capabilities": capabilities,
         "state": state,
     }
+
+
+def cosim_binding(profile: dict[str, Any], rules: dict[str, Any]) -> dict | None:
+    """
+    The capabilities.cosim binding of the equipment's FMU, or None when the
+    profile lacks what the FMU needs. Load by last action: a move draws the
+    full power_requirement, an attack COSIM_LOAD["attack"] of it, anything
+    else COSIM_LOAD["other"] (assumptions); one step is one military tick.
+    """
+    from .fmu import NEEDED, FmuSimulator
+
+    physical_parameters = profile.get("physical_parameters", {})
+    if any(physical_parameters.get(name) is None for name in NEEDED):
+        return None
+    power = float(physical_parameters["power_requirement"])
+    return {
+        "fmu": "EquipmentPower",
+        "parameters": FmuSimulator().parameters(physical_parameters),
+        "input": "power",
+        "load": {
+            "move": power,
+            "attack": round(power * COSIM_LOAD["attack"], 4),
+        },
+        "default_load": round(power * COSIM_LOAD["other"], 4),
+        "step_seconds": float(rules["tick_minutes"]) * 60,
+        "outputs": {
+            "state_of_charge": "energy_share",
+            "temperature": "temperature_c",
+            "depleted": "power_spent",
+            "overheated": "overheated",
+        },
+    }
+
+
+COSIM_LOAD = {"attack": 0.8, "other": 0.3}  # share of power_requirement (assumption)
 
 
 def _run(scenario: dict[str, Any], seed: int) -> dict[str, Any]:
@@ -162,6 +208,7 @@ def tactical_usefulness(
     scenarios: list[str] | None = None,
     seeds: list[int] | None = None,
     replace: str | None = None,
+    cosim: bool = False,
 ) -> dict[str, Any]:
     """{score, useful_contexts, weak_contexts, logistics_burden, contexts, unit}."""
     tactical = rules["tactical"]
@@ -178,7 +225,7 @@ def tactical_usefulness(
             contexts.append({"scenario": name, "applicable": False})
             continue
         changes = unit_changes(
-            profile, rules, unit, int(scenario["runtime"]["max_ticks"])
+            profile, rules, unit, int(scenario["runtime"]["max_ticks"]), cosim
         )
         equipped = copy.deepcopy(scenario)
         target = next(
