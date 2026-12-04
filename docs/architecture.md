@@ -2095,3 +2095,28 @@ Failure exploration：`failure/taxonomy.py` 把 §14.2 每一列對到變量或�
 | 反制訊息 | `information.counter` | 移除 counter_share 的壓力 |
 
 敏感度（`domains/city/sensitivity.py`）：每個係數推到範圍兩端，四個參考城市與接管四方案各跑 3 個 seed。翻轉多數決結果或最佳方案是 high；治理分數移動 ≥ 0.05 是 medium。
+
+## 真實世界輸入（Phase 24）
+
+四個新套件都在 core 或其上：`history`、`geo`、`cosim` 是 core（rank 0），`validation` 要在 domain pack 裡重演歷史，排在 rank 2（`tests/layers.py`）。原始下載只進 `data/raw/`（忽略）；`scripts/data/` 抓取並用純函式抽取，commit 的是抽取後的小檔。
+
+| 套件 | 輸入 | 輸出 | 說明 |
+|---|---|---|---|
+| `history/` | `data/historical/<dataset>/`（records.csv、dataset.json、provenance.json） | `load(dataset)`、`provenance_source(dataset)` | `dataset_problems` 比對 sha256、欄位、筆數與 §11.3 溯源；`extract` 是從原始表到紀錄的純函式 |
+| `geo/` | Overpass JSON、Terrarium PNG | 地形 rows、district_network、`geo_reference` | `site.grid_spec` / `city_spec` 只讀 `data/geo/<site>/` 重建 spec，測試比對 commit 的檔 |
+| `cosim/` | `.fmu`（FMI 2.0 co-simulation） | `FmuModel.step`、每個 world 一個 `session_for(world)` | FMU 的狀態在世界之外；結果只以 event 進世界 |
+| `validation/` | `criteria.json`、`history`、domain pack | `run_case(case, split)`、`report.json` | 標準先登記；`tuning.calibrated_profiles` 只動 criteria 允許的參數 |
+
+co-simulation 的一個 tick：
+
+```text
+upkeep（軍事 pack）→ 每個綁了 capabilities.cosim 的單位一個 cosim_step
+CoSimStepHandler.resolve → session_for(world).step(unit, binding, last_action)
+  → FMU 以上一個動作的負載推進一個 tick → 綁定的輸出改名寫進 state
+apply_consequence → ENTITY_STATE_CHANGED（data.reason "co-simulation"、input、fmu）
+exhausted(unit)：state.power_spent 或 overheated → 不能 move / attack
+```
+
+virtual test 的外部仿真：`virtual_test` 預設用 `virtualtest.fmu.FmuSimulator`；它只回答 energy、heat，其餘列為 unanswered（answered / partially_answered / not_applicable / not_run）。
+
+驗收的 real_world 群組（`acceptance/real_world_checks.py`）：gis_space、historical_records、external_cosimulation、historical_validation。最後一條在 verdict 誠實、report 為最新時通過，與模型是否通過驗證無關。

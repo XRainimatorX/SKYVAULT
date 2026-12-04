@@ -172,6 +172,8 @@ Phase 19 再發現：**一層會改寫輸出的程式，會讓沒生效的設定
 
 Phase 20 再發現：**每加一個可設定的值，同時寫下它不能是什麼。** Phase 19 讓決定者可以設定，卻沒有規定 SKYVAULT 不能是決定者 —— 一份設定檔就能抹掉 Final Authority Boundary。現在它在契約層強制。另外：每個驗收檢查先看它失敗一次（一個寫死為通過的檢查只在反向驗證時被看見）；改寫程式碼不用字串切割（一個帶裝飾器的測試被刪掉過）。
 
+Phase 24 再發現：**模型和歷史的差距，先問是係數還是結構。** 軍事模型對 CDB90 的 24 組校準候選沒有一組讓訓練集轉正 —— 勝負幾乎只看兵力比，缺的是正面寬度、撤退決定、投入程度這些機制。另外：**標準要先登記再跑**（`data/validation/criteria.json` 早於任何結果 commit），改標準是新版本、舊結果保留；外部系統的「answered」也是判斷詞 —— FMU 只模擬電池與熱，被問到穩定性時要交回而不是說答了；**推送前收集整套測試**（兩個 `test_metrics.py` 撞名讓 CI 紅了一輪），並用乾淨 venv 只裝 `pip install -e .` 起一次服務（opentelemetry-api 1.46 讓每個請求回 500，本機舊 venv 看不到）。長時間的全套測試放在 `git worktree` 裡跑。
+
 **reference run 被釘住了。** `tests/fixtures/reference_trace.json` 記錄 97 筆 event 的 (time, type, actor, target, data) 與整包去 uuid 後的雜湊。模擬行為有任何變化，`test_reference_run_matches_the_committed_trace` 就紅。刻意改變時用 `python3 tests/reference_trace.py > tests/fixtures/reference_trace.json` 重新產生，並在完成報告記錄新舊數字。
 
 ---
@@ -238,6 +240,15 @@ Phase 20 再發現：**每加一個可設定的值，同時寫下它不能是什
 | 契約的 docstring | 會被寫進 JSON Schema 的 `description`。改了要重跑 `scripts/dev/export_schemas.py`，否則漂移測試失敗 |
 | `tests/` 與 `scripts/dev/` 的 `sys.path` 區塊 | 這是刻意的，`pyproject.toml` 已為它豁免 E402 |
 | 會被存進 store 的輸出 | store 以 sort_keys 存 JSON；依 dict 順序輸出的東西（報告、清單）讀回後順序會變。測試要經過一次存取往返 |
+| `data/historical/` | 每份資料的 records.csv 有 sha256 記在 dataset.json；`history.load` 拒絕不符的資料夾。改抽取要重跑 `scripts/data/extract_historical.py`（原始檔在 `data/raw/`，用 fetch 腳本重抓） |
+| `data/raw/` | 不進版本控制（已 gitignore）；`scripts/data/fetch_historical.py`、`fetch_gis.py` 重抓。www.eia.gov 擋自動化請求 —— 不要繞過，OE-417 取自 Zenodo |
+| criteria.json | 驗證標準先登記；改了要升版本、在 ADR 寫理由。`data/validation/report.json` 由 `scripts/dev/run_validation.py` 重產（約 10 分鐘），acceptance 會當場重跑城市測試集與五場戰役比對 |
+| 校準 ≠ 採用 | `data/validation/calibration.json` 記訓練集選了什麼；只有測試集全過才改 pack / rules。沒過就標 not_validated，城市登記檔的 `historical_validation` 必須和 report 一致 |
+| FMU | `data/fmu/*.fmu` 是 commit 的二進位，執行只要 fmpy；改模型改 `data/fmu/src/` 再 `scripts/dev/build_fmus.py`（每次重建 GUID 與 sha256 都變）。`data/fmu/src` 排除在 ruff 外 —— FMU 內嵌原始碼，有測試比對 |
+| co-simulation | 單位 `capabilities.cosim` 綁 FMU；軍事 upkeep 每 tick 一個 `cosim_step`。FMU 狀態在 world 之外（`cosim.session_for`，以 id(world) 為鍵），只經 event 進世界；persistent world 從 checkpoint 恢復後不能接著推進 FMU |
+| geo_reference | 選填；沒有它的世界逐位元不變。格子要 cell_size_m，網路的 node_coordinates 只能放已知節點 |
+| 真實地點 | `data/geo/sites.json` 描述範圍與來源；`scripts/data/build_geo.py` 從 `data/geo/<site>/` 重寫 spec 與世界檔，測試比對。New Orleans 放在 `data/domains/city/geo/`，不在參考城市（否則 Phase 23 的敏感度報告會過期） |
+| 測試模組名稱 | tests/ 沒有 `__init__.py`，同名的 `test_*.py` 會讓整套收集停下 |
 | UI 路由的 404 | 只有 `NoSuchRun` 是 404；其他例外是 500。不要用 LookupError（KeyError 是它的子類） |
 
 ---
@@ -276,7 +287,7 @@ git diff                                           # 註解掉的除錯碼、死
 4. 先 commit fixture，再寫程式
 ```
 
-**單一工作者時，一個 phase 只開一份 issue**，Frozen Shape / Frozen Interface 寫在它的第 6 節，不拆 section、不另開共同基準 issue。範例：[#17](https://github.com/XRainimatorX/SKYVAULT/issues/17)（Phase 1，19 條）、[#19](https://github.com/XRainimatorX/SKYVAULT/issues/19)（Phase 2，17 條）、[#20](https://github.com/XRainimatorX/SKYVAULT/issues/20)（Phase 3，18 條）、[#21](https://github.com/XRainimatorX/SKYVAULT/issues/21)（Phase 7，19 條）、[#22](https://github.com/XRainimatorX/SKYVAULT/issues/22)（Phase 8，18 條）、[#23](https://github.com/XRainimatorX/SKYVAULT/issues/23)（Phase 9，17 條）、[#24](https://github.com/XRainimatorX/SKYVAULT/issues/24)（Phase 10，18 條）、[#25](https://github.com/XRainimatorX/SKYVAULT/issues/25)（Phase 17，17 條）、[#26](https://github.com/XRainimatorX/SKYVAULT/issues/26)（Phase 13，18 條）、[#27](https://github.com/XRainimatorX/SKYVAULT/issues/27)（Phase 18，18 條）、[#28](https://github.com/XRainimatorX/SKYVAULT/issues/28)（Phase 5，16 條）、[#29](https://github.com/XRainimatorX/SKYVAULT/issues/29)（Phase 6，17 條）、[#30](https://github.com/XRainimatorX/SKYVAULT/issues/30)（Phase 11，19 條）、[#31](https://github.com/XRainimatorX/SKYVAULT/issues/31)（Phase 12，17 條）、[#32](https://github.com/XRainimatorX/SKYVAULT/issues/32)（Phase 14，16 條）、[#33](https://github.com/XRainimatorX/SKYVAULT/issues/33)（Phase 15，16 條）、[#34](https://github.com/XRainimatorX/SKYVAULT/issues/34)（Phase 16，16 條）、[#35](https://github.com/XRainimatorX/SKYVAULT/issues/35)（Phase 19，16 條）、[#36](https://github.com/XRainimatorX/SKYVAULT/issues/36)（Phase 20，16 條）、[#37](https://github.com/XRainimatorX/SKYVAULT/issues/37)（Phase 21，14 條）、[#38](https://github.com/XRainimatorX/SKYVAULT/issues/38)（Phase 22，16 條）、[#39](https://github.com/XRainimatorX/SKYVAULT/issues/39)（Phase 23，10 條）。
+**單一工作者時，一個 phase 只開一份 issue**，Frozen Shape / Frozen Interface 寫在它的第 6 節，不拆 section、不另開共同基準 issue。範例：[#17](https://github.com/XRainimatorX/SKYVAULT/issues/17)（Phase 1，19 條）、[#19](https://github.com/XRainimatorX/SKYVAULT/issues/19)（Phase 2，17 條）、[#20](https://github.com/XRainimatorX/SKYVAULT/issues/20)（Phase 3，18 條）、[#21](https://github.com/XRainimatorX/SKYVAULT/issues/21)（Phase 7，19 條）、[#22](https://github.com/XRainimatorX/SKYVAULT/issues/22)（Phase 8，18 條）、[#23](https://github.com/XRainimatorX/SKYVAULT/issues/23)（Phase 9，17 條）、[#24](https://github.com/XRainimatorX/SKYVAULT/issues/24)（Phase 10，18 條）、[#25](https://github.com/XRainimatorX/SKYVAULT/issues/25)（Phase 17，17 條）、[#26](https://github.com/XRainimatorX/SKYVAULT/issues/26)（Phase 13，18 條）、[#27](https://github.com/XRainimatorX/SKYVAULT/issues/27)（Phase 18，18 條）、[#28](https://github.com/XRainimatorX/SKYVAULT/issues/28)（Phase 5，16 條）、[#29](https://github.com/XRainimatorX/SKYVAULT/issues/29)（Phase 6，17 條）、[#30](https://github.com/XRainimatorX/SKYVAULT/issues/30)（Phase 11，19 條）、[#31](https://github.com/XRainimatorX/SKYVAULT/issues/31)（Phase 12，17 條）、[#32](https://github.com/XRainimatorX/SKYVAULT/issues/32)（Phase 14，16 條）、[#33](https://github.com/XRainimatorX/SKYVAULT/issues/33)（Phase 15，16 條）、[#34](https://github.com/XRainimatorX/SKYVAULT/issues/34)（Phase 16，16 條）、[#35](https://github.com/XRainimatorX/SKYVAULT/issues/35)（Phase 19，16 條）、[#36](https://github.com/XRainimatorX/SKYVAULT/issues/36)（Phase 20，16 條）、[#37](https://github.com/XRainimatorX/SKYVAULT/issues/37)（Phase 21，14 條）、[#38](https://github.com/XRainimatorX/SKYVAULT/issues/38)（Phase 22，16 條）、[#39](https://github.com/XRainimatorX/SKYVAULT/issues/39)（Phase 23，10 條）、[#40](https://github.com/XRainimatorX/SKYVAULT/issues/40)（Phase 24，16 條）。
 
 設計依賴現有系統的行為時，**開設前先量**，把數字寫進 issue 第 1 節（Phase 9 回顧改法 4）。
 
@@ -318,15 +329,18 @@ GitHub Wiki            Phase 0 原稿的存檔，不再更新
 
 ## 9. 下一步
 
-**roadmap 的二十一個 Phase 與之後的 Phase 21、22、23 已完成**（Phase 0–23）。Phase 22 起，**SKYVAULT 2.0 以兩份創始文件驗收**：`skyvault acceptance` 逐條檢查《Long-Term Framework & Formal Spec》（§0 九條、§2–§18 契約逐欄、§21 Phase A–J）與《SKYVAULT Definition》（Ⅰ–Ⅸ），開發計劃的 15 / 14 / 6 / 5 作為回歸（目前 ACCEPTED，output/v2/acceptance.md）—— 之後任何變更都應該讓它保持 ACCEPTED（CI 的 Full v2 acceptance 與 SKYVAULT on its own 步驟會擋）。
+**roadmap 的二十一個 Phase 與之後的 Phase 21–24 已完成**（Phase 0–24）。Phase 22 起，**SKYVAULT 2.0 以兩份創始文件驗收**：`skyvault acceptance` 逐條檢查《Long-Term Framework & Formal Spec》（§0 九條、§2–§18 契約逐欄、§21 Phase A–J）與《SKYVAULT Definition》（Ⅰ–Ⅸ），開發計劃的 15 / 14 / 6 / 5 作為回歸（目前 ACCEPTED，output/v2/acceptance.md）—— 之後任何變更都應該讓它保持 ACCEPTED（CI 的 Full v2 acceptance 與 SKYVAULT on its own 步驟會擋）。
 
 兩份創始文件的原文不在 repo（使用者的決定）；它們對系統的要求以可執行的形式存在：`data/v2/spec_acceptance.json`（每條附章節）、`src/skyvault/acceptance/spec_fields.py`（原文範例的欄位）、`failure/taxonomy.py`（§14.2）、`virtualtest/conditions.py`（Definition Ⅶ）、`interface/systems.py` 的 `RETURNS`（§9.2）。改契約前先看這幾個檔。
 
-**下一步（2026-12-04 使用者定的順序）見 [`plan/next_phases.md`](plan/next_phases.md)：真實世界輸入 + 歷史資料 → 重寫路線圖 → 資料產生器 → 世界生成（開始前先問使用者）。**
+**下一步（2026-12-04 使用者定的順序）見 [`plan/next_phases.md`](plan/next_phases.md)：真實世界輸入 + 歷史資料（Phase 24，已完成）→ 重寫路線圖 → 資料產生器 → 世界生成（開始前先問使用者）。**
 
 之後的變更先讀：
 
 ```text
+docs/phases/phase24_real_world_input.md   GIS、FMU、五份歷史資料、驗證結果（兩個 not validated）
+docs/decisions/026_real_world_input.md    geo_reference、co-simulation、criteria 與校準規則、real_world 驗收
+docs/postmortems/phase24.md               回顧：差距在結構；推送前收集整套、乾淨 venv
 docs/phases/phase23_evidence_anchored.md  城市係數的來源、行為改變（舊 → 新）、敏感度分析
 docs/decisions/025_evidence_anchored_coefficients.md  登記檔、可信度三級、錨點、產能、敏感度的判定
 docs/phases/phase22_spec_grounded.md      第 4 節（這一輪發現的問題）與第 6 節（已知限制）

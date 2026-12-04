@@ -52,6 +52,8 @@ scenario → world state → actor policy → action → validation
 
 城市模型的係數說得出來源（Phase 23）：信息環境、災害、重建的 29 個係數記在 `data/domains/city/calibration.json`，每個附值、單位、可信度（anchored / derived / assumed）、研究結果與來源、換算方法。有研究依據的照研究調整（變電站修一天、戰後產能依 Katrina 的速度重建、洪水斷電、淹水 60% 才封路、反制訊息移除 14% 的壓力、停電只在夜間影響治安）；每個城市 scenario 把它們帶進 assumption_registry 與 data_provenance。敏感度分析把每個係數推到範圍兩端，找出會翻轉結論的係數：`skyvault calibration` 印出結果與該先找資料的項目。
 
+世界可以站在真實的資料上（Phase 24）：`skyvault.geo` 把 OpenStreetMap 與地形高程變成世界的空間，`space_model.geo_reference` 記下它在地球上的位置與來源 —— `military_gettysburg_001` 是 Gettysburg 戰場 1.8 × 1.2 km 的真實地形，`geo_new_orleans_001` 是 New Orleans 的 16 個區、變電站與道路，加上 NOAA 記錄的 Ida 風暴潮。外部工程仿真是真的：一個 FMI 2.0 的 FMU（電池與熱容，FMPy 執行）回答 virtual test 交出的能量與熱的問題，也可以隨世界每個 tick 共同模擬、結果以 event 寫回。五份歷史資料（CDB90 戰役、UCDP 衝突、FEMA 災害宣告、NOAA 風暴、OE-417 停電）各帶 §11.3 溯源；模型拿去對照歷史，誤差標準先登記再跑：軍事對 CDB90、城市停電對 OE-417 —— 兩者目前都 **not validated**，差距與原因寫在 `skyvault validate` 與 ADR 026。
+
 世界本身由 World Contract 建立（`src/skyvault/runtime/`）：grid / graph / network 三種空間、tick / phase / event-driven 三種時間、實體登記、資源帳，任一時刻的世界都能只靠 event memory 還原。scenario 必須說明誰做決定：`runtime.policy` 指名一個 policy，或它的 domain pack 帶預設 policy —— 都沒有就被拒絕，SKYVAULT 不替它挑一個。系統的基線是 `military_urban_001` v0.2。
 
 actor 的每個 action 都走同一條路（`src/skyvault/actions/`）：驗證 → 結算出 Consequence → 套用，每個改動一筆帶 action id 的 event。十種 action type（move、attack、observe、wait、repair、supply、deploy、withdraw、scan、communicate），軍事線使用其中五種。
@@ -129,8 +131,10 @@ skyvault status
 
 ```bash
 skyvault virtual-test pax_test_001                # 一份裝備 profile 的三重篩查與判斷
-skyvault acceptance                               # Formal Spec 9 / 19 / 10 + Definition 12，回歸 15 / 14 / 6 / 5 → ACCEPTED
+skyvault acceptance                               # Formal Spec 9 / 19 / 10 + Definition 12 + real-world 4，回歸 15 / 14 / 6 / 5 → ACCEPTED
 skyvault calibration                              # 城市係數的值、可信度、重要度；--sweep 重跑敏感度分析
+skyvault validate                                 # 模型對歷史的誤差與判定（Phase 24）
+skyvault virtual-test pax_test_001 --cosim        # 戰術 run 裡以 FMU 共同模擬電池與熱
 ```
 
 部署自己的 scenario、batch 與 policy 不需要改 SKYVAULT：`SKYVAULT_SCENARIO_PATH`、`SKYVAULT_BATCH_PATH` 加資料夾（排在 `data/` 之後），`SKYVAULT_POLICY_MODULES` 加 policy 模組。用 Redis 與 PostgreSQL：`skyvault serve --queue rq --redis … --store postgresql://…` 加上 `skyvault worker`；或 `docker compose up --build`。
@@ -217,6 +221,10 @@ src/skyvault/       SKYVAULT 本身
   domains/airspace/ 第三個 domain pack：空域、機率偵測、航跡、攔截、HADES / SKYFOX / AEROGRID
   virtualtest/      裝備的三重篩查：physics-lite、工程、戰術、壓力、solver、surrogate、外部仿真、判斷
   editions/         一顆核心兩個版本：manifest、redact、edition 服務、六個產品、反哺
+  history/          歷史資料：讀取、驗證溯源、從原始檔抽取的純函式（Phase 24）
+  geo/              GIS：OpenStreetMap、Terrarium 高程 → 格子地形與 district network（Phase 24）
+  cosim/            FMI / FMU：FMPy 執行 FMU、隨世界 tick 共同模擬（Phase 24）
+  validation/       模型對歷史：先登記的標準、訓練 / 測試分割、判定（Phase 24）
   acceptance/       2.0 的驗收：Formal Spec §0、§2–§18、§21 與 Definition 逐條，Phase 20 的檢查作為回歸
   boundary.py       Final Authority Boundary：role、may、may not
   training/         訓練資料：transition、anti-gaming 標籤與過濾、分支評估、registry、RAG index
@@ -226,6 +234,7 @@ src/skyvault/       SKYVAULT 本身
   interface/        外部系統：九個 adapter、conflict 的分支與決定、authority handoff、外部 API
 ui/                 網頁介面（Next.js、ECharts）
   schemas/          由契約產生的 JSON Schema
+scripts/data/       下載原始資料到 data/raw/（不進版本控制）並抽取（Phase 24）
 scripts/dev/        開發用腳本：重產 output/、建 domain scenario、匯出 schema（SKYVAULT 運作時不用）
 data/scenarios/     scenario 輸入，每個 scenario 一個資料夾、每個版本一個檔
 data/evaluation_profiles/   評估 profile（balanced、tactical）
@@ -235,6 +244,10 @@ data/virtualtest/   virtual test 的規則與四份裝備 profile
 data/editions/      版本（internal、commercial）與產品目錄
 data/v2/            完整 v2.0 的驗收清單
 data/training/      訓練資料要匯出哪些 run
+data/historical/    五份歷史資料：抽取後的紀錄、dataset.json、§11.3 provenance
+data/geo/           真實地點：範圍、來源、抽取後的 OSM 地物與每格高程
+data/fmu/           FMU 與它的原始碼（pythonfmu）
+data/validation/    驗證標準（criteria.json，先登記）、校準搜尋、最近一次的結果
 data/observers/     五個系統的 observer profile
 data/service/       world service 的 governance 政策
 examples/           外部 policy 範例（TAC ANGEL 的介面）
@@ -251,6 +264,9 @@ docs/               文件
 
 | 項目 | 影響 | 留待 |
 |---|---|---|
+| 軍事與城市模型對歷史 not validated | CDB90 測試集：勝負 skill −0.70、交換比趨勢 −0.86（歷史 +0.14）；OE-417：停電中位數 72 h（歷史 24 h）。校準救不了，缺的是機制（ADR 026） | 路線圖的模型工作 |
+| 真實城市的人口、治安、兵力是假設 | New Orleans 只有空間、變電站、醫院、道路、洪水來自資料；變電站服務哪區取最近 | 有資料時 |
+| FMU 只模擬電池與熱 | 穩定、關節負載沒有外部仿真；co-simulation 的 FMU 狀態不在 world service 的 checkpoint 裡 | 需要時 |
 | 城市係數多數仍是假設 | 29 個裡 1 anchored、5 derived、23 assumed（`skyvault calibration`）；來源只讀了搜尋摘要；會翻轉結論的 `recovery.administer`、`order.dark` 都是 assumed；醫療在城市模型裡不會自行恢復 | 有真實資料時，先找這兩個 |
 | 三角包與驗收裡的 STARTX / TAC ANGEL 是替身 | `acceptance/standins.py` 的固定規則；真正的系統以 NEXUS mission 或各自的提交接入 | 真正的系統出現時 |
 | 契約逐欄的驗收比的是欄位名稱 | 欄位的值域與巢狀位置由各契約的測試把關 | — |
@@ -260,8 +276,8 @@ docs/               文件
 | 衝突偵測只看命令本身與開場存量 | 不知道執行到那個 tick 時的世界；對 tick 1 的命令沒有差別 | 需要時 |
 | 衝突時分支從 tick 0 重跑 | engine 不能序列化；每個分支 5 次 | engine 可序列化時 |
 | 商業版的 redact 是字串層級 | 新增內部名稱要加進 data/editions/commercial.json；CI 掃描外洩 | 需要時 |
-| 裝備篩查的係數是假設 | physics-lite 門檻、一個軍事 tick = 10 分鐘、hp 係數代表防護；FMI / FMU 尚未接上 | 有真實資料時 |
-| 城市不是真實城市 | 研究來自 Katrina、德國洪水、開普敦等不同事件；一步 = 6 小時的換算是假設；沒有 GIS | 有真實資料時 |
+| 裝備篩查的係數是假設 | physics-lite 門檻、一個軍事 tick = 10 分鐘、hp 係數代表防護；FMU 的熱容與可用電量也是假設 | 有真實資料時 |
+| 參考城市不是真實城市 | 研究來自 Katrina、德國洪水、開普敦等不同事件；一步 = 6 小時的換算是假設；真實地圖只有 geo_new_orleans_001 | 有真實資料時 |
 | 空域只有 2D、兩種高度，威脅只會直線飛 | 沒有閃避、改目標；HADES 不能指定攔截器、AEROGRID 不能新增感測器 | 計劃寫 3D later |
 | briefing 不敘述城市的狀態變化 | 「What happened」只數行動；NEXUS 拿 domain_outcome，人讀 output/city/city_report.md | 需要時 |
 | 軍事 baseline policy 用自己的感測 | 每個單位自己看；觀測層是整個陣營共享；沒有視線 | 需要時 |
@@ -287,7 +303,7 @@ docs/               文件
 | 單一 run 的 comparison 恆為空 | 單一 run 沒有比較對象；batch 的 branch_comparison 依平均分數填 | — |
 | 快照只存在記憶體 | 程序結束就沒了；可由 event memory 重建 | 文件寫明 SQLite / PostgreSQL later |
 
-完整清單見 [`docs/phases/phase22_spec_grounded.md`](docs/phases/phase22_spec_grounded.md) 與先前各 Phase 的完成報告。
+完整清單見 [`docs/phases/phase24_real_world_input.md`](docs/phases/phase24_real_world_input.md)、[`docs/phases/phase22_spec_grounded.md`](docs/phases/phase22_spec_grounded.md) 與先前各 Phase 的完成報告。
 
 ---
 
