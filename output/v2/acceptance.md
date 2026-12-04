@@ -1,6 +1,6 @@
 # SKYVAULT 2.0 acceptance
 
-**ACCEPTED** against the Formal Spec and the SKYVAULT Definition — 9/9 Formal Spec §0, 19/19 contracts §2–§18, 10/10 §21 phases, 12/12 Definition, 4/4 real-world input
+**ACCEPTED** against the Formal Spec and the SKYVAULT Definition — 9/9 Formal Spec §0, 19/19 contracts §2–§18, 10/10 §21 phases, 12/12 Definition, 4/4 real-world input, 1/1 data generator
 
 Regression (Phase 20): 15/15 acceptance criteria, 14/14 must-haves, 6/6 things SKYVAULT may do, 5/5 things it may not do (refused)
 
@@ -86,6 +86,12 @@ Every line below ran now, on one SKYVAULT service: the regression first, then th
 | ✅ | Formal Spec §3.2 / §11.3 | 歷史記錄作為資料來源：五份真實資料集（CDB90、UCDP、FEMA、NOAA、OE-417），每份有授權、取得日期與 §11.3 溯源（historical_record） | datasets: {"cdb90": {"confidence": 0.6, "version": "commit 8d984f1a1ede0d8aed857b330621773ce6dade20"}, "ucdp_ged": {"confidence": 0.8, "version": "26.1"}, "fema_declarations": {"confidence": 0.9, "version": "v2, retrieved 2026-12-04"}, "noaa_storm_events": {"confidence": 0.8, "version": "d2021_c20261119"}, "oe417": {"confidence": 0.7, "version": "Zenodo 15507759 (2025-05-25)"}}; problems: {} |
 | ✅ | Formal Spec §20 D | 外部工程仿真接入：一個 FMU（FMI 2.0）隨世界 tick 共同模擬，結果以 event 寫回，可由 event memory 重建、可重現 | fmu: EquipmentPower; steps: 20; power_spent_at_tick: 6; rebuilt_from_events: true; reproduced: true |
 | ✅ | Formal Spec §11.3 | 用歷史事件驗證模型：先登記的誤差標準、訓練 / 測試分割；未達標準的模型如實標為 not validated | cases: {"military_cdb90": {"verdict": "not_validated", "calibration_adopted": false, "metrics": {"outcome_skill": {"value": -0.69966, "standard": ">= 0.0"}, "exchange_skill": {"value": -0.320655, "standard": ">= 0.0"}, "exchange_trend": {"value": -0.858198, "standard": "same sign and /model - historical/ <= 0.3"}}}, "city_outage_duration": {"verdict": "not_validated", "calibration_adopted": false, "metrics": {"median_in_iqr": {"value": 72.0, "standard": "q25 <= model median <= q75"}, "median_ratio": {"value": 1.559048, "standard": "<= 1.0 (within a factor of two)"}}}}; problems: [] |
+
+## Phase 25 — 資料產生器（Definition Ⅳ、Formal Spec §20 E / §20 B）
+
+| | source | check | evidence |
+|---|---|---|---|
+| ✅ | Definition Ⅳ / Formal Spec §20 E | 可重跑的戰術訓練場：學習者 reset / step 世界（Gymnasium 相容、逐位元重現），大量產生帶溯源與模型驗證狀態的 state-action-outcome 資料；刷分的 episode 進 rejected；基準學習者勝過隨機策略 | gymnasium_env_checker: passed; replayed_bit_for_bit: true; do_nothing_policy: {"rejected": 4}; model_validation: {"city_outage_duration": "not_validated", "military_cdb90": "not_validated"}; learner: {"test_mean": 0.1, "random_mean": -0.785967, "learned_beats_random": true, "rerun_first_five": [0.1, 0.1, 0.1, 0.1, 0.1]} |
 
 # Regression — the Phase 20 checks
 

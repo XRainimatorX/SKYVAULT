@@ -1128,6 +1128,37 @@
       }
     }
   ],
+  "data_generator": [
+    {
+      "id": "training_ground",
+      "source": "Definition Ⅳ / Formal Spec §20 E",
+      "title": "可重跑的戰術訓練場：學習者 reset / step 世界（Gymnasium 相容、逐位元重現），大量產生帶溯源與模型驗證狀態的 state-action-outcome 資料；刷分的 episode 進 rejected；基準學習者勝過隨機策略",
+      "passed": true,
+      "evidence": {
+        "gymnasium_env_checker": "passed",
+        "replayed_bit_for_bit": true,
+        "do_nothing_policy": {
+          "rejected": 4
+        },
+        "model_validation": {
+          "city_outage_duration": "not_validated",
+          "military_cdb90": "not_validated"
+        },
+        "learner": {
+          "test_mean": 0.1,
+          "random_mean": -0.785967,
+          "learned_beats_random": true,
+          "rerun_first_five": [
+            0.1,
+            0.1,
+            0.1,
+            0.1,
+            0.1
+          ]
+        }
+      }
+    }
+  ],
   "regression": {
     "acceptance": [
       {
@@ -1606,6 +1637,10 @@
     "real_world": {
       "passed": 4,
       "of": 4
+    },
+    "data_generator": {
+      "passed": 1,
+      "of": 1
     },
     "acceptance": {
       "passed": 15,
