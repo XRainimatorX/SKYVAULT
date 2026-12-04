@@ -8,13 +8,15 @@
     skyvault briefing latest --format pdf
     skyvault acceptance                     # the v2.0 acceptance, in this process
     skyvault validate                       # the models against history (Phase 24)
+    skyvault training-ground --out DIR      # episodes → a training dataset (Phase 25)
     skyvault calibration                    # where the city's coefficients come from
 
 Important:
 serve and worker start the service; every command after them talks to a
 running service over HTTP (--url, or SKYVAULT_URL; default
 http://127.0.0.1:8000), the way an outside system does. virtual-test,
-acceptance, validate and calibration compute in this process: they need no
+acceptance, validate, training-ground and calibration compute in this process:
+they need no
 service. Nothing here
 reads a development script or the tests' fixtures; a deployment adds its
 own scenarios, batches and policies through SKYVAULT_SCENARIO_PATH,
@@ -372,6 +374,48 @@ def validate(args: argparse.Namespace) -> None:
             )
 
 
+def training_ground(args: argparse.Namespace) -> None:
+    """
+    Play episodes on the training ground and write the dataset (Phase 25):
+    Parquet shards (clean / risky / rejected), episodes.parquet and
+    manifest.json in --out. --policy learned uses the committed CEM weights.
+    """
+    from .trainingground import load_generator
+    from .trainingground.produce import produce
+
+    policy: dict[str, Any] = {"kind": args.policy, "seed": args.seed}
+    if args.policy == "learned":
+        record = json.loads(
+            (REPO_ROOT / "data" / "trainingground" / "cem_junction.json").read_text(
+                encoding="utf-8"
+            )
+        )
+        policy = {
+            "kind": "linear",
+            "weights": record["weights"],
+            "source": "cem_junction",
+        }
+    manifest = produce(
+        load_generator(args.generator),
+        policy,
+        args.episodes,
+        Path(args.out),
+        args.workers,
+    )
+    print(
+        f"{manifest['episodes']} episodes, {manifest['transitions']} transitions"
+        f" → {args.out}"
+    )
+    print(
+        "buckets: "
+        + ", ".join(f"{k} {v}" for k, v in manifest["distribution"]["bucket"].items())
+    )
+    print(
+        "model validation: "
+        + ", ".join(f"{k} {v}" for k, v in manifest["model_validation"].items())
+    )
+
+
 def calibration(args: argparse.Namespace) -> None:
     """
     The city's coefficients: value, confidence and criticality (Phase 23).
@@ -520,6 +564,18 @@ def parser() -> argparse.ArgumentParser:
     check.add_argument("--split", choices=("train", "test"), default="test")
     check.add_argument("--workers", type=int, default=1)
     check.set_defaults(handler=validate)
+    ground = commands.add_parser(
+        "training-ground", help="play episodes and write a training dataset (Phase 25)"
+    )
+    ground.add_argument("--generator", default="squad_skirmish")
+    ground.add_argument("--episodes", type=int, default=100)
+    ground.add_argument(
+        "--policy", choices=("random", "wait", "learned"), default="random"
+    )
+    ground.add_argument("--seed", type=int, default=0)
+    ground.add_argument("--workers", type=int, default=1)
+    ground.add_argument("--out", required=True)
+    ground.set_defaults(handler=training_ground)
     return top
 
 

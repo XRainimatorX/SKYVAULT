@@ -40,6 +40,8 @@ dependencies = [
     "psycopg[binary]>=3.1",
     # External engineering simulation (Phase 24): FMUs (FMI 2.0) run with FMPy.
     "fmpy>=0.3.20",
+    # The training ground's single-agent interface (Phase 25).
+    "gymnasium>=1.0",
 ]
 
 [project.scripts]

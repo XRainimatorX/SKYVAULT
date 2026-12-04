@@ -22,6 +22,8 @@ RANK = {
     "virtualtest": 2,
     # historical validation replays history in the domain packs (Phase 24)
     "validation": 2,
+    # the training ground runs the engine and the military pack (Phase 25)
+    "trainingground": 2,
     "interface": 3,
     "worldservice": 3,
     "editions": 4,
