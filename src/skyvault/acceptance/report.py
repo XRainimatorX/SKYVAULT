@@ -10,6 +10,10 @@ FOUNDING = (
     ("contracts", "Formal Spec §2 – §18 — 契約逐欄"),
     ("phases", "Formal Spec §21 — 長期版本框架的通過標準"),
     ("definition", "SKYVAULT Definition"),
+    (
+        "real_world",
+        "Phase 24 — 真實世界輸入（Formal Spec §20 C / §20 D / §3.2 / §11.3）",
+    ),
 )
 SECTIONS = (
     ("acceptance", "Final acceptance criteria"),
@@ -26,6 +30,7 @@ SHORT = {
     "contracts": "contracts §2–§18",
     "phases": "§21 phases",
     "definition": "Definition",
+    "real_world": "real-world input",
     "acceptance": "acceptance criteria",
     "must_have": "must-haves",
     "may": "things SKYVAULT may do",

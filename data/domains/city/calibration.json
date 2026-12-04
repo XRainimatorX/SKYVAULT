@@ -509,7 +509,12 @@
         4,
         12
       ],
-      "criticality": "medium"
+      "criticality": "medium",
+      "historical_validation": {
+        "case": "city_outage_duration",
+        "verdict": "not_validated",
+        "finding": "District dark time against OE-417 severe-weather outages of 50,000+ customers (2018-2023): model median 72 h, historical median 24 h (interquartile range 9-52 h). The best training fit (failure_ticks 1, median 54 h) still misses the test standards, so the value is kept (data/validation/report.json)."
+      }
     },
     {
       "coefficient": "repair.trip_ticks",

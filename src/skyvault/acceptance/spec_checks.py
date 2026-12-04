@@ -37,6 +37,7 @@ from ..reproducibility.versioning import compare_runs
 from ..scenario_loader import load_scenario
 from ..virtualtest.conditions import TEST_CONDITIONS
 from ..virtualtest.external import external_simulation
+from ..virtualtest.fmu import FmuSimulator
 from ..virtualtest.profile import load_profile, load_rules
 from ..virtualtest.run import virtual_test
 from ..worldservice.governance import load_governance
@@ -264,19 +265,41 @@ def star_guard_triple(s: Service, shared: dict[str, Any]) -> dict[str, Any]:
 
 
 def external_engineering(s: Service, shared: dict[str, Any]) -> dict[str, Any]:
+    # Phase 24: the questions go to a real FMU (FMI 2.0, run with FMPy)
+    profiles = {n: load_profile(n) for n in ("msx_test_001", "exo_test_001")}
+    # an EXO whose battery has 5 % to spare: a margin only a simulation can judge
+    near = copy.deepcopy(profiles["exo_test_001"])
+    near["physical_parameters"]["energy_capacity"] = 1.2 * 4 * 1.05
+    profiles["exo_near_line"] = near
     found = {
-        name: external_simulation(load_profile(name), load_rules())
-        for name in ("msx_test_001", "exo_test_001", "pax_test_001")
+        name: external_simulation(profile, load_rules(), FmuSimulator())
+        for name, profile in profiles.items()
     }
     required = {k: v["required"] for k, v in found.items()}
     handed = {k: v["adapter"] for k, v in found.items() if v["required"]}
+    # every question the FMU covers is answered by it; the rest come back
+    # unanswered rather than guessed
+    answered = {
+        k: (
+            a.get("status") in ("answered", "partially_answered")
+            and a["model"]["fmi_version"] == "2.0"
+        )
+        or (a.get("status") == "not_applicable" and bool(a["unanswered"]))
+        for k, a in handed.items()
+    }
     return {
-        "passed": any(required.values())
-        and all(a is not None and a["status"] == "not_run" for a in handed.values()),
+        "passed": any(a.get("status") == "answered" for a in handed.values())
+        and all(answered.values()),
         "evidence": {
             "require_external_simulation": required,
             "reasons": {k: v["reasons"][:2] for k, v in found.items() if v["required"]},
             "adapter": {k: a["status"] for k, a in handed.items()},
+            "fmu": {
+                k: {"model": a["model"]["model"], "sha256": a["model"]["sha256"][:12],
+                    "first_limit": a["answers"]["first_limit"]}
+                for k, a in handed.items()
+                if a.get("status") in ("answered", "partially_answered")
+            },  # fmt: skip
         },
     }
 

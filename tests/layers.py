@@ -20,6 +20,8 @@ SRC = Path(__file__).resolve().parents[1] / "src" / "skyvault"
 RANK = {
     "domains": 1,
     "virtualtest": 2,
+    # historical validation replays history in the domain packs (Phase 24)
+    "validation": 2,
     "interface": 3,
     "worldservice": 3,
     "editions": 4,

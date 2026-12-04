@@ -1,5 +1,5 @@
 {
-  "description": "SKYVAULT 2.0 acceptance against its two founding documents (Phase 22): the Long-Term Framework & Formal Spec and the SKYVAULT Definition. Each criterion names the section it comes from; the Phase 20 checks run first as regression.",
+  "description": "SKYVAULT 2.0 acceptance against its two founding documents (Phase 22): the Long-Term Framework & Formal Spec and the SKYVAULT Definition. Each criterion names the section it comes from; the Phase 20 checks run first as regression. Phase 24 adds real_world (Formal Spec §20 C / §20 D / §3.2 / §11.3).",
   "formal_spec_0": [
     {
       "id": "world_engine",
@@ -29,7 +29,7 @@
     {
       "id": "external_engineering",
       "source": "Formal Spec §0",
-      "title": "不取代 CAD / CAE / FEA：需要時標記外部工程仿真並經 adapter 交出"
+      "title": "不取代 CAD / CAE / FEA：需要時標記外部工程仿真，經 adapter 交給真正的 FMU（FMI 2.0）回答"
     },
     {
       "id": "background_service",
@@ -256,6 +256,23 @@
       "id": "def_final",
       "source": "Definition Ⅸ",
       "title": "讓方案在進入現實前接受審判：決策先在世界裡失敗並找出必須修改之處"
+    }
+  ],
+  "real_world": [
+    {
+      "id": "historical_records",
+      "source": "Formal Spec §3.2 / §11.3",
+      "title": "歷史記錄作為資料來源：五份真實資料集（CDB90、UCDP、FEMA、NOAA、OE-417），每份有授權、取得日期與 §11.3 溯源（historical_record）"
+    },
+    {
+      "id": "external_cosimulation",
+      "source": "Formal Spec §20 D",
+      "title": "外部工程仿真接入：一個 FMU（FMI 2.0）隨世界 tick 共同模擬，結果以 event 寫回，可由 event memory 重建、可重現"
+    },
+    {
+      "id": "historical_validation",
+      "source": "Formal Spec §11.3",
+      "title": "用歷史事件驗證模型：先登記的誤差標準、訓練 / 測試分割；未達標準的模型如實標為 not validated"
     }
   ]
 }

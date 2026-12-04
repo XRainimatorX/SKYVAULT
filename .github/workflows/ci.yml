@@ -408,6 +408,8 @@ jobs:
           assert counts["contracts"] == {"passed": 19, "of": 19}, counts
           assert counts["phases"] == {"passed": 10, "of": 10}, counts
           assert counts["definition"] == {"passed": 12, "of": 12}, counts
+          # Phase 24: real-world input (Formal Spec §20 C / §20 D / §3.2 / §11.3)
+          assert counts["real_world"] == {"passed": 3, "of": 3}, counts
           # the Phase 20 checks, as regression
           assert counts["acceptance"] == {"passed": 15, "of": 15}, counts
           assert counts["may_not"] == {"passed": 5, "of": 5}, counts

@@ -7,13 +7,15 @@
     skyvault runs                           # what the UI can show
     skyvault briefing latest --format pdf
     skyvault acceptance                     # the v2.0 acceptance, in this process
+    skyvault validate                       # the models against history (Phase 24)
     skyvault calibration                    # where the city's coefficients come from
 
 Important:
 serve and worker start the service; every command after them talks to a
 running service over HTTP (--url, or SKYVAULT_URL; default
 http://127.0.0.1:8000), the way an outside system does. virtual-test,
-acceptance and calibration compute in this process: they need no service. Nothing here
+acceptance, validate and calibration compute in this process: they need no
+service. Nothing here
 reads a development script or the tests' fixtures; a deployment adds its
 own scenarios, batches and policies through SKYVAULT_SCENARIO_PATH,
 SKYVAULT_BATCH_PATH and SKYVAULT_POLICY_MODULES.
@@ -342,6 +344,34 @@ def acceptance(args: argparse.Namespace) -> None:
         raise Failed("the acceptance found a check that failed")
 
 
+def validate(args: argparse.Namespace) -> None:
+    """
+    The historical validation (Phase 24): each criteria case's verdict and
+    test metrics against their standards, from data/validation/report.json.
+    --case NAME --split train|test runs that case again here instead.
+    """
+    from .validation import load_criteria, load_report, run_case
+
+    criteria = load_criteria()
+    cases: dict[str, Any]
+    if args.case:
+        found = run_case(args.case, args.split, workers=args.workers)
+        found.pop("rows", None)
+        cases = {args.case: {"verdict": None, "test": found}}
+    else:
+        cases = load_report()["cases"]
+    print(f"historical validation v{criteria['version']}")
+    for name, case in cases.items():
+        verdict = case["verdict"] or ("passed" if case["test"]["passed"] else "failed")
+        print(f"{name}: {verdict}")
+        for metric, value in case["test"]["metrics"].items():
+            standard = criteria["cases"][name]["metrics"][metric]["standard"]
+            mark = "pass" if value["passed"] else "FAIL"
+            print(
+                f"  {metric:<16} {value['value']!s:<10} {mark}  (standard {standard})"
+            )
+
+
 def calibration(args: argparse.Namespace) -> None:
     """
     The city's coefficients: value, confidence and criticality (Phase 23).
@@ -483,6 +513,13 @@ def parser() -> argparse.ArgumentParser:
     )
     calibrate.add_argument("--out")
     calibrate.set_defaults(handler=calibration)
+    check = commands.add_parser(
+        "validate", help="how far the models are from history (Phase 24)"
+    )
+    check.add_argument("--case", help="run one criteria case again")
+    check.add_argument("--split", choices=("train", "test"), default="test")
+    check.add_argument("--workers", type=int, default=1)
+    check.set_defaults(handler=validate)
     return top
 
 

@@ -1,7 +1,8 @@
 """The FMU adapter: require_external_simulation answered by a real FMU.
 
 Important:
-FmuSimulator implements external.ExternalSimulator. It runs
+FmuSimulator implements external.ExternalSimulator for the energy and heat
+questions (the rest are handed back unanswered). It runs
 data/fmu/EquipmentPower.fmu (a battery and a thermal mass, FMI 2.0
 co-simulation, authored with pythonfmu, run with FMPy) through the profile's
 declared duty: power_requirement for the declared endurance. Physics-lite
@@ -23,6 +24,8 @@ from ..cosim import FmuModel, fmu_identity, fmu_path
 SPECIFIC_HEAT = 0.6  # kJ / (kg K): steel ~0.5, aluminium ~0.9 (assumption)
 USABLE_FRACTION = 0.9  # share of the battery the duty may draw (assumption)
 STEP_SECONDS = 60.0
+# the checks this FMU models; a question about any other is handed back
+COVERS = ("energy", "heat")
 NEEDED = (
     "energy_capacity",
     "power_requirement",
@@ -55,6 +58,21 @@ class FmuSimulator:
         }
 
     def simulate(self, profile: dict[str, Any], questions: list[str]) -> dict[str, Any]:
+        """
+        status answered: every question is about energy or heat; partially_
+        answered: some are; not_applicable: none is (the FMU is not run);
+        not_run: the profile lacks what the FMU needs.
+        """
+        covered = [q for q in questions if q.split(":", 1)[0].strip() in COVERS]
+        others = [q for q in questions if q not in covered]
+        if not covered:
+            return {
+                "simulator": self.name,
+                "status": "not_applicable",
+                "questions": list(questions),
+                "unanswered": others,
+                "note": "this FMU models energy and heat only",
+            }
         physical = profile.get("physical_parameters", {})
         missing = [name for name in NEEDED if physical.get(name) is None]
         if missing:
@@ -85,8 +103,10 @@ class FmuSimulator:
         identity = fmu_identity(self.path)
         return {
             "simulator": self.name,
-            "status": "answered",
+            "status": "answered" if not others else "partially_answered",
             "questions": list(questions),
+            "answered": covered,
+            "unanswered": others,
             "model": {
                 k: identity[k] for k in ("model", "fmi_version", "guid", "sha256")
             },

@@ -8,7 +8,10 @@ maturity phases' pass criteria (§21 A – J) and the Definition (Ⅰ – Ⅸ) �
 each with the section it comes from. data/v2/acceptance.json lists the
 Phase 20 checks, which run first as regression (fifteen acceptance
 criteria, fourteen must-haves, the boundary's six "may" and five "may
-not"): they make the runs, worlds and conflicts the rest read. All run on
+not"): they make the runs, worlds and conflicts the rest read. Phase 24
+adds real_world: the Formal Spec's GIS (§20 C), external engineering
+simulation (§20 D) and historical records (§3.2, §11.3), with the historical
+validation's verdicts as evidence. All run on
 one Service. A check that raises is a failed check with the error as its
 evidence; nothing is skipped.
 """
@@ -19,13 +22,14 @@ from typing import Any
 
 from .boundary_checks import MAY, MAY_NOT
 from .checks import ACCEPTANCE, MUST_HAVE, Check, copy_of
+from .real_world_checks import REAL_WORLD_CHECKS
 from .service import Service
 from .spec_checks import SPEC_CHECKS
 
 LIST = Path(__file__).resolve().parents[3] / "data" / "v2" / "acceptance.json"
 SPEC_LIST = LIST.with_name("spec_acceptance.json")
 # the founding documents' groups, in the order they are reported
-SPEC_GROUPS = ("formal_spec_0", "contracts", "phases", "definition")
+SPEC_GROUPS = ("formal_spec_0", "contracts", "phases", "definition", "real_world")
 REGRESSION = ("acceptance", "must_have", "may", "may_not")
 
 
@@ -82,7 +86,8 @@ def run_acceptance(service: Service | None = None) -> dict[str, Any]:
     }
     shared["regression_groups"] = regression
     founding = {
-        group: _run(spec[group], SPEC_CHECKS, service, shared) for group in SPEC_GROUPS
+        group: _run(spec[group], {**SPEC_CHECKS, **REAL_WORLD_CHECKS}, service, shared)
+        for group in SPEC_GROUPS
     }
     groups = {**founding, **regression}
     counts = {

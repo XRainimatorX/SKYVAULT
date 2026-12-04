@@ -13,6 +13,9 @@ SRC = REPO_ROOT / "src"
 if str(SRC) not in sys.path:
     sys.path.insert(0, str(SRC))
 
+sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
+from layers import modules_below  # noqa: E402
+
 from skyvault.action import Action, ActionTarget
 from skyvault.actions import MILITARY_ACTION_TYPES
 from skyvault.domains import load_domain
@@ -117,9 +120,9 @@ def test_the_world_reads_the_environment_but_never_snapshots_it():
 
 
 def test_no_core_module_imports_the_military_pack():
-    for path in (SRC / "skyvault").rglob("*.py"):
-        if "domains" in path.parts:
-            continue
+    # core is rank 0 of tests/layers.py (a positive list): upper layers such as
+    # the historical validation (Phase 24) may replay history in the pack
+    for path in modules_below("domains"):
         for node in ast.walk(ast.parse(path.read_text(encoding="utf-8"))):
             if isinstance(node, ast.ImportFrom):
                 assert "military" not in (node.module or ""), path

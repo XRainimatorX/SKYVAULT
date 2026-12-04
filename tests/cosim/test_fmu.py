@@ -78,3 +78,24 @@ def test_the_committed_fmu_carries_the_committed_source():
         packed = bundle.read("resources/EquipmentPower.py").decode("utf-8")
     source = FMU.parent / "src" / "EquipmentPower.py"
     assert packed == source.read_text(encoding="utf-8")
+
+
+def test_the_virtual_test_adapter_answers_only_what_the_fmu_models():
+    from skyvault.virtualtest.fmu import FmuSimulator
+    from skyvault.virtualtest.profile import load_profile
+
+    pax = load_profile("pax_test_001")
+    simulator = FmuSimulator()
+    both = simulator.simulate(pax, ["energy: margin -0.167", "heat: margin -0.111"])
+    assert both["status"] == "answered" and both["unanswered"] == []
+    # 13.5 kWh usable at 6 kW: 2.25 h; the heat limit comes first, at about 2.1 h
+    assert both["answers"]["energy"]["hours_powered"] == 2.25
+    assert both["answers"]["first_limit"] == "heat"
+    assert 2.0 < both["answers"]["heat"]["overheats_at_hours"] < 2.25
+    mixed = simulator.simulate(pax, ["energy: margin -0.167", "stability: margin 0.05"])
+    assert mixed["status"] == "partially_answered"
+    assert mixed["unanswered"] == ["stability: margin 0.05"]
+    other = simulator.simulate(pax, ["stability: margin 0.05"])
+    assert other["status"] == "not_applicable" and "answers" not in other
+    bare = {**pax, "physical_parameters": {"mass": 420}}
+    assert simulator.simulate(bare, ["energy: x"])["status"] == "not_run"
