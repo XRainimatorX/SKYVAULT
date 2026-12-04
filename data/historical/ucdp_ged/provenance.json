@@ -1,0 +1,28 @@
+{
+  "scenario_id": null,
+  "sources": [
+    {
+      "source_id": "ucdp_ged",
+      "source_type": "historical_record",
+      "timestamp": "2026-12-04",
+      "confidence": 0.8,
+      "version": "26.1",
+      "modified_by": "scripts/data/extract_historical.py"
+    }
+  ],
+  "timestamps": {
+    "retrieved": "2026-12-04"
+  },
+  "confidence": {
+    "ucdp_ged": 0.8
+  },
+  "modified_by": "scripts/data/extract_historical.py",
+  "input_version": "26.1",
+  "reliability_notes": [
+    "Events coded from news and NGO reports; fatality figures are estimates with low and high bounds.",
+    "Only events with at least one fatality in a conflict reaching 25 battle-related deaths a year are included."
+  ],
+  "missing_data": [
+    "individual events, coordinates and actors are not kept in the reduced records"
+  ]
+}

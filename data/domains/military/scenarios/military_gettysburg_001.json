@@ -1,0 +1,136 @@
+{
+ "scenario_id": "military_gettysburg_001",
+ "scenario_version": "v0.1",
+ "purpose": "A platoon assaults across the real ground south of Gettysburg (OpenStreetMap and USGS elevation, 100 m cells) toward a squad on the high ground in the south-east.",
+ "max_ticks": 30,
+ "random_seed": 42,
+ "map": [
+  ".r.r..fffr.ffrrrfr",
+  "rr.rffff.rrffr.rrr",
+  "r..rrrrr..rrfrrrrr",
+  "r..rrffrr..rhfrrrr",
+  "r...rhff.rrrrff..f",
+  "r...r..f..frrr...r",
+  "r...rffff....r...r",
+  "r...rffff.....rrrr",
+  "....rfffffffffrrff",
+  "rrrrrr...ffffffrrf",
+  "rr..rrf..fffffhhrr",
+  ".r...r..ffffffhhrr"
+ ],
+ "factions": {
+  "RED": {
+   "doctrine": "aggressive",
+   "command": "runner",
+   "mission": {
+    "type": "seize",
+    "objective": [
+     [
+      15,
+      10
+     ],
+     [
+      15,
+      11
+     ]
+    ],
+    "deadline": 30
+   },
+   "groups": [
+    {
+     "name": "Assault",
+     "formation": "column",
+     "anchor": [
+      0,
+      1
+     ],
+     "units": [
+      "squad_leader",
+      "rifleman",
+      "rifleman",
+      "machine_gunner",
+      "rifleman",
+      "logistics"
+     ]
+    },
+    {
+     "name": "Support",
+     "formation": "column",
+     "anchor": [
+      1,
+      5
+     ],
+     "units": [
+      "rifleman",
+      "rifleman",
+      "machine_gunner",
+      "marksman"
+     ]
+    }
+   ]
+  },
+  "BLUE": {
+   "doctrine": "defensive",
+   "command": "radio",
+   "mission": {
+    "type": "hold",
+    "objective": [
+     [
+      15,
+      10
+     ],
+     [
+      15,
+      11
+     ]
+    ],
+    "deadline": 30
+   },
+   "groups": [
+    {
+     "name": "Hill",
+     "formation": "line",
+     "anchor": [
+      12,
+      10
+     ],
+     "units": [
+      "squad_leader",
+      "rifleman",
+      "machine_gunner",
+      "marksman",
+      "rifleman"
+     ]
+    }
+   ]
+  }
+ },
+ "geo_reference": {
+  "crs": "EPSG:4326",
+  "bbox": [
+   39.80599,
+   -77.23636,
+   39.8168,
+   -77.21531
+  ],
+  "sources": [
+   {
+    "id": "openstreetmap",
+    "license": "ODbL 1.0, (c) OpenStreetMap contributors",
+    "retrieved": "2026-12-04",
+    "via": "Overpass API (overpass.kumi.systems)",
+    "used_for": "buildings, vehicle roads, woods, water",
+    "osm_base": "2026-07-24T11:04:51Z"
+   },
+   {
+    "id": "aws_terrain_tiles",
+    "license": "Terrain Tiles (Mapzen / AWS Open Data); in the United States from USGS 3DEP, public domain",
+    "retrieved": "2026-12-04",
+    "via": "elevation-tiles-prod.s3.amazonaws.com, Terrarium encoding, zoom 14",
+    "used_for": "elevation at every cell centre; slope makes hills and rock"
+   }
+  ],
+  "cell_size_m": 100.0,
+  "origin": "north_west"
+ }
+}

@@ -1,0 +1,25 @@
+{
+  "dataset_id": "oe417",
+  "title": "DOE / EIA OE-417 Electric Emergency and Disturbance Reports, annual summaries 2011-2023",
+  "publisher": "U.S. Department of Energy (form OE-417), via Sierra Porta et al., Zenodo record 15507759",
+  "license": "Public domain (U.S. Government work); republished on Zenodo under CC BY 4.0",
+  "source_url": "https://zenodo.org/records/15507759",
+  "retrieved": "2026-12-04",
+  "version": "Zenodo 15507759 (2025-05-25)",
+  "records_file": "records.csv",
+  "records": 3214,
+  "sha256": "f284ee464480b54d77276cc9fc1b1e093979efe2118289fcba6d3e4f57a51c45",
+  "columns": [
+    "year",
+    "began",
+    "restored",
+    "hours",
+    "area",
+    "nerc_region",
+    "event_type",
+    "demand_loss_mw",
+    "customers"
+  ],
+  "reduction": "every event of the 2011-2023 annual summaries with its duration in hours when both ends are known",
+  "extracted_by": "scripts/data/extract_historical.py"
+}

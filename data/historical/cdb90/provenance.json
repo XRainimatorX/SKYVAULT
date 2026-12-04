@@ -1,0 +1,29 @@
+{
+  "scenario_id": null,
+  "sources": [
+    {
+      "source_id": "cdb90",
+      "source_type": "historical_record",
+      "timestamp": "2026-12-04",
+      "confidence": 0.6,
+      "version": "commit 8d984f1a1ede0d8aed857b330621773ce6dade20",
+      "modified_by": "scripts/data/extract_historical.py"
+    }
+  ],
+  "timestamps": {
+    "retrieved": "2026-12-04"
+  },
+  "confidence": {
+    "cdb90": 0.6
+  },
+  "modified_by": "scripts/data/extract_historical.py",
+  "input_version": "commit 8d984f1a1ede0d8aed857b330621773ce6dade20",
+  "reliability_notes": [
+    "Compiled in the 1980s from secondary histories; strengths and casualties of older battles are estimates and the CAA itself flagged data-quality problems.",
+    "Battles are division- to army-level engagements from 1600 to 1973 (one in 1982)."
+  ],
+  "missing_data": [
+    "6 of 660 battles lack a strength or casualty figure for one side",
+    "terrain codes are 0 (not available) for some battles"
+  ]
+}
