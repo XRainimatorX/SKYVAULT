@@ -2120,3 +2120,25 @@ exhausted(unit)：state.power_spent 或 overheated → 不能 move / attack
 virtual test 的外部仿真：`virtual_test` 預設用 `virtualtest.fmu.FmuSimulator`；它只回答 energy、heat，其餘列為 unanswered（answered / partially_answered / not_applicable / not_run）。
 
 驗收的 real_world 群組（`acceptance/real_world_checks.py`）：gis_space、historical_records、external_cosimulation、historical_validation。最後一條在 verdict 誠實、report 為最新時通過，與模型是否通過驗證無關。
+
+## 訓練場（Phase 25）
+
+`trainingground/`（rank 2）把一方的單位交給學習者：
+
+```text
+TrainingGround.reset(seed)
+  generator spec → generate(spec, seed) → 軍事 scenario（或固定 scenario + seed）
+  scenario.runtime.participants += 受控陣營 → LearnerSeat（TAC_ANGEL observer）
+  engine.begin() → 每個受控單位的 observation（tick 開始時）→ 特徵向量 + action mask
+TrainingGround.step({unit: index})
+  LearnerSeat.choices = index → engine.step()
+    引擎在每個受控單位決策時呼叫 seat.decide_from_observation(observation)
+      → decode(index, observation) → order → 引擎驗證、結算、記 event
+  side_totals 前後相減 → tick_terms → score(reward_spec) → 整方共享的 reward
+  結束時 finish() → result package；episode_summary（draw、結果、output_hash、reward 版本）
+produce(generator, policy, episodes, workers)
+  每個 episode → transitions + run_labels / bucket_of（Phase 18）→ Parquet（clean / risky / rejected）
+  manifest：generator、reward_spec、policy、分布、標籤、provenance、模型驗證狀態
+```
+
+`SideEnv` 把一方包成 Gymnasium 環境（MultiDiscrete 行動、Box 觀測）。`cem` 是不需要深度學習框架的基準學習者。驗收的 data_generator 群組：`acceptance/generator_checks.py`。

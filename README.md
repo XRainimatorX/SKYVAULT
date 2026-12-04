@@ -54,6 +54,8 @@ scenario → world state → actor policy → action → validation
 
 世界可以站在真實的資料上（Phase 24）：`skyvault.geo` 把 OpenStreetMap 與地形高程變成世界的空間，`space_model.geo_reference` 記下它在地球上的位置與來源 —— `military_gettysburg_001` 是 Gettysburg 戰場 1.8 × 1.2 km 的真實地形，`geo_new_orleans_001` 是 New Orleans 的 16 個區、變電站與道路，加上 NOAA 記錄的 Ida 風暴潮。外部工程仿真是真的：一個 FMI 2.0 的 FMU（電池與熱容，FMPy 執行）回答 virtual test 交出的能量與熱的問題，也可以隨世界每個 tick 共同模擬、結果以 event 寫回。五份歷史資料（CDB90 戰役、UCDP 衝突、FEMA 災害宣告、NOAA 風暴、OE-417 停電）各帶 §11.3 溯源；模型拿去對照歷史，誤差標準先登記再跑：軍事對 CDB90、城市停電對 OE-417 —— 兩者目前都 **not validated**，差距與原因寫在 `skyvault validate` 與 ADR 026。
 
+SKYVAULT 也是資料產生器（Phase 25）：TAC ANGEL 或任何學習者都能在訓練場裡 reset / step 一個世界 —— 每個受控單位拿到自己的 TAC_ANGEL 觀測（特徵向量 + action mask），交出行動表的編號，拿回整方共享、有版本的獎勵；一方可以包成 Gymnasium 環境。世界由 generator spec 隨機抽出（commit 的地圖含 Gettysburg 真實地形、程序產生的地圖、兵力、對手 doctrine），平行產生的 episode 寫成 Parquet，依刷分標籤分成 clean / risky / rejected，manifest 帶著溯源與模型的驗證狀態。一萬個 episode（125 萬筆 transition）4 個 worker 約 14 分鐘。
+
 世界本身由 World Contract 建立（`src/skyvault/runtime/`）：grid / graph / network 三種空間、tick / phase / event-driven 三種時間、實體登記、資源帳，任一時刻的世界都能只靠 event memory 還原。scenario 必須說明誰做決定：`runtime.policy` 指名一個 policy，或它的 domain pack 帶預設 policy —— 都沒有就被拒絕，SKYVAULT 不替它挑一個。系統的基線是 `military_urban_001` v0.2。
 
 actor 的每個 action 都走同一條路（`src/skyvault/actions/`）：驗證 → 結算出 Consequence → 套用，每個改動一筆帶 action id 的 event。十種 action type（move、attack、observe、wait、repair、supply、deploy、withdraw、scan、communicate），軍事線使用其中五種。
@@ -131,9 +133,10 @@ skyvault status
 
 ```bash
 skyvault virtual-test pax_test_001                # 一份裝備 profile 的三重篩查與判斷
-skyvault acceptance                               # Formal Spec 9 / 19 / 10 + Definition 12 + real-world 4，回歸 15 / 14 / 6 / 5 → ACCEPTED
+skyvault acceptance                               # Formal Spec 9 / 19 / 10 + Definition 12 + real-world 4 + data generator 1，回歸 15 / 14 / 6 / 5 → ACCEPTED
 skyvault calibration                              # 城市係數的值、可信度、重要度；--sweep 重跑敏感度分析
 skyvault validate                                 # 模型對歷史的誤差與判定（Phase 24）
+skyvault training-ground --episodes 1000 --workers 4 --out tg   # 訓練場的 episode → Parquet dataset（Phase 25）
 skyvault virtual-test pax_test_001 --cosim        # 戰術 run 裡以 FMU 共同模擬電池與熱
 ```
 
@@ -225,6 +228,7 @@ src/skyvault/       SKYVAULT 本身
   geo/              GIS：OpenStreetMap、Terrarium 高程 → 格子地形與 district network（Phase 24）
   cosim/            FMI / FMU：FMPy 執行 FMU、隨世界 tick 共同模擬（Phase 24）
   validation/       模型對歷史：先登記的標準、訓練 / 測試分割、判定（Phase 24）
+  trainingground/   訓練場：TrainingGround、Gymnasium SideEnv、行動表、特徵、獎勵、generator、produce、CEM（Phase 25）
   acceptance/       2.0 的驗收：Formal Spec §0、§2–§18、§21 與 Definition 逐條，Phase 20 的檢查作為回歸
   boundary.py       Final Authority Boundary：role、may、may not
   training/         訓練資料：transition、anti-gaming 標籤與過濾、分支評估、registry、RAG index
@@ -247,6 +251,7 @@ data/training/      訓練資料要匯出哪些 run
 data/historical/    五份歷史資料：抽取後的紀錄、dataset.json、§11.3 provenance
 data/geo/           真實地點：範圍、來源、抽取後的 OSM 地物與每格高程
 data/fmu/           FMU 與它的原始碼（pythonfmu）
+data/trainingground/ generator spec 與基準學習者的紀錄（Phase 25）
 data/validation/    驗證標準（criteria.json，先登記）、校準搜尋、最近一次的結果
 data/observers/     五個系統的 observer profile
 data/service/       world service 的 governance 政策
@@ -265,6 +270,7 @@ docs/               文件
 | 項目 | 影響 | 留待 |
 |---|---|---|
 | 軍事與城市模型對歷史 not validated | CDB90 測試集：勝負 skill −0.70、交換比趨勢 −0.86（歷史 +0.14）；OE-417：停電中位數 72 h（歷史 24 h）。校準救不了，缺的是機制（ADR 026） | 路線圖的模型工作 |
+| 訓練場學到的策略很弱 | 線性 CEM 只找到「接近一點後停住」（測試回報 0.10，隨機 −0.79）；訓練資料來自 not validated 的軍事模型；只有軍事 | 更強的學習者、Phase 27 |
 | 真實城市的人口、治安、兵力是假設 | New Orleans 只有空間、變電站、醫院、道路、洪水來自資料；變電站服務哪區取最近 | 有資料時 |
 | FMU 只模擬電池與熱 | 穩定、關節負載沒有外部仿真；co-simulation 的 FMU 狀態不在 world service 的 checkpoint 裡 | 需要時 |
 | 城市係數多數仍是假設 | 29 個裡 1 anchored、5 derived、23 assumed（`skyvault calibration`）；來源只讀了搜尋摘要；會翻轉結論的 `recovery.administer`、`order.dark` 都是 assumed；醫療在城市模型裡不會自行恢復 | 有真實資料時，先找這兩個 |
