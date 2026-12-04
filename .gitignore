@@ -16,3 +16,6 @@ output/training/
 # What pip writes for an editable install, and the store `skyvault serve` keeps
 *.egg-info/
 skyvault.sqlite
+
+# Raw historical and GIS downloads written by scripts/data/fetch_*.py (large; refetch them)
+data/raw/
