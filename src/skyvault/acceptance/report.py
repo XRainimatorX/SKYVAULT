@@ -14,6 +14,10 @@ FOUNDING = (
         "real_world",
         "Phase 24 — 真實世界輸入（Formal Spec §20 C / §20 D / §3.2 / §11.3）",
     ),
+    (
+        "data_generator",
+        "Phase 25 — 資料產生器（Definition Ⅳ、Formal Spec §20 E / §20 B）",
+    ),
 )
 SECTIONS = (
     ("acceptance", "Final acceptance criteria"),
@@ -31,6 +35,7 @@ SHORT = {
     "phases": "§21 phases",
     "definition": "Definition",
     "real_world": "real-world input",
+    "data_generator": "data generator",
     "acceptance": "acceptance criteria",
     "must_have": "must-haves",
     "may": "things SKYVAULT may do",

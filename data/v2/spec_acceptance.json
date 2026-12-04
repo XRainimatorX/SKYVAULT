@@ -1,5 +1,5 @@
 {
-  "description": "SKYVAULT 2.0 acceptance against its two founding documents (Phase 22): the Long-Term Framework & Formal Spec and the SKYVAULT Definition. Each criterion names the section it comes from; the Phase 20 checks run first as regression. Phase 24 adds real_world (Formal Spec §20 C / §20 D / §3.2 / §11.3).",
+  "description": "SKYVAULT 2.0 acceptance against its two founding documents (Phase 22): the Long-Term Framework & Formal Spec and the SKYVAULT Definition. Each criterion names the section it comes from; the Phase 20 checks run first as regression. Phase 24 adds real_world (Formal Spec §20 C / §20 D / §3.2 / §11.3); Phase 25 adds data_generator (Definition Ⅳ, §20 E / §20 B).",
   "formal_spec_0": [
     {
       "id": "world_engine",
@@ -278,6 +278,13 @@
       "id": "historical_validation",
       "source": "Formal Spec §11.3",
       "title": "用歷史事件驗證模型：先登記的誤差標準、訓練 / 測試分割；未達標準的模型如實標為 not validated"
+    }
+  ],
+  "data_generator": [
+    {
+      "id": "training_ground",
+      "source": "Definition Ⅳ / Formal Spec §20 E",
+      "title": "可重跑的戰術訓練場：學習者 reset / step 世界（Gymnasium 相容、逐位元重現），大量產生帶溯源與模型驗證狀態的 state-action-outcome 資料；刷分的 episode 進 rejected；基準學習者勝過隨機策略"
     }
   ]
 }

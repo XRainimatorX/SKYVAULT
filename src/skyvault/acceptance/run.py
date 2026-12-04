@@ -22,6 +22,7 @@ from typing import Any
 
 from .boundary_checks import MAY, MAY_NOT
 from .checks import ACCEPTANCE, MUST_HAVE, Check, copy_of
+from .generator_checks import GENERATOR_CHECKS
 from .real_world_checks import REAL_WORLD_CHECKS
 from .service import Service
 from .spec_checks import SPEC_CHECKS
@@ -29,7 +30,14 @@ from .spec_checks import SPEC_CHECKS
 LIST = Path(__file__).resolve().parents[3] / "data" / "v2" / "acceptance.json"
 SPEC_LIST = LIST.with_name("spec_acceptance.json")
 # the founding documents' groups, in the order they are reported
-SPEC_GROUPS = ("formal_spec_0", "contracts", "phases", "definition", "real_world")
+SPEC_GROUPS = (
+    "formal_spec_0",
+    "contracts",
+    "phases",
+    "definition",
+    "real_world",
+    "data_generator",
+)
 REGRESSION = ("acceptance", "must_have", "may", "may_not")
 
 
@@ -86,7 +94,12 @@ def run_acceptance(service: Service | None = None) -> dict[str, Any]:
     }
     shared["regression_groups"] = regression
     founding = {
-        group: _run(spec[group], {**SPEC_CHECKS, **REAL_WORLD_CHECKS}, service, shared)
+        group: _run(
+            spec[group],
+            {**SPEC_CHECKS, **REAL_WORLD_CHECKS, **GENERATOR_CHECKS},
+            service,
+            shared,
+        )
         for group in SPEC_GROUPS
     }
     groups = {**founding, **regression}

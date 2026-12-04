@@ -52,7 +52,7 @@ jobs:
           python-version: ${{ matrix.python-version }}
 
       - name: Install runtime and development dependencies
-        run: python -m pip install pydantic pyyaml networkx pandas pytest pytest-cov ruff black mypy bandit types-PyYAML types-networkx pandas-stubs fastapi uvicorn websockets python-docx reportlab pyarrow httpx pypdf types-reportlab pyarrow-stubs rq redis "psycopg[binary]" scipy scipy-stubs fmpy
+        run: python -m pip install pydantic pyyaml networkx pandas pytest pytest-cov ruff black mypy bandit types-PyYAML types-networkx pandas-stubs fastapi uvicorn websockets python-docx reportlab pyarrow httpx pypdf types-reportlab pyarrow-stubs rq redis "psycopg[binary]" scipy scipy-stubs fmpy gymnasium
 
       - name: Install SKYVAULT (the skyvault command)
         run: python -m pip install -e .
@@ -410,6 +410,8 @@ jobs:
           assert counts["definition"] == {"passed": 12, "of": 12}, counts
           # Phase 24: real-world input (Formal Spec §20 C / §20 D / §3.2 / §11.3)
           assert counts["real_world"] == {"passed": 4, "of": 4}, counts
+          # Phase 25: the training ground (Definition Ⅳ, §20 E / §20 B)
+          assert counts["data_generator"] == {"passed": 1, "of": 1}, counts
           # the Phase 20 checks, as regression
           assert counts["acceptance"] == {"passed": 15, "of": 15}, counts
           assert counts["may_not"] == {"passed": 5, "of": 5}, counts

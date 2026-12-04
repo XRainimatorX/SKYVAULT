@@ -165,6 +165,7 @@ def test_every_criterion_must_have_and_boundary_check_passes_with_evidence():
         "phases": {"passed": 10, "of": 10},
         "definition": {"passed": 12, "of": 12},
         "real_world": {"passed": 4, "of": 4},
+        "data_generator": {"passed": 1, "of": 1},
         "acceptance": {"passed": 15, "of": 15},
         "must_have": {"passed": 14, "of": 14},
         "may": {"passed": 6, "of": 6},
@@ -178,6 +179,7 @@ def test_every_criterion_must_have_and_boundary_check_passes_with_evidence():
         + result["phases"]
         + result["definition"]
         + result["real_world"]
+        + result["data_generator"]
         + regression["acceptance"]
         + regression["must_have"]
         + regression["boundary"]["may"]
@@ -317,12 +319,12 @@ def test_the_report_says_accepted_and_shows_each_line():
     assert (
         "**ACCEPTED** against the Formal Spec and the SKYVAULT Definition — "
         "9/9 Formal Spec §0, 19/19 contracts §2–§18, 10/10 §21 phases, "
-        "12/12 Definition, 4/4 real-world input"
+        "12/12 Definition, 4/4 real-world input, 1/1 data generator"
     ) in text
     assert "Regression (Phase 20): 15/15 acceptance criteria, 14/14 must-haves" in text
     assert "| ✅ | Formal Spec §21 Phase I |" in text
     assert "| ✅ | Formal Spec §20 D |" in text  # Phase 24
-    assert text.count("| ✅ |") == 50 + 4 + 40 and "❌" not in text
+    assert text.count("| ✅ |") == 50 + 4 + 1 + 40 and "❌" not in text
     failed = copy.deepcopy(accepted())
     failed["passed"] = False
     failed["phases"][0]["passed"] = False
