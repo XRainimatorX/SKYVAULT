@@ -40,6 +40,11 @@
 | 20 | [Phase 19](phase19_commercial_imperial_dual_track.md) | Commercial / Imperial Dual Track v1.9 | 做對外可賣的乾淨商業版，同時保留內部完整核心能力。 |
 | 21 | [Phase 20](phase20_full_skyvault_v2.md) | Full SKYVAULT v2.0 | 所有核心、接口、多 domain、失敗探索、報告、後台服務全部整合成完整系統。 |
 | 22 | [Phase 21](phase21_standalone.md) | Standalone SKYVAULT v2.1 | roadmap 之後由使用者加入：系統只靠完成的系統本身運作，不再依賴 Phase 0 的參考切片與開發用腳本。 |
+| 23 | Phase 22 | Spec-Grounded SKYVAULT v2.2 | 使用者加入：以 Formal Spec 與 Definition 驗收（ADR 024）。 |
+| 24 | Phase 23 | Evidence-Anchored Coefficients v2.3 | 使用者加入：城市係數以公開研究定錨（ADR 025）。 |
+| 25 | Phase 24 | Real-World Input v2.4 | 使用者定的順序第 1 步：GIS、FMU、歷史資料與量化驗證（ADR 026）。 |
+
+**Phase 25 起的順序見 [`roadmap_v3.md`](roadmap_v3.md)**（2026-12-04 依對照創始文件的缺口重寫）：25 訓練場 → 26 世界生成（開工前先問使用者）→ 27 歷史模型 → 28 資料層 → 29 接入層 → 30 語言與知識 → 31 分散式模擬 → 32 商業反哺。
 
 ## 為什麼這樣排
 
