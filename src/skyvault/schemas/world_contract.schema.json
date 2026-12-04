@@ -1,8 +1,88 @@
 {
   "$defs": {
+    "GeoReference": {
+      "additionalProperties": false,
+      "description": "Where a space lies on Earth (Phase 24, Formal Spec section 20 C).\n\nImportant:\nbbox is WGS 84 [south, west, north, east]. A grid gives cell_size_m and\norigin north_west: cell [0, 0] is the north-west corner, x grows east\nand y south. A network gives node_coordinates, each node's [lat, lon].\nsources name what the space was built from (OpenStreetMap, an elevation\nmodel), each with its licence and when it was taken.",
+      "properties": {
+        "bbox": {
+          "items": {
+            "type": "number"
+          },
+          "maxItems": 4,
+          "minItems": 4,
+          "title": "Bbox",
+          "type": "array"
+        },
+        "cell_size_m": {
+          "anyOf": [
+            {
+              "exclusiveMinimum": 0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Cell Size M"
+        },
+        "crs": {
+          "const": "EPSG:4326",
+          "title": "Crs",
+          "type": "string"
+        },
+        "node_coordinates": {
+          "anyOf": [
+            {
+              "additionalProperties": {
+                "items": {
+                  "type": "number"
+                },
+                "type": "array"
+              },
+              "type": "object"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Node Coordinates"
+        },
+        "origin": {
+          "anyOf": [
+            {
+              "const": "north_west",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Origin"
+        },
+        "sources": {
+          "items": {
+            "additionalProperties": true,
+            "type": "object"
+          },
+          "minItems": 1,
+          "title": "Sources",
+          "type": "array"
+        }
+      },
+      "required": [
+        "crs",
+        "bbox",
+        "sources"
+      ],
+      "title": "GeoReference",
+      "type": "object"
+    },
     "SpaceModelSpec": {
       "additionalProperties": false,
-      "description": "How space exists in this world.\n\nImportant:\ngrid               needs width and height; positions are [x, y] cells.\ngraph              needs nodes and edges [a, b]; distance counts hops.\nnetwork            needs nodes and edges [a, b, weight]; distance sums weights.\ndistrict_network   a network of city districts, road nodes, facilities and\n                   supply points (section 2.3): nodes and weighted edges,\n                   and units naming the kinds of node it holds.\n\nGraph and network positions are node ids. No other space type is accepted,\nso a misspelt type fails instead of building nothing.",
+      "description": "How space exists in this world.\n\nImportant:\ngrid               needs width and height; positions are [x, y] cells.\ngraph              needs nodes and edges [a, b]; distance counts hops.\nnetwork            needs nodes and edges [a, b, weight]; distance sums weights.\ndistrict_network   a network of city districts, road nodes, facilities and\n                   supply points (section 2.3): nodes and weighted edges,\n                   and units naming the kinds of node it holds.\n\nGraph and network positions are node ids. No other space type is accepted,\nso a misspelt type fails instead of building nothing. geo_reference\n(Phase 24) says where the space lies on Earth; a grid's must match its\nwidth and height, a network's must place every node it names.",
       "properties": {
         "distance_model": {
           "anyOf": [
@@ -45,6 +125,17 @@
           ],
           "default": null,
           "title": "Edges"
+        },
+        "geo_reference": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/GeoReference"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
         },
         "height": {
           "anyOf": [

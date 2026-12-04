@@ -40,6 +40,36 @@ def _positive_duration(value: Duration | None, name: str) -> None:
         raise ValueError(f"{name} must be positive")
 
 
+class GeoReference(ContractModel):
+    """
+    Where a space lies on Earth (Phase 24, Formal Spec section 20 C).
+
+    Important:
+    bbox is WGS 84 [south, west, north, east]. A grid gives cell_size_m and
+    origin north_west: cell [0, 0] is the north-west corner, x grows east
+    and y south. A network gives node_coordinates, each node's [lat, lon].
+    sources name what the space was built from (OpenStreetMap, an elevation
+    model), each with its licence and when it was taken.
+    """
+
+    crs: Literal["EPSG:4326"]
+    bbox: list[float] = Field(min_length=4, max_length=4)
+    sources: list[dict[str, Any]] = Field(min_length=1)
+    cell_size_m: float | None = Field(default=None, gt=0)
+    origin: Literal["north_west"] | None = None
+    node_coordinates: dict[str, list[float]] | None = None
+
+    @model_validator(mode="after")
+    def _box_is_a_box(self) -> "GeoReference":
+        south, west, north, east = self.bbox
+        if not (-90 <= south < north <= 90 and -180 <= west < east <= 180):
+            raise ValueError(f"bbox {self.bbox} is not [south, west, north, east]")
+        for node, point in (self.node_coordinates or {}).items():
+            if len(point) != 2:
+                raise ValueError(f"node {node!r} needs [lat, lon]")
+        return self
+
+
 class SpaceModelSpec(ContractModel):
     """
     How space exists in this world.
@@ -53,7 +83,9 @@ class SpaceModelSpec(ContractModel):
                        and units naming the kinds of node it holds.
 
     Graph and network positions are node ids. No other space type is accepted,
-    so a misspelt type fails instead of building nothing.
+    so a misspelt type fails instead of building nothing. geo_reference
+    (Phase 24) says where the space lies on Earth; a grid's must match its
+    width and height, a network's must place every node it names.
     """
 
     type: Literal["grid", "graph", "network", "district_network"]
@@ -64,12 +96,18 @@ class SpaceModelSpec(ContractModel):
     edges: list[list[str | float]] | None = None
     units: list[str] | None = None
     node_units: dict[str, str] | None = None
+    geo_reference: GeoReference | None = None
 
     @model_validator(mode="after")
     def _space_is_complete(self) -> "SpaceModelSpec":
         if self.type == "grid":
             if self.width is None or self.height is None:
                 raise ValueError("a grid space_model needs both width and height")
+            if (
+                self.geo_reference is not None
+                and self.geo_reference.cell_size_m is None
+            ):
+                raise ValueError("a geo-referenced grid needs cell_size_m")
             return self
 
         if self.nodes is None or self.edges is None:
@@ -90,6 +128,13 @@ class SpaceModelSpec(ContractModel):
                 if isinstance(weight, str) or weight <= 0:
                     raise ValueError(f"edge {edge!r} needs a positive weight")
 
+        placed = (
+            (self.geo_reference.node_coordinates or {}) if self.geo_reference else None
+        )
+        if placed is not None:
+            unplaced = sorted(set(placed) - known)
+            if unplaced:
+                raise ValueError(f"geo_reference places unknown nodes {unplaced}")
         if self.type == "district_network":
             if not self.units:
                 raise ValueError("a district_network names its units (kinds of node)")

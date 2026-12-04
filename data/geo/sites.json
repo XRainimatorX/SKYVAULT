@@ -1,0 +1,42 @@
+{
+  "description": "Real places SKYVAULT builds worlds on (Phase 24). Raw downloads go to data/raw/ (scripts/data/fetch_gis.py); scripts/data/build_geo.py reduces them to data/geo/<site>/ and writes the spec each site feeds.",
+  "sites": {
+    "gettysburg": {
+      "kind": "grid",
+      "title": "Gettysburg, Pennsylvania: 1.8 x 1.2 km around the CDB90 coordinates of the battle (isqno 199)",
+      "bbox": [
+        39.80599,
+        -77.23636,
+        39.8168,
+        -77.21531
+      ],
+      "width": 18,
+      "height": 12,
+      "elevation_zoom": 14,
+      "spec": "data/domains/military/scenarios/military_gettysburg_001.json",
+      "historical_record": {
+        "dataset": "cdb90",
+        "isqno": 199
+      },
+      "sources": [
+        {
+          "id": "openstreetmap",
+          "license": "ODbL 1.0, (c) OpenStreetMap contributors",
+          "retrieved": "2026-12-04",
+          "via": "Overpass API (overpass.kumi.systems)",
+          "used_for": "buildings, vehicle roads, woods, water"
+        },
+        {
+          "id": "aws_terrain_tiles",
+          "license": "Terrain Tiles (Mapzen / AWS Open Data); in the United States from USGS 3DEP, public domain",
+          "retrieved": "2026-12-04",
+          "via": "elevation-tiles-prod.s3.amazonaws.com, Terrarium encoding, zoom 14",
+          "used_for": "elevation at every cell centre; slope makes hills and rock"
+        }
+      ],
+      "queries": [
+        "gettysburg"
+      ]
+    }
+  }
+}

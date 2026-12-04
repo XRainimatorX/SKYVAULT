@@ -68,6 +68,12 @@ def build_scenario(spec: dict[str, Any], profiles: dict[str, Any]) -> dict[str, 
                 "width": width,
                 "height": height,
                 "distance_model": "chebyshev",
+                # Phase 24: a map drawn from GIS data says where it lies
+                **(
+                    {"geo_reference": copy.deepcopy(spec["geo_reference"])}
+                    if spec.get("geo_reference")
+                    else {}
+                ),
             },
             "time_model": {"type": "tick", "max_ticks": spec["max_ticks"]},
             "assumption_registry": {
@@ -102,11 +108,7 @@ def build_scenario(spec: dict[str, Any], profiles: dict[str, Any]) -> dict[str, 
             "failure_variables": list(spec.get("failure_variables", [])),
             "actor_slots": ["TAC_ANGEL", "STARTX", "NEXUS"],
             "event_memory": {"format": "event_sourcing", "snapshot_every": 5},
-            "data_provenance": {
-                "source_type": "military_domain_pack",
-                "source_quality": "medium",
-                "version": f"{profiles['pack_id']}@{profiles['version']}",
-            },
+            "data_provenance": _world_provenance(spec, profiles),
         },
         "assumption_registry": _actor_assumptions(spec["scenario_id"], doctrines),
         "entities": entities,
@@ -127,6 +129,23 @@ def build_scenario(spec: dict[str, Any], profiles: dict[str, Any]) -> dict[str, 
         },
     }
     return validate_compiled_scenario(scenario)
+
+
+def _world_provenance(spec: dict[str, Any], profiles: dict[str, Any]) -> dict:
+    """The world's section 2.3 provenance: the pack, and a real map's GIS sources."""
+    pack = f"{profiles['pack_id']}@{profiles['version']}"
+    geo = spec.get("geo_reference")
+    if not geo:
+        return {"source_type": "military_domain_pack", "source_quality": "medium",
+                "version": pack}  # fmt: skip
+    sources = "+".join(source["id"] for source in geo["sources"])
+    retrieved = max(str(source.get("retrieved", "")) for source in geo["sources"])
+    return {
+        "source_type": f"military_domain_pack+{sources}",
+        "source_quality": "medium",
+        "timestamp": retrieved,
+        "version": pack,
+    }
 
 
 def doctrine_variant(
