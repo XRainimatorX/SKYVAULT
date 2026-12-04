@@ -18,6 +18,9 @@ dependencies = [
     "pandas>=2",
     # UI backend and briefing export (Phase 17).
     "fastapi>=0.110",
+    # fastapi's telemetry calls opentelemetry-api's get_logger with arguments
+    # 1.46 no longer takes: every request answers 500 (seen 2026-12-04).
+    "opentelemetry-api<1.46",
     "uvicorn>=0.29",
     # uvicorn has no WebSocket support of its own; the replay needs it.
     "websockets>=12",
