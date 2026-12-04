@@ -1,6 +1,6 @@
 # SKYVAULT 2.0 acceptance
 
-**ACCEPTED** against the Formal Spec and the SKYVAULT Definition — 9/9 Formal Spec §0, 19/19 contracts §2–§18, 10/10 §21 phases, 12/12 Definition
+**ACCEPTED** against the Formal Spec and the SKYVAULT Definition — 9/9 Formal Spec §0, 19/19 contracts §2–§18, 10/10 §21 phases, 12/12 Definition, 4/4 real-world input
 
 Regression (Phase 20): 15/15 acceptance criteria, 14/14 must-haves, 6/6 things SKYVAULT may do, 5/5 things it may not do (refused)
 
@@ -17,7 +17,7 @@ Every line below ran now, on one SKYVAULT service: the regression first, then th
 | ✅ | Formal Spec §0 | 只提供世界，不替其他系統做最終決策 | skyvault_deciding: refused; decision_authority: ["NEXUS", "SOVEREIGN"]; may_not_refused: ["sovereign_decision", "override_nexus", "override_startx", "replace_human", "final_strategy"] |
 | ✅ | Formal Spec §0 | 可測戰術、戰略、治理、城市、危機、裝備、AI、制度、後勤 | domains: ["airspace", "city", "military"]; uses: {"戰術": "scenarios/military_urban_001", "戰略": "missions/city_takeover_branches_001.json", "治理": "scenarios/city_takeover_001", "城市": "scenarios/city_blackout_001", "危機": "scenarios/urban_crisis_test_001", "裝備": "virtualtest/profiles", "AI": "observers/tac_angel.json", "制度": "editions/internal.json", "後勤": "scenarios/city_reconstruction_001"} |
 | ✅ | Formal Spec §0 | 星衞 virtual test：physical possibility、engineering feasibility、tactical usefulness 三重評估 | physical_possibility: 0.9549; engineering_feasibility: 0.7732; tactical_usefulness: 0.4855; judgement: continue |
-| ✅ | Formal Spec §0 | 不取代 CAD / CAE / FEA：需要時標記外部工程仿真並經 adapter 交出 | require_external_simulation: {"msx_test_001": true, "exo_test_001": false, "pax_test_001": false}; reasons: {"msx_test_001": ["stability: margin +0.071 is within ±0.1", "joint_load: margin -0.056 is within ±0.1"]}; adapter: {"msx_test_001": "not_run"} |
+| ✅ | Formal Spec §0 | 不取代 CAD / CAE / FEA：需要時標記外部工程仿真，經 adapter 交給真正的 FMU（FMI 2.0）回答 | require_external_simulation: {"msx_test_001": true, "exo_test_001": false, "exo_near_line": true}; reasons: {"msx_test_001": ["stability: margin +0.071 is within ±0.1", "joint_load: margin -0.056 is within ±0.1"], "exo_near_line": ["energy: margin +0.050 is within ±0.1"]}; adapter: {"msx_test_001": "partially_answered", "exo_near_line": "answered"}; fmu: {"msx_test_001": {"model": "EquipmentPower", "sha256": "34ecc99b5fc6", "first_limit": "energy"}, "exo_near_line": {"model": "EquipmentPower", "sha256": "34ecc99b5fc6", "first_limit": "energy"}} |
 | ✅ | Formal Spec §0 | background-operated world service：standby、triggered scenario、persistent world、batch simulation、result package return | operation_modes: ["batch_simulation", "failure_exploration", "monitoring", "persistent_world", "replay", "standby", "triggered_scenario"]; health: normal; result_package: true; create_world: true |
 | ✅ | Formal Spec §0 | 外殼可商業化，核心要帝國化：商業與內部雙軌 | commercial_products: ["crisis_planning", "urban_resilience", "ai_scenario_testing", "equipment_screening", "training_aar", "risk_studio"]; systems_hidden_from_commercial: ["NEXUS", "STARTX", "TAC_ANGEL", "EIDEN_01", "AEROGRID", "SKYFOX", "HADES", "CYBERHOUND", "STAR_GUARD"]; shared_domains: ["military", "city", "airspace"] |
 | ✅ | Formal Spec §0 | 核心輸出是 consequence / evaluation / failure exploration，不只是 log | state_changing_events: 223; verdict: fail; failure_map_answers: ["how_fast_it_failed", "what_must_change", "where_it_failed", "which_alternative_survived_longer", "which_assumption_caused_it", "which_variable_pushed_it_over", "why_it_failed"] |
@@ -59,7 +59,7 @@ Every line below ran now, on one SKYVAULT service: the regression first, then th
 | ✅ | Formal Spec §21 Phase G | 同一套 World / Scenario / Execution / Evaluation 規格套用在城市、危機、空域、裝備、後勤、信息環境 | one_scenario_contract: {"city": "tick", "crisis": "phase_event_hybrid", "airspace": "tick", "logistics": "tick", "military": "tick"}; information_environment: urban_crisis_test_001: city.information; equipment: data/virtualtest/profiles |
 | ✅ | Formal Spec §21 Phase H | 裝備 profile 跑過指定 scenario：物理可能、工程值得、戰術有價值、在哪些條件下失敗 | physical: 0.0; engineering: 0.4961; tactical: 1.0; fails_under: ["payload", "heat", "soft_ground", "extended_mission", "supply_disruption", "stairs", "impact"]; judgement: redesign |
 | ✅ | Formal Spec §21 Phase I | NEXUS 下令、判斷是否需要 SKYVAULT、執行、回傳、需要最終判斷時交回 NEXUS / 陛下 | status_report_needs_skyvault: false; plans_run: ["left", "right"]; handed_to: ["NEXUS", "SOVEREIGN"]; required_decision: choose which plan goes ahead (the plans exclude each other) |
-| ✅ | Formal Spec §21 Phase J | 商業版不暴露核心能力、不破壞核心架構、商業場景資料可反哺核心 | shells: {"crisis planning simulator": true, "training simulator": true, "urban resilience simulator": true, "equipment concept screening tool": true, "AI scenario testing platform": true, "risk simulation studio": true}; core_systems_in_commercial: []; fed_back: contribution_cd49b295168b |
+| ✅ | Formal Spec §21 Phase J | 商業版不暴露核心能力、不破壞核心架構、商業場景資料可反哺核心 | shells: {"crisis planning simulator": true, "training simulator": true, "urban resilience simulator": true, "equipment concept screening tool": true, "AI scenario testing platform": true, "risk simulation studio": true}; core_systems_in_commercial: []; fed_back: contribution_cad93b0662dc |
 
 ## SKYVAULT Definition
 
@@ -70,13 +70,22 @@ Every line below ran now, on one SKYVAULT service: the regression first, then th
 | ✅ | Definition Ⅲ | 接口型核心環境：九個系統都不從屬於 SKYVAULT，各自經接口進入世界 | systems_with_their_own_interface: ["AEROGRID", "CYBERHOUND", "EIDEN_01", "HADES", "NEXUS", "SKYFOX", "STARTX", "STAR_GUARD", "TAC_ANGEL"]; external_adapter: true |
 | ✅ | Definition Ⅳ | 三角包：STARTX → SKYVAULT → TAC ANGEL → 運行 → STARTX 重評 → TAC ANGEL 調整 → NEXUS 報告 | steps: ["1. STARTX", "2. SKYVAULT", "3. TAC_ANGEL", "4. SKYVAULT", "5. STARTX", "6. TAC_ANGEL", "7. NEXUS"]; startx_prefers: broad_front; tactics: {"before": 16, "after": 11}; decided_by: ["NEXUS", "SOVEREIGN"]; stand_ins: STARTX and TAC ANGEL are acceptance stand-ins |
 | ✅ | Definition Ⅴ | NEXUS 判斷是否需要 SKYVAULT，需要時才調用 | report_status: false; compare_plans: true |
-| ✅ | Definition Ⅵ.A | 戰術與軍事用途：交火、TAC ANGEL 訓練場、doctrine 比較、軍官復盤、裝備戰術價值 | 交火: ["military_urban_001", "military_squad_001", "military_mountain_001", "military_junction_001"]; TAC ANGEL 訓練場: true; doctrine 比較: true; 軍官復盤: true; 裝備戰術價值: true |
+| ✅ | Definition Ⅵ.A | 戰術與軍事用途：交火、TAC ANGEL 訓練場、doctrine 比較、軍官復盤、裝備戰術價值 | 交火: ["military_urban_001", "military_squad_001", "military_gettysburg_001", "military_mountain_001", "military_junction_001"]; TAC ANGEL 訓練場: true; doctrine 比較: true; 軍官復盤: true; 裝備戰術價值: true |
 | ✅ | Definition Ⅵ.B | 戰略用途：城市接管、戰役節點比較、後勤壓力、強攻 / 封鎖 / 談判 / 先恢復供應 | branches_failure_frequency: {"assault": 0.0, "blockade": 1.0, "negotiate": 0.0, "restore_supply_first": 0.0}; logistics: supply_delay, resource_shortage (city failure variables); handed_to: ["NEXUS", "SOVEREIGN"] |
 | ✅ | Definition Ⅵ.C | 城市 / 治理 / 危機：停電、災害應變、治安恢復、民心與秩序、戰後重建 | 停電: true; 災害應變: ["fire", "flood", "roads"]; 治安恢復: order_not_restored; 民心與秩序: ["inform", "information"]; 戰後重建: ["administration", "industry", "logistics", "medical", "power"] |
 | ✅ | Definition Ⅵ.D | 專業系統：EIDEN-01、AEROGRID、SKYFOX、HADES、CYBERHOUND、未知新系統 | adapters: ["EIDEN_01", "AEROGRID", "SKYFOX", "HADES", "CYBERHOUND"]; unknown_new_systems: external_submission contract + adapter registry |
 | ✅ | Definition Ⅶ | 星衞 virtual test support：三重測試與「可以測什麼」逐項有對應 | kinds: ["EXO / PAX", "MSX / 新 MS", "感測器", "操作流程", "維修流程", "能源系統", "載具"]; conditions_mapped: 26; triple: physical → engineering → tactical |
 | ✅ | Definition Ⅷ | 商業前提：可包裝成 simulation / training / planning / crisis tool，保留 AI-operated world engine 架構 | commercial_products: ["crisis_planning", "urban_resilience", "ai_scenario_testing", "equipment_screening", "training_aar", "risk_studio"]; systems_hidden_from_commercial: ["NEXUS", "STARTX", "TAC_ANGEL", "EIDEN_01", "AEROGRID", "SKYFOX", "HADES", "CYBERHOUND", "STAR_GUARD"]; shared_domains: ["military", "city", "airspace"]; core_kept: internal edition mounts every system |
 | ✅ | Definition Ⅸ | 讓方案在進入現實前接受審判：決策先在世界裡失敗並找出必須修改之處 | ways_plans_are_made_to_fail: 23; what_must_change: ["enemy_reaction_speed breaks the plan at mild: Do not assume a slow enemy: plan for an opponent that hits harder and sooner.", "sensor_failure breaks the plan at severe: Add redundant sensing, or plan engagements that do not rely on long-range accuracy."] |
+
+## Phase 24 — 真實世界輸入（Formal Spec §20 C / §20 D / §3.2 / §11.3）
+
+| | source | check | evidence |
+|---|---|---|---|
+| ✅ | Formal Spec §20 C | GIS：由 OpenStreetMap 與地形高程建立的軍事格子（Gettysburg）與城市 district network（New Orleans），帶 geo_reference 與來源，可以運行 | grid: {"world": "military_gettysburg_001_world", "bbox": [39.80599, -77.23636, 39.8168, -77.21531], "rebuilt_from_osm_and_elevation": true}; network: {"world": "geo_new_orleans_001_world", "districts": 16, "sources": ["openstreetmap", "noaa_storm_events"]}; results: {"gettysburg": "no_winner_duration_limit", "new_orleans": "order_not_restored"} |
+| ✅ | Formal Spec §3.2 / §11.3 | 歷史記錄作為資料來源：五份真實資料集（CDB90、UCDP、FEMA、NOAA、OE-417），每份有授權、取得日期與 §11.3 溯源（historical_record） | datasets: {"cdb90": {"confidence": 0.6, "version": "commit 8d984f1a1ede0d8aed857b330621773ce6dade20"}, "ucdp_ged": {"confidence": 0.8, "version": "26.1"}, "fema_declarations": {"confidence": 0.9, "version": "v2, retrieved 2026-12-04"}, "noaa_storm_events": {"confidence": 0.8, "version": "d2021_c20261119"}, "oe417": {"confidence": 0.7, "version": "Zenodo 15507759 (2025-05-25)"}}; problems: {} |
+| ✅ | Formal Spec §20 D | 外部工程仿真接入：一個 FMU（FMI 2.0）隨世界 tick 共同模擬，結果以 event 寫回，可由 event memory 重建、可重現 | fmu: EquipmentPower; steps: 20; power_spent_at_tick: 6; rebuilt_from_events: true; reproduced: true |
+| ✅ | Formal Spec §11.3 | 用歷史事件驗證模型：先登記的誤差標準、訓練 / 測試分割；未達標準的模型如實標為 not validated | cases: {"military_cdb90": {"verdict": "not_validated", "calibration_adopted": false, "metrics": {"outcome_skill": {"value": -0.69966, "standard": ">= 0.0"}, "exchange_skill": {"value": -0.320655, "standard": ">= 0.0"}, "exchange_trend": {"value": -0.858198, "standard": "same sign and /model - historical/ <= 0.3"}}}, "city_outage_duration": {"verdict": "not_validated", "calibration_adopted": false, "metrics": {"median_in_iqr": {"value": 72.0, "standard": "q25 <= model median <= q75"}, "median_ratio": {"value": 1.559048, "standard": "<= 1.0 (within a factor of two)"}}}}; problems: [] |
 
 # Regression — the Phase 20 checks
 
@@ -104,8 +113,8 @@ Every line below ran now, on one SKYVAULT service: the regression first, then th
 
 | | check | evidence |
 |---|---|---|
-| ✅ | World Contract 完整可用 | scenarios: ["airspace_defence_001", "city_blackout_001", "city_reconstruction_001", "city_takeover_001", "military_junction_001", "military_mountain_001", "military_squad_001", "military_urban_001", "urban_crisis_test_001"]; domains: ["airspace", "city", "military"] |
-| ✅ | Scenario Grammar 完整可用 | versions: 14; unknown_refused: 404 |
+| ✅ | World Contract 完整可用 | scenarios: ["airspace_defence_001", "city_blackout_001", "city_reconstruction_001", "city_takeover_001", "geo_new_orleans_001", "military_gettysburg_001", "military_junction_001", "military_mountain_001", "military_squad_001", "military_urban_001", "urban_crisis_test_001"]; domains: ["airspace", "city", "military"] |
+| ✅ | Scenario Grammar 完整可用 | versions: 16; unknown_refused: 404 |
 | ✅ | Execution Protocol 穩定 | output_hashes: ["1f0a2ea2641a"] |
 | ✅ | Observation Contract 可用 | observer: hades; observations: 26 |
 | ✅ | Action & Consequence Engine 可用 | actions: 193; linked_events: 528 |

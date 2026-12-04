@@ -183,14 +183,57 @@
   },
   "require_external_simulation": {
     "adapter": {
-      "note": "no external simulation adapter is attached (FMI / FMU later)",
+      "answered": [
+        "heat: margin +0.067 is within \u00b10.1"
+      ],
+      "answers": {
+        "energy": {
+          "declared_endurance": 2.0,
+          "hours_powered": 1.3667,
+          "margin": -0.3166,
+          "state_of_charge_left": 0.1
+        },
+        "first_limit": "energy",
+        "heat": {
+          "limit_c": 80.0,
+          "overheats_at_hours": null,
+          "peak_temperature_c": 72.83
+        }
+      },
+      "assumptions": [
+        "thermal mass = mass x 0.6 kJ/(kg K) unless the profile gives thermal_mass",
+        "90% of the battery is usable",
+        "cooling sheds cooling_capacity at the 80 C limit, in proportion to the rise over 25 C"
+      ],
+      "duty": {
+        "hours": 2.0,
+        "power_kw": 400.0,
+        "step_seconds": 60.0
+      },
+      "model": {
+        "fmi_version": "2.0",
+        "guid": "3665a236-f002-11f1-bab1-25bd6fa1bc31",
+        "model": "EquipmentPower",
+        "sha256": "34ecc99b5fc61ebfde21a317ae797000416770ac51fc80e3089608963c52a4b7"
+      },
+      "parameters": {
+        "cooling_capacity": 320.0,
+        "energy_capacity": 600.0,
+        "heat_fraction": 0.75,
+        "thermal_mass": 10800.0,
+        "usable_fraction": 0.9
+      },
       "questions": [
         "stability: margin +0.071 is within \u00b10.1",
         "joint_load: margin -0.056 is within \u00b10.1",
         "heat: margin +0.067 is within \u00b10.1"
       ],
-      "simulator": "stand_in",
-      "status": "not_run"
+      "simulator": "fmu:EquipmentPower",
+      "status": "partially_answered",
+      "unanswered": [
+        "stability: margin +0.071 is within \u00b10.1",
+        "joint_load: margin -0.056 is within \u00b10.1"
+      ]
     },
     "reasons": [
       "stability: margin +0.071 is within \u00b10.1",
