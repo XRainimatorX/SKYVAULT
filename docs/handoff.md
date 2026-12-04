@@ -322,6 +322,8 @@ GitHub Wiki            Phase 0 原稿的存檔，不再更新
 
 兩份創始文件的原文不在 repo（使用者的決定）；它們對系統的要求以可執行的形式存在：`data/v2/spec_acceptance.json`（每條附章節）、`src/skyvault/acceptance/spec_fields.py`（原文範例的欄位）、`failure/taxonomy.py`（§14.2）、`virtualtest/conditions.py`（Definition Ⅶ）、`interface/systems.py` 的 `RETURNS`（§9.2）。改契約前先看這幾個檔。
 
+**下一步（2026-12-04 使用者定的順序）見 [`plan/next_phases.md`](plan/next_phases.md)：真實世界輸入 + 歷史資料 → 重寫路線圖 → 資料產生器 → 世界生成（開始前先問使用者）。**
+
 之後的變更先讀：
 
 ```text
