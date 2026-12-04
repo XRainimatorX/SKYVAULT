@@ -77,7 +77,8 @@ def play(
             )
         tick += 1
     package = ground.package
-    assert package is not None
+    if package is None:
+        raise RuntimeError("the episode did not end")
     labels = run_labels(package, ground.scenario)
     bucket, reason = bucket_of(package, labels)
     return {

@@ -183,7 +183,8 @@ class TrainingGround:
     # ── what the learner may see ────────────────────────────────────────────
     def _observe(self) -> tuple[dict[str, list[float]], dict[str, dict[str, Any]]]:
         engine = self.engine
-        assert engine is not None
+        if engine is None:
+            raise RuntimeError("reset() the training ground first")
         world = engine.world
         history = dict(engine.observed)
         history[world.tick] = world.snapshot()["entities"]
@@ -216,7 +217,8 @@ class TrainingGround:
 
     def episode_summary(self) -> dict[str, Any]:
         """What the episode was and how it ended (after the last step)."""
-        assert self.package is not None
+        if self.package is None:
+            raise RuntimeError("the episode has not ended")
         return {
             "draw": copy.deepcopy(self.draw),
             "faction": self.side,
