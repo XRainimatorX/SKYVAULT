@@ -18,4 +18,4 @@ output/training/
 skyvault.sqlite
 
 # Raw historical and GIS downloads written by scripts/data/fetch_*.py (large; refetch them)
-data/raw/
+data/raw

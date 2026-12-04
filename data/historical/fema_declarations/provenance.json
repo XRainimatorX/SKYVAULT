@@ -1,0 +1,27 @@
+{
+  "scenario_id": null,
+  "sources": [
+    {
+      "source_id": "fema_declarations",
+      "source_type": "historical_record",
+      "timestamp": "2026-12-04",
+      "confidence": 0.9,
+      "version": "v2, retrieved 2026-12-04",
+      "modified_by": "scripts/data/extract_historical.py"
+    }
+  ],
+  "timestamps": {
+    "retrieved": "2026-12-04"
+  },
+  "confidence": {
+    "fema_declarations": 0.9
+  },
+  "modified_by": "scripts/data/extract_historical.py",
+  "input_version": "v2, retrieved 2026-12-04",
+  "reliability_notes": [
+    "Administrative records: dates are exact; incident periods are as declared, not as measured."
+  ],
+  "missing_data": [
+    "incident_end is empty for incidents FEMA still lists as continuing"
+  ]
+}
