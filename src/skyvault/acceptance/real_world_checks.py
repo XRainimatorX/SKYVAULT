@@ -37,6 +37,41 @@ COSIM = {
 }
 
 
+def gis_space(s: Service, shared: dict[str, Any]) -> dict[str, Any]:
+    from ..domains.city.geo import geo_city_scenarios
+    from ..geo.site import grid_spec
+
+    military = reference_scenarios()["military_gettysburg_001/v0.1.json"]
+    city = geo_city_scenarios()["geo_new_orleans_001"]
+    grid = military["world_contract"]["space_model"]
+    network = city["world_contract"]["space_model"]
+    rebuilt = grid_spec("gettysburg")["map"] == (
+        military["world_contract"]["environment_state"]["terrain"]["rows"]
+    )
+    runs = {
+        name: SkyVaultEngine(copy.deepcopy(scenario)).run()["evaluation_result"][
+            "winner_or_result"
+        ]
+        for name, scenario in (("gettysburg", military), ("new_orleans", city))
+    }
+    return {
+        "passed": rebuilt
+        and grid["geo_reference"]["cell_size_m"] > 0
+        and set(network["geo_reference"]["node_coordinates"]) == set(network["nodes"])
+        and all(runs.values()),
+        "evidence": {
+            "grid": {"world": military["world_contract"]["world_id"],
+                     "bbox": grid["geo_reference"]["bbox"],
+                     "rebuilt_from_osm_and_elevation": rebuilt},
+            "network": {"world": city["world_contract"]["world_id"],
+                        "districts": len(network["nodes"]),
+                        "sources": [x["id"] for x in
+                                    network["geo_reference"]["sources"]]},
+            "results": runs,
+        },  # fmt: skip
+    }
+
+
 def historical_records(s: Service, shared: dict[str, Any]) -> dict[str, Any]:
     problems = {name: dataset_problems(name) for name in DATASETS}
     sources = {name: provenance_source(name) for name in DATASETS}
@@ -167,6 +202,7 @@ def _claims(report: dict[str, Any]) -> list[str]:
 
 
 REAL_WORLD_CHECKS = {
+    "gis_space": gis_space,
     "historical_records": historical_records,
     "external_cosimulation": external_cosimulation,
     "historical_validation": historical_validation,

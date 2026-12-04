@@ -121,6 +121,8 @@ def build_city_scenario(
     }
     if world.get("units"):
         space["units"] = list(world["units"])
+    if world.get("geo_reference"):  # Phase 24: a city drawn from GIS data
+        space["geo_reference"] = copy.deepcopy(world["geo_reference"])
     time_model = copy.deepcopy(
         world.get("time_model") or {"type": "tick", "max_ticks": spec["max_ticks"]}
     )

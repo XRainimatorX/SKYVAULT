@@ -73,3 +73,57 @@ def test_the_real_world_runs_and_reproduces():
 def test_a_space_without_geo_reference_is_unchanged():
     world = json.loads((REPO / "data/worlds/military_urban_001_world.json").read_text())
     assert "geo_reference" not in world["space_model"]
+
+
+def test_the_new_orleans_spec_and_files_are_rebuilt_from_the_committed_data():
+    from skyvault.domains.city.geo import city_files
+    from skyvault.geo.site import city_spec
+
+    site = load_site("new_orleans")
+    spec = json.loads((REPO / site["spec_file"]).read_text(encoding="utf-8"))
+    assert spec == city_spec("new_orleans")
+    for path, document in city_files().items():
+        assert (
+            json.loads((REPO / "data" / path).read_text(encoding="utf-8")) == document
+        )
+
+
+def test_new_orleans_is_its_osm_districts_substations_and_roads():
+    from skyvault.geo.site import city_spec
+
+    spec = city_spec("new_orleans")
+    found = json.loads((GEO / "new_orleans" / "features.json").read_text())
+    assert len(spec["districts"]) == len(found["places"]) == 16
+    served = [d for s in spec["power"]["substations"] for d in s["serves"]]
+    assert sorted(served) == sorted(d["id"] for d in spec["districts"])  # each once
+    osm_substations = {s["id"] for s in found["substations"]}
+    assert {s["id"] for s in spec["power"]["substations"]} <= osm_substations
+    linked = {d for a, b, _ in spec["roads"] for d in (a, b)}
+    assert linked == {d["id"] for d in spec["districts"]}  # the road graph reaches all
+    geo = spec["world"]["geo_reference"]
+    assert set(geo["node_coordinates"]) == linked
+
+
+def test_the_flood_is_the_noaa_storm_surge():
+    site = load_site("new_orleans")
+    record = site["historical_record"]
+    surge = next(
+        r
+        for r in load("noaa_storm_events")["records"]
+        if r["event_type"] == record["event_type"]
+        and r["cz_name"] == record["cz_name"]
+        and r["begin"] == record["begin"]
+    )
+    flood = site["spec"]["disasters"][0]
+    assert float(surge["hours"]) == 72.0 == flood["duration"] * 6
+    assert flood["district"] == "new_orleans_east"
+
+
+def test_new_orleans_runs_and_the_flooded_district_goes_dark_while_it_lasts():
+    from skyvault.validation.city import dark_spells
+
+    scenario = load_scenario(REPO / "data/scenarios/geo_new_orleans_001/v0.1.json")
+    package = SkyVaultEngine(scenario).run()
+    spells = dark_spells(package)
+    east = [s for s in spells if s[0] == "new_orleans_east"]
+    assert east and east[0][2] - east[0][1] >= 72  # hours on this clock

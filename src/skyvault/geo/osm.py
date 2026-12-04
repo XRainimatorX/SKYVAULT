@@ -93,3 +93,17 @@ def classified(features: list[dict[str, Any]], classes: dict[str, list]) -> list
                 )
                 break
     return out
+
+
+def thinned(coords: list[list[float]], metres: float) -> list[list[float]]:
+    """A polyline keeping its ends and each vertex `metres` from the last kept."""
+    from .reference import haversine_m
+
+    if len(coords) <= 2:
+        return [list(c) for c in coords]
+    kept = [list(coords[0])]
+    for point in coords[1:-1]:
+        if haversine_m(kept[-1][0], kept[-1][1], point[0], point[1]) >= metres:
+            kept.append(list(point))
+    kept.append(list(coords[-1]))
+    return kept

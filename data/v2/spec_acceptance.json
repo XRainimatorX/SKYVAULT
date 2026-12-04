@@ -260,6 +260,11 @@
   ],
   "real_world": [
     {
+      "id": "gis_space",
+      "source": "Formal Spec §20 C",
+      "title": "GIS：由 OpenStreetMap 與地形高程建立的軍事格子（Gettysburg）與城市 district network（New Orleans），帶 geo_reference 與來源，可以運行"
+    },
+    {
       "id": "historical_records",
       "source": "Formal Spec §3.2 / §11.3",
       "title": "歷史記錄作為資料來源：五份真實資料集（CDB90、UCDP、FEMA、NOAA、OE-417），每份有授權、取得日期與 §11.3 溯源（historical_record）"
