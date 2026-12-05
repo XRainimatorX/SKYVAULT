@@ -1,0 +1,121 @@
+{
+  "benchmark_id": "worldgen_benchmark",
+  "version": "1.0",
+  "description": "The value each request states in its text, per draft field. A list means any of its values is right (the text gives a range). A field the text does not state is not listed and is not scored: the template keeps it. Fields a STARTX assumption or a real-data record set are not scored here: no extractor reads them from text.",
+  "gold": {
+    "bm_mil_01": {
+      "domain": "military",
+      "site": "junction",
+      "attacker_units": 12,
+      "defender_units": 5,
+      "defender_mission": "delay",
+      "attacker_doctrine": "aggressive",
+      "duration_ticks": 30
+    },
+    "bm_mil_02": {
+      "domain": "military",
+      "site": "mountain",
+      "attacker_units": 9,
+      "defender_units": 6,
+      "defender_mission": "hold",
+      "defender_doctrine": "defensive",
+      "duration_ticks": 25
+    },
+    "bm_mil_03": {
+      "domain": "military",
+      "site": "gettysburg",
+      "duration_ticks": 40
+    },
+    "bm_mil_04": {
+      "domain": "military",
+      "site": "courtyard",
+      "attacker_units": 8,
+      "attacker_doctrine": "overwatch",
+      "defender_units": [
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    "bm_mil_05": {
+      "domain": "military",
+      "site": "open_field",
+      "attacker_units": 6,
+      "defender_units": 6,
+      "attacker_doctrine": "aggressive",
+      "defender_doctrine": "aggressive",
+      "duration_ticks": 20
+    },
+    "bm_city_01": {
+      "domain": "city",
+      "site": "harbor_city",
+      "hazard": "flood",
+      "hazard_target": "harbor",
+      "hazard_onset_tick": 3,
+      "hazard_duration_ticks": 10,
+      "hazard_severity": 0.7,
+      "repair_crews": 2,
+      "duration_ticks": 40
+    },
+    "bm_city_02": {
+      "domain": "city",
+      "site": "harbor_city",
+      "hazard": "fire",
+      "hazard_target": "works",
+      "hazard_onset_tick": 6,
+      "hazard_duration_ticks": 4,
+      "hazard_severity": 0.5,
+      "repair_crews": 1,
+      "duration_ticks": 30
+    },
+    "bm_city_03": {
+      "domain": "city",
+      "site": "harbor_city",
+      "hazard": "substation_failure",
+      "hazard_target": "sub_center",
+      "hazard_onset_tick": 5,
+      "duration_ticks": 30
+    },
+    "bm_city_04": {
+      "domain": "city",
+      "site": "new_orleans",
+      "hazard": "flood",
+      "hazard_target": "new_orleans_east",
+      "hazard_onset_tick": 2,
+      "hazard_duration_ticks": 12,
+      "hazard_severity": 0.8,
+      "repair_crews": 3
+    },
+    "bm_air_01": {
+      "domain": "airspace",
+      "site": "power_station",
+      "waves": 3,
+      "drones_per_wave": 4,
+      "altitude": "low",
+      "first_wave_tick": 2,
+      "target": "power_station",
+      "duration_ticks": 30
+    },
+    "bm_air_02": {
+      "domain": "airspace",
+      "site": "power_station",
+      "waves": 2,
+      "drones_per_wave": 6,
+      "altitude": "medium",
+      "first_wave_tick": 5,
+      "target": "command_post"
+    },
+    "bm_air_03": {
+      "domain": "airspace",
+      "site": "power_station",
+      "waves": [
+        2,
+        3
+      ],
+      "drones_per_wave": 5,
+      "altitude": "low",
+      "target": "command_post"
+    }
+  }
+}

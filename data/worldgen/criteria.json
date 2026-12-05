@@ -1,0 +1,51 @@
+{
+  "criteria_id": "worldgen_criteria",
+  "version": "1.0",
+  "registered": "2026-12-05",
+  "description": "Pre-registered before any model ran on the benchmark (Phase 26, issue #42). Results are judged against these numbers as written; a later change is a new version with its own ADR, and the 1.0 results stay as they were.",
+  "benchmark": "data/worldgen/benchmark/requests.json",
+  "gold": "data/worldgen/benchmark/gold.json",
+  "metrics": {
+    "validity": {
+      "definition": "Share of benchmark requests for which the pipeline returns a world that passes the world contract, the section 3.3 scenario contract, compile_scenario and a trial run of every branch.",
+      "standard": 1.0,
+      "applies_to": "every backend, including the rule extractor"
+    },
+    "field_accuracy": {
+      "definition": "Correct draft values over gold values, pooled across the twelve requests (82 values). A value is correct when it equals the gold value (or one of a gold list); a number is compared exactly; a missing value is wrong.",
+      "standard": 0.8
+    },
+    "citation_precision": {
+      "definition": "Quotes the extractor gives that appear, after whitespace and case normalisation, in the text of the source it names, over all quotes it gives.",
+      "standard": 0.9
+    }
+  },
+  "qualification": {
+    "rule": "A model family qualifies as a default backend when its field_accuracy and citation_precision both meet their standards on the benchmark.",
+    "if_none_qualifies": "Generation keeps running, but every value an LLM extracts has its confidence capped at 0.5, which sends the world to review (risk trigger low_confidence).",
+    "swap": "At least two model families from different organisations and countries run the whole benchmark through the same interface; each one's validity must be 1.0."
+  },
+  "confidence": {
+    "threshold": 0.6,
+    "text_quote_verified": {"NEXUS": 0.9, "manual_input": 0.9},
+    "intel_reliability": {"A": 0.95, "B": 0.85, "C": 0.7, "D": 0.5, "E": 0.3, "F": 0.5},
+    "intel_credibility": {"1": 1.0, "2": 0.9, "3": 0.75, "4": 0.5, "5": 0.3, "6": 0.6},
+    "quote_not_verified": 0.3,
+    "alternatives_factor": 0.5,
+    "extractors_disagree_factor": 0.7,
+    "real_data": 0.9,
+    "startx_assumption": "the assumption's own probability"
+  },
+  "branching": {
+    "seeds_per_branch": 5,
+    "max_branches": 8,
+    "divergence_metric": "the spread (max - min) across branches of the pass rate: the share of seeds whose evaluation_result.overall_judgement.status is pass (the evaluation every domain already writes); the spread of the mean overall_score is reported beside it but does not decide",
+    "divergence_threshold": 0.25
+  },
+  "review_triggers": {
+    "low_confidence": "any value taken from an input has confidence below the threshold",
+    "missing_source": "any value taken from an input names no source, or a source the request does not contain",
+    "sensitive_input": "the request carries EIDEN-01 intelligence or a STARTX branch",
+    "branch_divergence": "the branches' divergence exceeds the threshold"
+  }
+}
