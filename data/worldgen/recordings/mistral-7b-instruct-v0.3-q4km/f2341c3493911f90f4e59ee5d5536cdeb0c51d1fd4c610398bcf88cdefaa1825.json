@@ -1,0 +1,316 @@
+{
+ "completion": {
+  "completion_tokens": 343,
+  "model_id": "mistral-7b-instruct-v0.3-q4km",
+  "prompt_tokens": 436,
+  "replayed": false,
+  "runtime": {
+   "llama_cpp_python": "0.3.38"
+  },
+  "seconds": 87.208,
+  "text": "{ \"duration_ticks\": {\"value\": 30, \"quote\": \"The simulation lasts for 30 turns.\" ,\"source\": \"NEXUS-bc02\" ,\"alternatives\": []}, \"hazard\": {\"value\": \"fire\", \"quote\": \"The hazard is a fire.\", \"source\": \"NEXUS-task\", \"alternatives\": [\"flood\", \"substation_failure\"]}, \"hazard_target\": {\"value\": \"works\", \"quote\": \"The fire strikes the Industrial Works.\", \"source\": \"NEXUS-task\", \"alternatives\": [\"center\", \"market\", \"harbor\", \"north\"]}, \"hazard_onset_tick\": {\"value\": 6, \"quote\": \"The fire starts in the 6th turn.\", \"source\": \"NEXUS-task\", \"alternatives\": []}, \"hazard_duration_ticks\": {\"value\": 4, \"quote\": \"The fire lasts for 4 turns.\", \"source\": \"NEXUS-task\", \"alternatives\": []}, \"hazard_severity\": {\"value\": 0.5, \"quote\": \"The fire has a severity of 0.5.\", \"source\": \"NEXUS-task\", \"alternatives\": []}, \"repair_crews\": {\"value\": 1, \"quote\": \"The city has only 1 repair crew.\", \"source\": \"NEXUS-task\", \"alternatives\": []} }",
+  "weights_sha256": "1270d22c0fbb3d092fb725d4d96c457b7b687a5f5a715abe1e818da303e562b6"
+ },
+ "key": "f2341c3493911f90f4e59ee5d5536cdeb0c51d1fd4c610398bcf88cdefaa1825",
+ "messages": [
+  {
+   "content": "You read orders and intelligence for the SKYVAULT simulator and fill in a world draft. Use only what the sources say. For every field give: value (null when no source states it), quote (the exact words in the source that state it, copied character for character), source (the source id, without brackets) and alternatives (when a source gives a range or several possibilities, every possible value; otherwise an empty list). Answer with JSON only.",
+   "role": "system"
+  },
+  {
+   "content": "Sources:\n[NEXUS-bc02] (NEXUS task) 工業區在第 6 回合發生火災，嚴重度 0.5，持續 4 回合；城市只有 1 個修復班，模擬 30 回合。\n\nSite harbor_city (city): A fictional harbour city of eight districts with one power plant and four substations.\nPlaces:\n- center: Old Center, 舊城區\n- market: Market Quarter, 市場區\n- harbor: Harbor, 港區\n- north: North Residential, 北住宅區\n- east: East Residential, 東住宅區\n- south: South Slums, 南貧民區\n- west: West Suburbs, 西郊\n- works: Industrial Works, 工業區\n- sub_center: Old Center substation, 舊城區變電站\n- sub_north: North substation, 北變電站\n- sub_south: South substation, 南變電站\n- sub_works: Works substation, 工業區變電站\n\nFields:\n- duration_ticks: how many turns, ticks or phases the run lasts\n- hazard: flood, fire, or substation_failure (an attack or sabotage on a substation)\n- hazard_target: the place id the hazard strikes\n- hazard_onset_tick: the tick or phase the hazard starts\n- hazard_duration_ticks: how many ticks or phases the hazard lasts\n- hazard_severity: the hazard's severity between 0 and 1\n- repair_crews: how many repair crews the city has\n\nFill in every field.",
+   "role": "user"
+  }
+ ],
+ "schema": {
+  "properties": {
+   "duration_ticks": {
+    "properties": {
+     "alternatives": {
+      "items": {
+       "type": "integer"
+      },
+      "maxItems": 4,
+      "type": "array"
+     },
+     "quote": {
+      "type": "string"
+     },
+     "source": {
+      "type": "string"
+     },
+     "value": {
+      "anyOf": [
+       {
+        "type": "integer"
+       },
+       {
+        "type": "null"
+       }
+      ]
+     }
+    },
+    "required": [
+     "value",
+     "quote",
+     "source",
+     "alternatives"
+    ],
+    "type": "object"
+   },
+   "hazard": {
+    "properties": {
+     "alternatives": {
+      "items": {
+       "enum": [
+        "flood",
+        "fire",
+        "substation_failure"
+       ],
+       "type": "string"
+      },
+      "maxItems": 4,
+      "type": "array"
+     },
+     "quote": {
+      "type": "string"
+     },
+     "source": {
+      "type": "string"
+     },
+     "value": {
+      "anyOf": [
+       {
+        "enum": [
+         "flood",
+         "fire",
+         "substation_failure"
+        ],
+        "type": "string"
+       },
+       {
+        "type": "null"
+       }
+      ]
+     }
+    },
+    "required": [
+     "value",
+     "quote",
+     "source",
+     "alternatives"
+    ],
+    "type": "object"
+   },
+   "hazard_duration_ticks": {
+    "properties": {
+     "alternatives": {
+      "items": {
+       "type": "integer"
+      },
+      "maxItems": 4,
+      "type": "array"
+     },
+     "quote": {
+      "type": "string"
+     },
+     "source": {
+      "type": "string"
+     },
+     "value": {
+      "anyOf": [
+       {
+        "type": "integer"
+       },
+       {
+        "type": "null"
+       }
+      ]
+     }
+    },
+    "required": [
+     "value",
+     "quote",
+     "source",
+     "alternatives"
+    ],
+    "type": "object"
+   },
+   "hazard_onset_tick": {
+    "properties": {
+     "alternatives": {
+      "items": {
+       "type": "integer"
+      },
+      "maxItems": 4,
+      "type": "array"
+     },
+     "quote": {
+      "type": "string"
+     },
+     "source": {
+      "type": "string"
+     },
+     "value": {
+      "anyOf": [
+       {
+        "type": "integer"
+       },
+       {
+        "type": "null"
+       }
+      ]
+     }
+    },
+    "required": [
+     "value",
+     "quote",
+     "source",
+     "alternatives"
+    ],
+    "type": "object"
+   },
+   "hazard_severity": {
+    "properties": {
+     "alternatives": {
+      "items": {
+       "type": "number"
+      },
+      "maxItems": 4,
+      "type": "array"
+     },
+     "quote": {
+      "type": "string"
+     },
+     "source": {
+      "type": "string"
+     },
+     "value": {
+      "anyOf": [
+       {
+        "type": "number"
+       },
+       {
+        "type": "null"
+       }
+      ]
+     }
+    },
+    "required": [
+     "value",
+     "quote",
+     "source",
+     "alternatives"
+    ],
+    "type": "object"
+   },
+   "hazard_target": {
+    "properties": {
+     "alternatives": {
+      "items": {
+       "enum": [
+        "center",
+        "east",
+        "harbor",
+        "market",
+        "north",
+        "south",
+        "sub_center",
+        "sub_north",
+        "sub_south",
+        "sub_works",
+        "west",
+        "works"
+       ],
+       "type": "string"
+      },
+      "maxItems": 4,
+      "type": "array"
+     },
+     "quote": {
+      "type": "string"
+     },
+     "source": {
+      "type": "string"
+     },
+     "value": {
+      "anyOf": [
+       {
+        "enum": [
+         "center",
+         "east",
+         "harbor",
+         "market",
+         "north",
+         "south",
+         "sub_center",
+         "sub_north",
+         "sub_south",
+         "sub_works",
+         "west",
+         "works"
+        ],
+        "type": "string"
+       },
+       {
+        "type": "null"
+       }
+      ]
+     }
+    },
+    "required": [
+     "value",
+     "quote",
+     "source",
+     "alternatives"
+    ],
+    "type": "object"
+   },
+   "repair_crews": {
+    "properties": {
+     "alternatives": {
+      "items": {
+       "type": "integer"
+      },
+      "maxItems": 4,
+      "type": "array"
+     },
+     "quote": {
+      "type": "string"
+     },
+     "source": {
+      "type": "string"
+     },
+     "value": {
+      "anyOf": [
+       {
+        "type": "integer"
+       },
+       {
+        "type": "null"
+       }
+      ]
+     }
+    },
+    "required": [
+     "value",
+     "quote",
+     "source",
+     "alternatives"
+    ],
+    "type": "object"
+   }
+  },
+  "required": [
+   "duration_ticks",
+   "hazard",
+   "hazard_target",
+   "hazard_onset_tick",
+   "hazard_duration_ticks",
+   "hazard_severity",
+   "repair_crews"
+  ],
+  "type": "object"
+ },
+ "seed": 0
+}
