@@ -14,7 +14,7 @@
 |---|---|---|
 | 有真實資料輸入的模擬環境 | Spec §0、§3.2、§11.3、§20C、§20D | **有了**：GIS 世界、FMU、五份歷史資料。量化驗證跑了，但軍事與城市模型都 not validated |
 | 資料產生器 | Definition Ⅳ（可重跑的戰術訓練場、state-action-outcome）、§20E、§20B | 只能匯出 state-action-outcome；沒有訓練環境介面，batch 規模小 |
-| 世界生成器 | Definition 核心定義（可計算世界生成）、§19 情報轉 scenario、§20E | 沒有；世界都是人寫的 spec 或 GIS 抽取 |
+| 世界生成器 | Definition 核心定義（可計算世界生成）、§19 情報轉 scenario、§20E | Phase 26 後**有了**：四種輸入 → 草稿 → 標準格式的世界，分支與送審；三個 open-weights 模型在基準上都不合格，所以模型生成的世界一律送審 |
 
 ### 還沒做的（Phase 24 結束時）
 
@@ -36,7 +36,7 @@
 | 順序 | Phase | 名稱 | 人話 | 為什麼在這裡 |
 |---|---|---|---|---|
 | 1 | 25 | Data Generator v2.5（TAC ANGEL 訓練場） | 把 SKYVAULT 變成可以大量產生資料的訓練場：任何外部學習者都能 reset / step 一個世界，看到自己的觀測，交出行動，拿回獎勵；世界可以隨機化，平行跑上千場 | 使用者定的第 3 步 |
-| 2 | 26 | World Generation v2.6（AI-operated） | 讓 SKYVAULT 自己生成世界：從情報、地圖、歷史資料與自然語言描述生成 World Contract 與 scenario，附信心與來源 | 使用者定的第 4 步；**開工前停下來問使用者** |
+| 2 | 26 | World Generation v2.6（AI-operated） | 讓 SKYVAULT 自己生成世界：從情報、地圖、歷史資料與自然語言描述生成 World Contract 與 scenario，附信心與來源 | 使用者定的第 4 步；已問使用者並完成（#42、ADR 028） |
 | 3 | 27 | Historically Grounded Models v2.7 | 補上 Phase 24 量出的缺口：軍事的正面寬度、撤退決定、投入程度；城市的修復班數量與排隊。重新登記 criteria 1.1，保留 1.0 的結果 | 訓練場與世界生成產出的東西都繼承模型的可信度；越早補越好，但前兩步是使用者定的順序 |
 | 4 | 28 | Data Layer v2.8 | event memory 與時間序列進 time-series DB、因果鏈與世界關係進 graph DB、大型產物進 object storage、資料集與 run 進 metadata registry | Phase 25 的資料量會讓 JSONL / SQLite 不夠用 |
 | 5 | 29 | Integration Layer v2.9 | message bus（NATS 或 Kafka）、gRPC、WebSocket 推送、API 版本化 | 外部系統（TAC ANGEL、NEXUS）的長連線與大量 step |

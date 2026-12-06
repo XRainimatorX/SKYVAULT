@@ -176,6 +176,8 @@ Phase 24 再發現：**模型和歷史的差距，先問是係數還是結構。
 
 Phase 25 再發現：**任何會被最佳化的量，先用「什麼都不做」和「亂做」量一次。** 訓練場第一版的獎勵只算損失，學習者四代就學會什麼都不做（Phase 7 標的刷分）；加了 potential-based 的接近目標項才學得動。隨機化的每個維度先問對受控方有沒有作用（學習者那方的 doctrine 沒有）；推送前也要跑 bandit。
 
+Phase 26 再發現：**「有來源」要有反例：引用存在、卻沒說出這個值。** 小模型會整句引用、填一個句子裡沒有的值；Mistral 欄位最準，卻幾乎每個引用都是自己改寫的。只看正確率會選錯模型。小模型在多選一時偏向清單的第一個選項，選項順序也是 prompt 的一部分。跑模型的工作先讓它能中斷後接著跑（錄音即快取）；一個分支被 builder 拒絕不能拖垮整個生成。
+
 **reference run 被釘住了。** `tests/fixtures/reference_trace.json` 記錄 97 筆 event 的 (time, type, actor, target, data) 與整包去 uuid 後的雜湊。模擬行為有任何變化，`test_reference_run_matches_the_committed_trace` 就紅。刻意改變時用 `python3 tests/reference_trace.py > tests/fixtures/reference_trace.json` 重新產生，並在完成報告記錄新舊數字。
 
 ---
