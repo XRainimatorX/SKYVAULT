@@ -1,0 +1,271 @@
+{
+ "completion": {
+  "completion_tokens": 198,
+  "model_id": "llama3.2-3b-instruct-q4km",
+  "prompt_tokens": 316,
+  "replayed": false,
+  "runtime": {
+   "llama_cpp_python": "0.3.38"
+  },
+  "seconds": 25.614,
+  "text": "{\"duration_ticks\": {\"value\": 30, \"quote\": \"模擬 30 回合\", \"source\": \"NEXUS-bc02\", \"alternatives\": []}, \"attacker_units\": {\"value\": null, \"quote\": \"\", \"source\": \"NEXUS-bc02\", \"alternatives\": []}, \"defender_units\": {\"value\": null, \"quote\": \"\", \"source\": \"NEXUS-bc02\", \"alternatives\": []}, \"defender_mission\": {\"value\": null, \"quote\": \"\", \"source\": \"NEXUS-bc02\", \"alternatives\": []}, \"attacker_doctrine\": {\"value\": null, \"quote\": \"\", \"source\": \"NEXUS-bc02\", \"alternatives\": []}, \"defender_doctrine\": {\"value\": null, \"quote\": \"\", \"source\": \"NEXUS-bc02\", \"alternatives\": []}}",
+  "weights_sha256": "6c1a2b41161032677be168d354123594c0e6e67d2b9227c84f296ad037c728ff"
+ },
+ "key": "72004694df68d2aa8606fa105024fc8cb0acf4fb3007a2ea78ba93cb7d68fba2",
+ "messages": [
+  {
+   "content": "You read orders and intelligence for the SKYVAULT simulator and fill in a world draft. Use only what the sources say. For every field give: value (null when no source states it), quote (the exact words in the source that state it, copied character for character), source (the source id, without brackets) and alternatives (when a source gives a range or several possibilities, every possible value; otherwise an empty list). Answer with JSON only.",
+   "role": "system"
+  },
+  {
+   "content": "Sources:\n[NEXUS-bc02] (NEXUS task) 工業區在第 6 回合發生火災，嚴重度 0.5，持續 4 回合；城市只有 1 個修復班，模擬 30 回合。\n\nSite junction (military): A road junction across a single bridge over a river; the attacker comes from the west.\n\nFields:\n- duration_ticks: how many turns, ticks or phases the run lasts\n- attacker_units: how many soldiers or units the attacking side has\n- defender_units: how many soldiers or units the defending side has\n- defender_mission: hold (keep the position) or delay (a delaying action)\n- attacker_doctrine: the attacker's doctrine: aggressive, overwatch or defensive\n- defender_doctrine: the defender's doctrine: aggressive, overwatch or defensive\n\nFill in every field.",
+   "role": "user"
+  }
+ ],
+ "schema": {
+  "properties": {
+   "attacker_doctrine": {
+    "properties": {
+     "alternatives": {
+      "items": {
+       "enum": [
+        "aggressive",
+        "overwatch",
+        "defensive"
+       ],
+       "type": "string"
+      },
+      "maxItems": 4,
+      "type": "array"
+     },
+     "quote": {
+      "type": "string"
+     },
+     "source": {
+      "type": "string"
+     },
+     "value": {
+      "anyOf": [
+       {
+        "enum": [
+         "aggressive",
+         "overwatch",
+         "defensive"
+        ],
+        "type": "string"
+       },
+       {
+        "type": "null"
+       }
+      ]
+     }
+    },
+    "required": [
+     "value",
+     "quote",
+     "source",
+     "alternatives"
+    ],
+    "type": "object"
+   },
+   "attacker_units": {
+    "properties": {
+     "alternatives": {
+      "items": {
+       "type": "integer"
+      },
+      "maxItems": 4,
+      "type": "array"
+     },
+     "quote": {
+      "type": "string"
+     },
+     "source": {
+      "type": "string"
+     },
+     "value": {
+      "anyOf": [
+       {
+        "type": "integer"
+       },
+       {
+        "type": "null"
+       }
+      ]
+     }
+    },
+    "required": [
+     "value",
+     "quote",
+     "source",
+     "alternatives"
+    ],
+    "type": "object"
+   },
+   "defender_doctrine": {
+    "properties": {
+     "alternatives": {
+      "items": {
+       "enum": [
+        "aggressive",
+        "overwatch",
+        "defensive"
+       ],
+       "type": "string"
+      },
+      "maxItems": 4,
+      "type": "array"
+     },
+     "quote": {
+      "type": "string"
+     },
+     "source": {
+      "type": "string"
+     },
+     "value": {
+      "anyOf": [
+       {
+        "enum": [
+         "aggressive",
+         "overwatch",
+         "defensive"
+        ],
+        "type": "string"
+       },
+       {
+        "type": "null"
+       }
+      ]
+     }
+    },
+    "required": [
+     "value",
+     "quote",
+     "source",
+     "alternatives"
+    ],
+    "type": "object"
+   },
+   "defender_mission": {
+    "properties": {
+     "alternatives": {
+      "items": {
+       "enum": [
+        "hold",
+        "delay"
+       ],
+       "type": "string"
+      },
+      "maxItems": 4,
+      "type": "array"
+     },
+     "quote": {
+      "type": "string"
+     },
+     "source": {
+      "type": "string"
+     },
+     "value": {
+      "anyOf": [
+       {
+        "enum": [
+         "hold",
+         "delay"
+        ],
+        "type": "string"
+       },
+       {
+        "type": "null"
+       }
+      ]
+     }
+    },
+    "required": [
+     "value",
+     "quote",
+     "source",
+     "alternatives"
+    ],
+    "type": "object"
+   },
+   "defender_units": {
+    "properties": {
+     "alternatives": {
+      "items": {
+       "type": "integer"
+      },
+      "maxItems": 4,
+      "type": "array"
+     },
+     "quote": {
+      "type": "string"
+     },
+     "source": {
+      "type": "string"
+     },
+     "value": {
+      "anyOf": [
+       {
+        "type": "integer"
+       },
+       {
+        "type": "null"
+       }
+      ]
+     }
+    },
+    "required": [
+     "value",
+     "quote",
+     "source",
+     "alternatives"
+    ],
+    "type": "object"
+   },
+   "duration_ticks": {
+    "properties": {
+     "alternatives": {
+      "items": {
+       "type": "integer"
+      },
+      "maxItems": 4,
+      "type": "array"
+     },
+     "quote": {
+      "type": "string"
+     },
+     "source": {
+      "type": "string"
+     },
+     "value": {
+      "anyOf": [
+       {
+        "type": "integer"
+       },
+       {
+        "type": "null"
+       }
+      ]
+     }
+    },
+    "required": [
+     "value",
+     "quote",
+     "source",
+     "alternatives"
+    ],
+    "type": "object"
+   }
+  },
+  "required": [
+   "duration_ticks",
+   "attacker_units",
+   "defender_units",
+   "defender_mission",
+   "attacker_doctrine",
+   "defender_doctrine"
+  ],
+  "type": "object"
+ },
+ "seed": 0
+}
