@@ -1,0 +1,271 @@
+{
+ "completion": {
+  "completion_tokens": 330,
+  "model_id": "mistral-7b-instruct-v0.3-q4km",
+  "prompt_tokens": 228,
+  "replayed": false,
+  "runtime": {
+   "llama_cpp_python": "0.3.38"
+  },
+  "seconds": 77.257,
+  "text": "{ \"duration_ticks\": {\"value\": 40, \"quote\": \"The simulation will last for 40 turns.\" ,\"source\": \"NEXUS-bm03\" ,\"alternatives\": []}, \"attacker_units\": {\"value\": 90000, \"quote\": \"The attacking side has a force of 90,000 units.\" ,\"source\": \"NEXUS-bm03\" ,\"alternatives\": []}, \"defender_units\": {\"value\": 53000, \"quote\": \"The defending side has a force of 53,000 units.\" ,\"source\": \"NEXUS-bm03\" ,\"alternatives\": []}, \"defender_mission\": {\"value\": \"hold\", \"quote\": \"The defending side's mission is to hold the position.\" ,\"source\": \"NEXUS-bm03\" ,\"alternatives\": [\"delay\"]}, \"attacker_doctrine\": {\"value\": \"aggressive\", \"quote\": \"The attacker's doctrine is aggressive.\" ,\"source\": \"NEXUS-bm03\" ,\"alternatives\": [\"overwatch\", \"defensive\"]}, \"defender_doctrine\": {\"value\": \"defensive\", \"quote\": \"The defender's doctrine is defensive.\" ,\"source\": \"NEXUS-bm03\" ,\"alternatives\": [\"aggressive\", \"overwatch\"]} } ",
+  "weights_sha256": "1270d22c0fbb3d092fb725d4d96c457b7b687a5f5a715abe1e818da303e562b6"
+ },
+ "key": "e0e9079b2db01094e16144957f6583eb30c02e9fffccfa5001dfa54a0774dc52",
+ "messages": [
+  {
+   "content": "You read orders and intelligence for the SKYVAULT simulator and fill in a world draft. Use only what the sources say. For every field give: value (null when no source states it), quote (the exact words in the source that state it, copied character for character), source (the source id, without brackets) and alternatives (when a source gives a range or several possibilities, every possible value; otherwise an empty list). Answer with JSON only.",
+   "role": "system"
+  },
+  {
+   "content": "Sources:\n[NEXUS-bm03] (NEXUS task) Re-run the assault at Gettysburg with the historical force ratio of CDB90 battle 199, over 40 turns.\n\nSite gettysburg (military): The real ground south of Gettysburg (OpenStreetMap and USGS elevation, 100 m cells), high ground in the south-east.\n\nFields:\n- duration_ticks: how many turns, ticks or phases the run lasts\n- attacker_units: how many soldiers or units the attacking side has\n- defender_units: how many soldiers or units the defending side has\n- defender_mission: hold (keep the position) or delay (a delaying action)\n- attacker_doctrine: the attacker's doctrine: aggressive, overwatch or defensive\n- defender_doctrine: the defender's doctrine: aggressive, overwatch or defensive\n\nFill in every field.",
+   "role": "user"
+  }
+ ],
+ "schema": {
+  "properties": {
+   "attacker_doctrine": {
+    "properties": {
+     "alternatives": {
+      "items": {
+       "enum": [
+        "aggressive",
+        "overwatch",
+        "defensive"
+       ],
+       "type": "string"
+      },
+      "maxItems": 4,
+      "type": "array"
+     },
+     "quote": {
+      "type": "string"
+     },
+     "source": {
+      "type": "string"
+     },
+     "value": {
+      "anyOf": [
+       {
+        "enum": [
+         "aggressive",
+         "overwatch",
+         "defensive"
+        ],
+        "type": "string"
+       },
+       {
+        "type": "null"
+       }
+      ]
+     }
+    },
+    "required": [
+     "value",
+     "quote",
+     "source",
+     "alternatives"
+    ],
+    "type": "object"
+   },
+   "attacker_units": {
+    "properties": {
+     "alternatives": {
+      "items": {
+       "type": "integer"
+      },
+      "maxItems": 4,
+      "type": "array"
+     },
+     "quote": {
+      "type": "string"
+     },
+     "source": {
+      "type": "string"
+     },
+     "value": {
+      "anyOf": [
+       {
+        "type": "integer"
+       },
+       {
+        "type": "null"
+       }
+      ]
+     }
+    },
+    "required": [
+     "value",
+     "quote",
+     "source",
+     "alternatives"
+    ],
+    "type": "object"
+   },
+   "defender_doctrine": {
+    "properties": {
+     "alternatives": {
+      "items": {
+       "enum": [
+        "aggressive",
+        "overwatch",
+        "defensive"
+       ],
+       "type": "string"
+      },
+      "maxItems": 4,
+      "type": "array"
+     },
+     "quote": {
+      "type": "string"
+     },
+     "source": {
+      "type": "string"
+     },
+     "value": {
+      "anyOf": [
+       {
+        "enum": [
+         "aggressive",
+         "overwatch",
+         "defensive"
+        ],
+        "type": "string"
+       },
+       {
+        "type": "null"
+       }
+      ]
+     }
+    },
+    "required": [
+     "value",
+     "quote",
+     "source",
+     "alternatives"
+    ],
+    "type": "object"
+   },
+   "defender_mission": {
+    "properties": {
+     "alternatives": {
+      "items": {
+       "enum": [
+        "hold",
+        "delay"
+       ],
+       "type": "string"
+      },
+      "maxItems": 4,
+      "type": "array"
+     },
+     "quote": {
+      "type": "string"
+     },
+     "source": {
+      "type": "string"
+     },
+     "value": {
+      "anyOf": [
+       {
+        "enum": [
+         "hold",
+         "delay"
+        ],
+        "type": "string"
+       },
+       {
+        "type": "null"
+       }
+      ]
+     }
+    },
+    "required": [
+     "value",
+     "quote",
+     "source",
+     "alternatives"
+    ],
+    "type": "object"
+   },
+   "defender_units": {
+    "properties": {
+     "alternatives": {
+      "items": {
+       "type": "integer"
+      },
+      "maxItems": 4,
+      "type": "array"
+     },
+     "quote": {
+      "type": "string"
+     },
+     "source": {
+      "type": "string"
+     },
+     "value": {
+      "anyOf": [
+       {
+        "type": "integer"
+       },
+       {
+        "type": "null"
+       }
+      ]
+     }
+    },
+    "required": [
+     "value",
+     "quote",
+     "source",
+     "alternatives"
+    ],
+    "type": "object"
+   },
+   "duration_ticks": {
+    "properties": {
+     "alternatives": {
+      "items": {
+       "type": "integer"
+      },
+      "maxItems": 4,
+      "type": "array"
+     },
+     "quote": {
+      "type": "string"
+     },
+     "source": {
+      "type": "string"
+     },
+     "value": {
+      "anyOf": [
+       {
+        "type": "integer"
+       },
+       {
+        "type": "null"
+       }
+      ]
+     }
+    },
+    "required": [
+     "value",
+     "quote",
+     "source",
+     "alternatives"
+    ],
+    "type": "object"
+   }
+  },
+  "required": [
+   "duration_ticks",
+   "attacker_units",
+   "defender_units",
+   "defender_mission",
+   "attacker_doctrine",
+   "defender_doctrine"
+  ],
+  "type": "object"
+ },
+ "seed": 0
+}
