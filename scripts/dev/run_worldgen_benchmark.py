@@ -19,7 +19,6 @@ sys.path.insert(0, str(ROOT / "src"))
 from skyvault.worldgen.benchmark import REPORT, evaluate, report  # noqa: E402
 from skyvault.worldgen.models import registry  # noqa: E402
 
-
 # what happened on the way to the committed report, kept with it
 NOTES = [
     "2026-12-06: the first live run of mistral-7b-instruct-v0.3-q4km gave "
