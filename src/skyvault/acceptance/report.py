@@ -18,6 +18,11 @@ FOUNDING = (
         "data_generator",
         "Phase 25 — 資料產生器（Definition Ⅳ、Formal Spec §20 E / §20 B）",
     ),
+    (
+        "world_generation",
+        "Phase 26 — 世界生成（Definition 核心定義、Formal Spec §20 E / §19、"
+        "帝國 AI 來源規則）",
+    ),
 )
 SECTIONS = (
     ("acceptance", "Final acceptance criteria"),
@@ -36,6 +41,7 @@ SHORT = {
     "definition": "Definition",
     "real_world": "real-world input",
     "data_generator": "data generator",
+    "world_generation": "world generation",
     "acceptance": "acceptance criteria",
     "must_have": "must-haves",
     "may": "things SKYVAULT may do",

@@ -49,6 +49,12 @@ dependencies = [
 skyvault = "skyvault.cli:main"
 
 [project.optional-dependencies]
+# Local inference for world generation (Phase 26): open-weights GGUF models run
+# by llama.cpp on Windows, Linux, macOS and in Docker. Without it, world
+# generation runs the rule extractor and replays committed recordings.
+llm = [
+    "llama-cpp-python>=0.3",
+]
 dev = [
     "pytest",
     "pytest-cov",
@@ -100,6 +106,11 @@ warn_redundant_casts = true
 [[tool.mypy.overrides]]
 # FMPy ships no type information (Phase 24)
 module = ["fmpy", "fmpy.*"]
+ignore_missing_imports = true
+
+[[tool.mypy.overrides]]
+# llama-cpp-python is the optional llm extra (Phase 26); CI type-checks without it
+module = ["llama_cpp", "llama_cpp.*"]
 ignore_missing_imports = true
 
 [tool.pytest.ini_options]

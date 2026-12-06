@@ -412,6 +412,8 @@ jobs:
           assert counts["real_world"] == {"passed": 4, "of": 4}, counts
           # Phase 25: the training ground (Definition Ⅳ, §20 E / §20 B)
           assert counts["data_generator"] == {"passed": 1, "of": 1}, counts
+          # Phase 26: world generation (Definition, §20 E / §19, imperial AI rules)
+          assert counts["world_generation"] == {"passed": 2, "of": 2}, counts
           # the Phase 20 checks, as regression
           assert counts["acceptance"] == {"passed": 15, "of": 15}, counts
           assert counts["may_not"] == {"passed": 5, "of": 5}, counts
@@ -640,6 +642,25 @@ jobs:
   # Phase 17: build the UI, serve it from SKYVAULT itself (Phase 21: the UI
   # reads the world service, no workspace folder), and drive every page in a
   # real browser
+  # Imperial AI rules, seventh rule: until ImperialOS, every AI system runs on
+  # Windows, Linux and macOS (Phase 26). World generation's tests run on all
+  # three; Linux is the check job above.
+  worldgen-portable:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [windows-latest, macos-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install SKYVAULT
+        run: python -m pip install -e ".[dev]"
+      - name: World generation tests
+        run: python -m pytest tests/worldgen -q -p no:cacheprovider
+
   ui:
     runs-on: ubuntu-latest
     steps:

@@ -1,6 +1,6 @@
 {
   "criteria_id": "worldgen_criteria",
-  "version": "1.0",
+  "version": "1.1",
   "registered": "2026-12-05",
   "description": "Pre-registered before any model ran on the benchmark (Phase 26, issue #42). Results are judged against these numbers as written; a later change is a new version with its own ADR, and the 1.0 results stay as they were.",
   "benchmark": "data/worldgen/benchmark/requests.json",
@@ -27,14 +27,32 @@
   },
   "confidence": {
     "threshold": 0.6,
-    "text_quote_verified": {"NEXUS": 0.9, "manual_input": 0.9},
-    "intel_reliability": {"A": 0.95, "B": 0.85, "C": 0.7, "D": 0.5, "E": 0.3, "F": 0.5},
-    "intel_credibility": {"1": 1.0, "2": 0.9, "3": 0.75, "4": 0.5, "5": 0.3, "6": 0.6},
+    "text_quote_verified": {
+      "NEXUS": 0.9,
+      "manual_input": 0.9
+    },
+    "intel_reliability": {
+      "A": 0.95,
+      "B": 0.85,
+      "C": 0.7,
+      "D": 0.5,
+      "E": 0.3,
+      "F": 0.5
+    },
+    "intel_credibility": {
+      "1": 1.0,
+      "2": 0.9,
+      "3": 0.75,
+      "4": 0.5,
+      "5": 0.3,
+      "6": 0.6
+    },
     "quote_not_verified": 0.3,
     "alternatives_factor": 0.5,
     "extractors_disagree_factor": 0.7,
     "real_data": 0.9,
-    "startx_assumption": "the assumption's own probability"
+    "startx_assumption": "the assumption's own probability",
+    "quote_not_verified_means": "the quote is not in the source it names, or it does not say the value (1.1)"
   },
   "branching": {
     "seeds_per_branch": 5,
@@ -47,5 +65,18 @@
     "missing_source": "any value taken from an input names no source, or a source the request does not contain",
     "sensitive_input": "the request carries EIDEN-01 intelligence or a STARTX branch",
     "branch_divergence": "the branches' divergence exceeds the threshold"
-  }
+  },
+  "history": [
+    {
+      "version": "1.0",
+      "registered": "2026-12-05",
+      "commit": "a4806ad"
+    },
+    {
+      "version": "1.1",
+      "registered": "2026-12-06",
+      "change": "confidence.quote_not_verified now also applies when the quote, though present in the source, does not say the value (its number, its word, or the site's or place's name).",
+      "why": "Two smoke-test requests (bm_mil_02, bm_city_01) on Qwen2.5-1.5B, run to check the pipeline end to end before the benchmark, returned whole sentences as quotes for values those sentences do not state (attacker_doctrine 'defensive' quoting a sentence with no doctrine in it). The benchmark had not been run. The metrics, their standards and the gold values are unchanged; citation_precision is still measured as registered in 1.0 (the quote is in the source), and the stricter 'quote says the value' rate is reported beside it without a standard."
+    }
+  ]
 }

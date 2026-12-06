@@ -26,6 +26,7 @@ from .generator_checks import GENERATOR_CHECKS
 from .real_world_checks import REAL_WORLD_CHECKS
 from .service import Service
 from .spec_checks import SPEC_CHECKS
+from .worldgen_checks import WORLDGEN_CHECKS
 
 LIST = Path(__file__).resolve().parents[3] / "data" / "v2" / "acceptance.json"
 SPEC_LIST = LIST.with_name("spec_acceptance.json")
@@ -37,6 +38,7 @@ SPEC_GROUPS = (
     "definition",
     "real_world",
     "data_generator",
+    "world_generation",
 )
 REGRESSION = ("acceptance", "must_have", "may", "may_not")
 
@@ -96,7 +98,7 @@ def run_acceptance(service: Service | None = None) -> dict[str, Any]:
     founding = {
         group: _run(
             spec[group],
-            {**SPEC_CHECKS, **REAL_WORLD_CHECKS, **GENERATOR_CHECKS},
+            {**SPEC_CHECKS, **REAL_WORLD_CHECKS, **GENERATOR_CHECKS, **WORLDGEN_CHECKS},
             service,
             shared,
         )

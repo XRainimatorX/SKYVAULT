@@ -27,6 +27,8 @@ RANK = {
     "interface": 3,
     "worldservice": 3,
     "editions": 4,
+    # world generation takes requests through the edition gate (Phase 26)
+    "worldgen": 4,
     "acceptance": 5,
     # the skyvault command (Phase 21): starts and drives everything below
     "cli": 6,

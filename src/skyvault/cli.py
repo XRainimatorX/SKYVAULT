@@ -9,13 +9,15 @@
     skyvault acceptance                     # the v2.0 acceptance, in this process
     skyvault validate                       # the models against history (Phase 24)
     skyvault training-ground --out DIR      # episodes → a training dataset (Phase 25)
+    skyvault worldgen generate REQUEST.json # a request → a generated world (Phase 26)
     skyvault calibration                    # where the city's coefficients come from
 
 Important:
 serve and worker start the service; every command after them talks to a
 running service over HTTP (--url, or SKYVAULT_URL; default
 http://127.0.0.1:8000), the way an outside system does. virtual-test,
-acceptance, validate, training-ground and calibration compute in this process:
+acceptance, validate, training-ground, worldgen and calibration compute in this
+process:
 they need no
 service. Nothing here
 reads a development script or the tests' fixtures; a deployment adds its
@@ -416,6 +418,120 @@ def training_ground(args: argparse.Namespace) -> None:
     )
 
 
+def _write(path: Path, data: Any) -> None:
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(
+        json.dumps(data, ensure_ascii=False, indent=1, sort_keys=True) + "\n",
+        encoding="utf-8",
+    )
+
+
+def worldgen(args: argparse.Namespace) -> None:
+    """
+    World generation (Phase 26): generate a world from a request, correct a
+    record, export records as fine-tuning data, or list the models.
+    """
+    from .worldgen.compose import GenerationError
+    from .worldgen.models import (
+        ModelRefused,
+        ReplayMiss,
+        load_model,
+        registry,
+        weights_path,
+    )
+    from .worldgen.pipeline import generate, qualified
+    from .worldgen.records import correct, export_jsonl
+    from .worldgen.request import RequestRefused
+
+    try:
+        if args.action == "models":
+            for model_id, entry in registry().items():
+                present = (
+                    "weights present"
+                    if weights_path(entry).exists()
+                    else ("no weights (replay only)")
+                )
+                verdict = "qualified" if qualified(model_id) else "not qualified"
+                print(
+                    f"{model_id:<34} {entry['family']:<10} {entry['organisation']}"
+                    f" ({entry['country']}), {entry['license'].split(' (')[0]};"
+                    f" {present}; {verdict}"
+                )
+            return
+        if args.action == "generate":
+            request = json.loads(Path(args.request).read_text(encoding="utf-8"))
+            model = None
+            if args.model != "rule":
+                model = load_model(args.model, replay=True if args.replay else None)
+            package = generate(request, model=model, edition_id=args.edition)
+            out = Path(args.out)
+            folder = out / package["generation_id"]
+            for branch, built in package["worlds"].items():
+                _write(folder / f"world_{branch}.json", built["world"])
+                _write(folder / f"scenario_{branch}.json", built["scenario"])
+            _write(
+                folder / "package.json",
+                {k: v for k, v in package.items() if k != "worlds"},
+            )
+            _write(
+                out / "records" / f"{package['generation_id']}.json", package["record"]
+            )
+            if package["verdict"] == "auto":
+                world = package["worlds"]["b0"]["world"]
+                scenario = package["worlds"]["b0"]["scenario"]
+                library = out / "library"
+                _write(library / "worlds" / f"{world['world_id']}.json", world)
+                sid = scenario["identity"]["scenario_id"]
+                version = scenario["identity"]["scenario_version"]
+                _write(library / "scenarios" / sid / f"{version}.json", scenario)
+            print(
+                f"{package['generation_id']}: {package['domain']} at "
+                f"{package['site']}, extractor {package['extractor']}"
+            )
+            print(
+                f"verdict {package['verdict']}"
+                + (
+                    f": {', '.join(package['review']['triggers'])}"
+                    if package["review"]
+                    else " (generated world, in the library)"
+                )
+            )
+            for branch in package["branches"]:
+                print(
+                    f"  {branch['branch_id']} {branch['why']:<28} "
+                    f"{json.dumps(branch['changes'], ensure_ascii=False):<30} "
+                    f"pass rate {branch['run']['pass_rate']}"
+                )
+            print(f"divergence {package['comparison']['divergence']} → {folder}")
+            return
+        if args.action == "correct":
+            path = Path(args.record)
+            record = json.loads(path.read_text(encoding="utf-8"))
+            changes = {}
+            for item in args.set:
+                name, _, value = item.partition("=")
+                try:
+                    changes[name] = json.loads(value)
+                except json.JSONDecodeError:
+                    changes[name] = value
+            _write(path, correct(record, changes, args.by, args.note))
+            print(f"{path}: {len(changes)} value(s) corrected by {args.by}")
+            return
+        counts = export_jsonl(
+            Path(args.records), Path(args.out), args.include_unreviewed
+        )
+        print(", ".join(f"{k} {v}" for k, v in counts.items()) + f" → {args.out}")
+    except (
+        GenerationError,
+        ModelRefused,
+        ReplayMiss,
+        RequestRefused,
+        FileNotFoundError,
+        ValueError,
+    ) as error:
+        raise Failed(str(error)) from error
+
+
 def calibration(args: argparse.Namespace) -> None:
     """
     The city's coefficients: value, confidence and criticality (Phase 23).
@@ -576,6 +692,36 @@ def parser() -> argparse.ArgumentParser:
     ground.add_argument("--workers", type=int, default=1)
     ground.add_argument("--out", required=True)
     ground.set_defaults(handler=training_ground)
+    generation = commands.add_parser(
+        "worldgen",
+        help="generate worlds from requests on open-weights models (Phase 26)",
+    )
+    actions = generation.add_subparsers(dest="action", required=True)
+    make = actions.add_parser("generate", help="a request → a generated world")
+    make.add_argument("request", help="a generation request (JSON)")
+    make.add_argument(
+        "--model",
+        default="rule",
+        help="rule, or a registered model id (skyvault worldgen models)",
+    )
+    make.add_argument(
+        "--replay",
+        action="store_true",
+        help="answer from committed recordings instead of the weights",
+    )
+    make.add_argument("--edition", default="internal")
+    make.add_argument("--out", default="output/worldgen")
+    fix = actions.add_parser("correct", help="a person's correction of a record")
+    fix.add_argument("record")
+    fix.add_argument("--set", action="append", required=True, metavar="FIELD=VALUE")
+    fix.add_argument("--by", required=True)
+    fix.add_argument("--note", default="")
+    dump = actions.add_parser("export", help="records → fine-tuning JSONL")
+    dump.add_argument("records")
+    dump.add_argument("--out", required=True)
+    dump.add_argument("--include-unreviewed", action="store_true")
+    actions.add_parser("models", help="the registered open-weights models")
+    generation.set_defaults(handler=worldgen)
     return top
 
 

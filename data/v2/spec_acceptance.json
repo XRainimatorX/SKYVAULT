@@ -1,5 +1,5 @@
 {
-  "description": "SKYVAULT 2.0 acceptance against its two founding documents (Phase 22): the Long-Term Framework & Formal Spec and the SKYVAULT Definition. Each criterion names the section it comes from; the Phase 20 checks run first as regression. Phase 24 adds real_world (Formal Spec §20 C / §20 D / §3.2 / §11.3); Phase 25 adds data_generator (Definition Ⅳ, §20 E / §20 B).",
+  "description": "SKYVAULT 2.0 acceptance against its two founding documents (Phase 22): the Long-Term Framework & Formal Spec and the SKYVAULT Definition. Each criterion names the section it comes from; the Phase 20 checks run first as regression. Phase 24 adds real_world (Formal Spec §20 C / §20 D / §3.2 / §11.3); Phase 25 adds data_generator (Definition Ⅳ, §20 E / §20 B); Phase 26 adds world_generation (Definition core definition, §20 E / §19, imperial AI source rules).",
   "formal_spec_0": [
     {
       "id": "world_engine",
@@ -285,6 +285,18 @@
       "id": "training_ground",
       "source": "Definition Ⅳ / Formal Spec §20 E",
       "title": "可重跑的戰術訓練場：學習者 reset / step 世界（Gymnasium 相容、逐位元重現），大量產生帶溯源與模型驗證狀態的 state-action-outcome 資料；刷分的 episode 進 rejected；基準學習者勝過隨機策略"
+    }
+  ],
+  "world_generation": [
+    {
+      "id": "sovereign_models",
+      "source": "Formal Spec §20 E / 帝國 AI 來源規則",
+      "title": "世界生成只用可下載、可修改、可本地運行、可再訓練、可替換的 open-weights 模型：核心沒有封閉 API；至少兩個不同組織與國家的模型家族走同一介面跑完基準；重播紀錄重現 commit 的結果"
+    },
+    {
+      "id": "generated_worlds",
+      "source": "Definition 核心定義 / Formal Spec §20 E / §19",
+      "title": "NEXUS 任務、EIDEN-01 情報、真實資料與 STARTX 分支生成可驗證的世界：每個值有信心與 §11.3 來源、標明是生成的；不確定的值各做一個分支一起跑；高風險交回 NEXUS / 陛下，package 不替人選擇"
     }
   ]
 }

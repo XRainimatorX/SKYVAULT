@@ -16,7 +16,16 @@ COPY src ./src
 COPY data ./data
 COPY --from=ui /ui/out ./ui/out
 # editable: SKYVAULT reads its own data/ next to src/
-RUN pip install --no-cache-dir -e .
+# --build-arg EXTRAS=llm adds local model inference for world generation
+# (Phase 26: llama.cpp, compiled in the image); weights are mounted at
+# SKYVAULT_MODEL_DIR, never baked in
+ARG EXTRAS=""
+RUN if [ -n "$EXTRAS" ]; then \
+        apt-get update && apt-get install -y --no-install-recommends build-essential cmake \
+        && pip install --no-cache-dir -e ".[$EXTRAS]" \
+        && apt-get purge -y build-essential cmake && rm -rf /var/lib/apt/lists/*; \
+    else pip install --no-cache-dir -e .; fi
+ENV SKYVAULT_MODEL_DIR=/models
 
 EXPOSE 8000
 CMD ["skyvault", "serve", "--host", "0.0.0.0"]
