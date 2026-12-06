@@ -1,6 +1,6 @@
 # SKYVAULT 2.0 acceptance
 
-**ACCEPTED** against the Formal Spec and the SKYVAULT Definition — 9/9 Formal Spec §0, 19/19 contracts §2–§18, 10/10 §21 phases, 12/12 Definition, 4/4 real-world input, 1/1 data generator
+**ACCEPTED** against the Formal Spec and the SKYVAULT Definition — 9/9 Formal Spec §0, 19/19 contracts §2–§18, 10/10 §21 phases, 12/12 Definition, 4/4 real-world input, 1/1 data generator, 2/2 world generation
 
 Regression (Phase 20): 15/15 acceptance criteria, 14/14 must-haves, 6/6 things SKYVAULT may do, 5/5 things it may not do (refused)
 
@@ -92,6 +92,13 @@ Every line below ran now, on one SKYVAULT service: the regression first, then th
 | | source | check | evidence |
 |---|---|---|---|
 | ✅ | Definition Ⅳ / Formal Spec §20 E | 可重跑的戰術訓練場：學習者 reset / step 世界（Gymnasium 相容、逐位元重現），大量產生帶溯源與模型驗證狀態的 state-action-outcome 資料；刷分的 episode 進 rejected；基準學習者勝過隨機策略 | gymnasium_env_checker: passed; replayed_bit_for_bit: true; do_nothing_policy: {"rejected": 4}; model_validation: {"city_outage_duration": "not_validated", "military_cdb90": "not_validated"}; learner: {"test_mean": 0.1, "random_mean": -0.785967, "learned_beats_random": true, "rerun_first_five": [0.1, 0.1, 0.1, 0.1, 0.1]} |
+
+## Phase 26 — 世界生成（Definition 核心定義、Formal Spec §20 E / §19、帝國 AI 來源規則）
+
+| | source | check | evidence |
+|---|---|---|---|
+| ✅ | Formal Spec §20 E / 帝國 AI 來源規則 | 世界生成只用可下載、可修改、可本地運行、可再訓練、可替換的 open-weights 模型：核心沒有封閉 API；至少兩個不同組織與國家的模型家族走同一介面跑完基準；重播紀錄重現 commit 的結果 | closed_api_uses: none; families: ["Llama 3.2 (Meta, US)", "Mistral (Mistral AI, FR)", "Qwen2.5 (Alibaba Cloud (Qwen team), CN)"]; swap: {"countries": ["CN", "FR", "US"], "families_valid": ["Llama 3.2", "Mistral", "Qwen2.5"], "organisations": ["Alibaba Cloud (Qwen team)", "Meta", "Mistral AI"], "passed": true}; criteria_version: 1.1; results: {"llama3.2-3b-instruct-q4km": {"field_accuracy": 0.4634, "citation_precision": 0.9444, "validity": 1.0, "qualified": false}, "mistral-7b-instruct-v0.3-q4km": {"field_accuracy": 0.6585, "citation_precision": 0.0667, "validity": 1.0, "qualified": false}, "qwen2.5-1.5b-instruct-q4km": {"field_accuracy": 0.4146, "citation_precision": 0.675, "validity": 1.0, "qualified": false}, "rule": {"field_accuracy": 1.0, "citation_precision": 1.0, "validity": 1.0, "qualified": null}}; replay_reproduces_report: {"qwen2.5-1.5b-instruct-q4km": true, "llama3.2-3b-instruct-q4km": true, "mistral-7b-instruct-v0.3-q4km": true} |
+| ✅ | Definition 核心定義 / Formal Spec §20 E / §19 | NEXUS 任務、EIDEN-01 情報、真實資料與 STARTX 分支生成可驗證的世界：每個值有信心與 §11.3 來源、標明是生成的；不確定的值各做一個分支一起跑；高風險交回 NEXUS / 陛下，package 不替人選擇 | source_types: {"manual_input": "template:gettysburg", "EIDEN_01": "EIDEN-bm04a", "STARTX": "STARTX-bm04:A1", "external_data": "geo:gettysburg", "historical_record": "history:cdb90:199"}; generated_label: true; branches: {"b0": ["base", {}, 0.5], "b1": ["alternative", {"defender_units": 7}, 0.0], "b2": ["low_confidence", {"defender_units": 5}, 0.0], "b3": ["startx", {"defender_units": 10}, 0.0]}; divergence: 0.5; review_triggers: ["low_confidence", "sensitive_input", "branch_divergence"]; real_data_verdict: auto; commercial_edition: refused: the commercial edition does not take a NEXUS task, EIDEN-01 intelligence |
 
 # Regression — the Phase 20 checks
 

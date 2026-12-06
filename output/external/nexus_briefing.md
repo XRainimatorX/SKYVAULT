@@ -76,8 +76,8 @@ Weakest axis: recovery_ability 0.00
 
 ## Reproducibility
 
-- Run: run_20261204T193118933747Z_c3ed81e1
+- Run: run_20261206T024347832812Z_c3ed81e1
 - Random: seed 42 (fixed)
-- Runtime 2.5.0, rules rules-f8f8b883e670
+- Runtime 2.6.0, rules rules-f8f8b883e670
 - Input hash: c3ed81e1c781b18b1848b36a37963022506f848b5494f1bc9ec05b2881cbc201
 - Output hash: b238dee873ee09c187d248fa77711356403188dfef900ac443bbb923b2a5cc71
