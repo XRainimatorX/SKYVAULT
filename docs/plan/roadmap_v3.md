@@ -198,3 +198,38 @@
   - 用乾淨 venv（只裝 `pip install -e .`）起一次服務
 - 長時間的全套測試在 git worktree 裡跑。
 - 每個 Phase 的驗收都回到創始文件的章節；判斷詞（validated、answered、learned）先寫定義，並至少有一個「看起來像但不是」的反例。
+
+---
+
+## 5. 帝國 AI 來源規則（2026-12-06 起適用）
+
+使用者在 Phase 26 開工前定下[帝國 AI 來源規則](imperial_ai_rules.md)（凍結紀錄）。從 Phase 26 起，每個 Phase 都要對照它，鐵律是：
+
+> 凡不能下載、不能修改、不能本地運行、不能自行訓練、不能替換來源者，不得作為帝國核心 AI。
+
+### 各功能目前的符合程度
+
+| 功能 | 現在用的 | 替代來源（第五條：至少兩到三套） | 狀態 |
+|---|---|---|---|
+| 世界生成的 LLM（Phase 26） | Qwen2.5（阿里巴巴，中國）、Llama 3.2（Meta，美國）、Mistral（Mistral AI，法國），llama.cpp 本地執行 | 三個家族走同一個 `TextModel` 介面，再加一個不用模型的規則抽取器 | 符合 |
+| 世界生成的檢索（Phase 26） | 純 Python BM25 | 不依賴任何模型 | 符合（沒有供應線） |
+| 封閉 API | 無 | — | 守護測試 `tests/worldgen/test_wg_guard.py` 擋住核心路徑的封閉 API 用戶端與主機 |
+| 訓練場的學習者（Phase 25） | 自寫的 cross-entropy method（線性策略，無框架） | **只有一套** | **未符合第五條** |
+| 訓練場的介面（Phase 25） | Gymnasium（Farama 基金會）與 PettingZoo 形狀 | Stable-Baselines3、CleanRL、RLlib 都直接吃這個介面 | 介面符合；但沒有實際接上任何一套 |
+
+### 差距：訓練場的強化學習函式庫（使用者決定：寫進路線圖，不在 Phase 26 做）
+
+規則第五條舉的例子正是「強化學習可有 Stable-Baselines3、RLlib、CleanRL」。Phase 25 的 `SideEnv` 已經是 Gymnasium 環境（通過 env checker），所以接上它們不需要改引擎。要補的工作：
+
+- 選用相依 `rl`：PyTorch CPU 版、Stable-Baselines3；CleanRL 風格的單檔 PPO 寫進 `trainingground/`（CleanRL 本身是單檔腳本，不是函式庫）。
+- 三套學習者（CEM、SB3 PPO、CleanRL PPO）在同一個 junction 訓練場上，用 Phase 25 登記的同一個標準判定，並證明可以互換。
+- RLlib 依賴 Ray，體積與相依多，列為第三選項，等 Phase 29 接入層時再評估。
+- 不進預設安裝；沒有 `rl` extra 時測試照常通過。
+
+排在 **Phase 27 之後、Phase 28 之前** 的一個小 Phase（暫名 Phase 27.5 — RL Sources），或併入 Phase 29。開工前照例先問使用者。
+
+### 之後每個 Phase 要對照的
+
+- 新引入的 AI 元件（模型、函式庫）登記來源、授權、國家，至少兩套可替換；守護測試要能涵蓋。
+- 商業版與內部版分開（第六條）：沿用 Phase 19 的 editions。
+- 跨平台（第七條）：新功能的測試至少在 Linux CI 跑；與 AI 相關的部分在 Windows、macOS 也跑（Phase 26 起有 `worldgen-portable` job）。

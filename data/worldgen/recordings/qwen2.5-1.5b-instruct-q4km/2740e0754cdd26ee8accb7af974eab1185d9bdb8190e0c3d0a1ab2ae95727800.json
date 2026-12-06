@@ -1,0 +1,271 @@
+{
+ "completion": {
+  "completion_tokens": 275,
+  "model_id": "qwen2.5-1.5b-instruct-q4km",
+  "prompt_tokens": 322,
+  "replayed": false,
+  "runtime": {
+   "llama_cpp_python": "0.3.38"
+  },
+  "seconds": 23.555,
+  "text": "{\"duration_ticks\": {\"value\": 30, \"quote\": \"Assess the sabotage risk to the power grid of the harbour city over 30 ticks.\", \"source\": \"NEXUS-bc03\", \"alternatives\": []}, \"attacker_units\": {\"value\": null, \"quote\": \"\", \"source\": \"\", \"alternatives\": []}, \"defender_units\": {\"value\": null, \"quote\": \"\", \"source\": \"\", \"alternatives\": []}, \"defender_mission\": {\"value\": \"hold\", \"quote\": \"A source reports a planned attack on the Old Center substation around tick 5.\", \"source\": \"EIDEN-bc03a\", \"alternatives\": [\"delay\"]}, \"attacker_doctrine\": {\"value\": \"aggressive\", \"quote\": \"A source reports a planned attack on the Old Center substation around tick 5.\", \"source\": \"EIDEN-bc03a\", \"alternatives\": [\"overwatch\", \"defensive\"]}, \"defender_doctrine\": {\"value\": \"aggressive\", \"quote\": \"A source reports a planned attack on the Old Center substation around tick 5.\", \"source\": \"EIDEN-bc03a\", \"alternatives\": [\"overwatch\", \"defensive\"]}}",
+  "weights_sha256": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e"
+ },
+ "key": "2740e0754cdd26ee8accb7af974eab1185d9bdb8190e0c3d0a1ab2ae95727800",
+ "messages": [
+  {
+   "content": "You read orders and intelligence for the SKYVAULT simulator and fill in a world draft. Use only what the sources say. For every field give: value (null when no source states it), quote (the exact words in the source that state it, copied character for character), source (the source id, without brackets) and alternatives (when a source gives a range or several possibilities, every possible value; otherwise an empty list). Answer with JSON only.",
+   "role": "system"
+  },
+  {
+   "content": "Sources:\n[NEXUS-bc03] (NEXUS task) Assess the sabotage risk to the power grid of the harbour city over 30 ticks.\n[EIDEN-bc03a] (EIDEN-01 intelligence, reliability B3) A source reports a planned attack on the Old Center substation around tick 5.\n\nSite gettysburg (military): The real ground south of Gettysburg (OpenStreetMap and USGS elevation, 100 m cells), high ground in the south-east.\n\nFields:\n- duration_ticks: how many turns, ticks or phases the run lasts\n- attacker_units: how many soldiers or units the attacking side has\n- defender_units: how many soldiers or units the defending side has\n- defender_mission: hold (keep the position) or delay (a delaying action)\n- attacker_doctrine: the attacker's doctrine: aggressive, overwatch or defensive\n- defender_doctrine: the defender's doctrine: aggressive, overwatch or defensive\n\nFill in every field.",
+   "role": "user"
+  }
+ ],
+ "schema": {
+  "properties": {
+   "attacker_doctrine": {
+    "properties": {
+     "alternatives": {
+      "items": {
+       "enum": [
+        "aggressive",
+        "overwatch",
+        "defensive"
+       ],
+       "type": "string"
+      },
+      "maxItems": 4,
+      "type": "array"
+     },
+     "quote": {
+      "type": "string"
+     },
+     "source": {
+      "type": "string"
+     },
+     "value": {
+      "anyOf": [
+       {
+        "enum": [
+         "aggressive",
+         "overwatch",
+         "defensive"
+        ],
+        "type": "string"
+       },
+       {
+        "type": "null"
+       }
+      ]
+     }
+    },
+    "required": [
+     "value",
+     "quote",
+     "source",
+     "alternatives"
+    ],
+    "type": "object"
+   },
+   "attacker_units": {
+    "properties": {
+     "alternatives": {
+      "items": {
+       "type": "integer"
+      },
+      "maxItems": 4,
+      "type": "array"
+     },
+     "quote": {
+      "type": "string"
+     },
+     "source": {
+      "type": "string"
+     },
+     "value": {
+      "anyOf": [
+       {
+        "type": "integer"
+       },
+       {
+        "type": "null"
+       }
+      ]
+     }
+    },
+    "required": [
+     "value",
+     "quote",
+     "source",
+     "alternatives"
+    ],
+    "type": "object"
+   },
+   "defender_doctrine": {
+    "properties": {
+     "alternatives": {
+      "items": {
+       "enum": [
+        "aggressive",
+        "overwatch",
+        "defensive"
+       ],
+       "type": "string"
+      },
+      "maxItems": 4,
+      "type": "array"
+     },
+     "quote": {
+      "type": "string"
+     },
+     "source": {
+      "type": "string"
+     },
+     "value": {
+      "anyOf": [
+       {
+        "enum": [
+         "aggressive",
+         "overwatch",
+         "defensive"
+        ],
+        "type": "string"
+       },
+       {
+        "type": "null"
+       }
+      ]
+     }
+    },
+    "required": [
+     "value",
+     "quote",
+     "source",
+     "alternatives"
+    ],
+    "type": "object"
+   },
+   "defender_mission": {
+    "properties": {
+     "alternatives": {
+      "items": {
+       "enum": [
+        "hold",
+        "delay"
+       ],
+       "type": "string"
+      },
+      "maxItems": 4,
+      "type": "array"
+     },
+     "quote": {
+      "type": "string"
+     },
+     "source": {
+      "type": "string"
+     },
+     "value": {
+      "anyOf": [
+       {
+        "enum": [
+         "hold",
+         "delay"
+        ],
+        "type": "string"
+       },
+       {
+        "type": "null"
+       }
+      ]
+     }
+    },
+    "required": [
+     "value",
+     "quote",
+     "source",
+     "alternatives"
+    ],
+    "type": "object"
+   },
+   "defender_units": {
+    "properties": {
+     "alternatives": {
+      "items": {
+       "type": "integer"
+      },
+      "maxItems": 4,
+      "type": "array"
+     },
+     "quote": {
+      "type": "string"
+     },
+     "source": {
+      "type": "string"
+     },
+     "value": {
+      "anyOf": [
+       {
+        "type": "integer"
+       },
+       {
+        "type": "null"
+       }
+      ]
+     }
+    },
+    "required": [
+     "value",
+     "quote",
+     "source",
+     "alternatives"
+    ],
+    "type": "object"
+   },
+   "duration_ticks": {
+    "properties": {
+     "alternatives": {
+      "items": {
+       "type": "integer"
+      },
+      "maxItems": 4,
+      "type": "array"
+     },
+     "quote": {
+      "type": "string"
+     },
+     "source": {
+      "type": "string"
+     },
+     "value": {
+      "anyOf": [
+       {
+        "type": "integer"
+       },
+       {
+        "type": "null"
+       }
+      ]
+     }
+    },
+    "required": [
+     "value",
+     "quote",
+     "source",
+     "alternatives"
+    ],
+    "type": "object"
+   }
+  },
+  "required": [
+   "duration_ticks",
+   "attacker_units",
+   "defender_units",
+   "defender_mission",
+   "attacker_doctrine",
+   "defender_doctrine"
+  ],
+  "type": "object"
+ },
+ "seed": 0
+}
