@@ -1,0 +1,26 @@
+{
+  "dataset_id": "noaa_storm_events",
+  "title": "NOAA NCEI Storm Events Database, details file for 2021",
+  "publisher": "NOAA National Centers for Environmental Information",
+  "license": "Public domain (U.S. Government work)",
+  "source_url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2021_c20261119.csv.gz",
+  "retrieved": "2026-12-04",
+  "version": "d2021_c20261119",
+  "records_file": "records.csv",
+  "records": 225,
+  "sha256": "7915f669c679c01e9912fa75ec4296012102fe9d7c927aeb6859048f47c75ec1",
+  "columns": [
+    "event_id",
+    "episode_id",
+    "state",
+    "cz_name",
+    "event_type",
+    "begin",
+    "end",
+    "hours",
+    "damage_property_usd",
+    "deaths_direct"
+  ],
+  "reduction": "Louisiana flood and wind events of 2021 with duration in hours (local standard time as recorded) and property damage in dollars",
+  "extracted_by": "scripts/data/extract_historical.py"
+}

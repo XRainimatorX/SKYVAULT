@@ -1,0 +1,271 @@
+{
+ "completion": {
+  "completion_tokens": 240,
+  "model_id": "llama3.2-3b-instruct-q4km",
+  "prompt_tokens": 310,
+  "replayed": false,
+  "runtime": {
+   "llama_cpp_python": "0.3.38"
+  },
+  "seconds": 30.563,
+  "text": "{\"duration_ticks\": {\"value\": 30, \"quote\": \"within 30 turns\", \"source\": \"NEXUS-bm01\", \"alternatives\": []}, \"attacker_units\": {\"value\": 12, \"quote\": \"a platoon of 12 soldiers\", \"source\": \"NEXUS-bm01\", \"alternatives\": []}, \"defender_units\": {\"value\": 5, \"quote\": \"a defending squad of 5\", \"source\": \"NEXUS-bm01\", \"alternatives\": []}, \"defender_mission\": {\"value\": \"delay\", \"quote\": \"conducting a delaying action\", \"source\": \"NEXUS-bm01\", \"alternatives\": [\"hold\"]}, \"attacker_doctrine\": {\"value\": \"aggressive\", \"quote\": \"Our doctrine is aggressive\", \"source\": \"NEXUS-bm01\", \"alternatives\": []}, \"defender_doctrine\": {\"value\": \"aggressive\", \"quote\": \"aggressive\", \"source\": \"NEXUS-bm01\", \"alternatives\": [\"overwatch\", \"defensive\"]}}",
+  "weights_sha256": "6c1a2b41161032677be168d354123594c0e6e67d2b9227c84f296ad037c728ff"
+ },
+ "key": "085bb20d3ce61b17d35406c9454a6416e2d472a044457bf818462741ed81e434",
+ "messages": [
+  {
+   "content": "You read orders and intelligence for the SKYVAULT simulator and fill in a world draft. Use only what the sources say. For every field give: value (null when no source states it), quote (the exact words in the source that state it, copied character for character), source (the source id, without brackets) and alternatives (when a source gives a range or several possibilities, every possible value; otherwise an empty list). Answer with JSON only.",
+   "role": "system"
+  },
+  {
+   "content": "Sources:\n[NEXUS-bm01] (NEXUS task) Plan an assault: a platoon of 12 soldiers must seize the road junction beyond the bridge within 30 turns. Expect a defending squad of 5 conducting a delaying action. Our doctrine is aggressive.\n\nSite junction (military): A road junction across a single bridge over a river; the attacker comes from the west.\n\nFields:\n- duration_ticks: how many turns, ticks or phases the run lasts\n- attacker_units: how many soldiers or units the attacking side has\n- defender_units: how many soldiers or units the defending side has\n- defender_mission: hold (keep the position) or delay (a delaying action)\n- attacker_doctrine: the attacker's doctrine: aggressive, overwatch or defensive\n- defender_doctrine: the defender's doctrine: aggressive, overwatch or defensive\n\nFill in every field.",
+   "role": "user"
+  }
+ ],
+ "schema": {
+  "properties": {
+   "attacker_doctrine": {
+    "properties": {
+     "alternatives": {
+      "items": {
+       "enum": [
+        "aggressive",
+        "overwatch",
+        "defensive"
+       ],
+       "type": "string"
+      },
+      "maxItems": 4,
+      "type": "array"
+     },
+     "quote": {
+      "type": "string"
+     },
+     "source": {
+      "type": "string"
+     },
+     "value": {
+      "anyOf": [
+       {
+        "enum": [
+         "aggressive",
+         "overwatch",
+         "defensive"
+        ],
+        "type": "string"
+       },
+       {
+        "type": "null"
+       }
+      ]
+     }
+    },
+    "required": [
+     "value",
+     "quote",
+     "source",
+     "alternatives"
+    ],
+    "type": "object"
+   },
+   "attacker_units": {
+    "properties": {
+     "alternatives": {
+      "items": {
+       "type": "integer"
+      },
+      "maxItems": 4,
+      "type": "array"
+     },
+     "quote": {
+      "type": "string"
+     },
+     "source": {
+      "type": "string"
+     },
+     "value": {
+      "anyOf": [
+       {
+        "type": "integer"
+       },
+       {
+        "type": "null"
+       }
+      ]
+     }
+    },
+    "required": [
+     "value",
+     "quote",
+     "source",
+     "alternatives"
+    ],
+    "type": "object"
+   },
+   "defender_doctrine": {
+    "properties": {
+     "alternatives": {
+      "items": {
+       "enum": [
+        "aggressive",
+        "overwatch",
+        "defensive"
+       ],
+       "type": "string"
+      },
+      "maxItems": 4,
+      "type": "array"
+     },
+     "quote": {
+      "type": "string"
+     },
+     "source": {
+      "type": "string"
+     },
+     "value": {
+      "anyOf": [
+       {
+        "enum": [
+         "aggressive",
+         "overwatch",
+         "defensive"
+        ],
+        "type": "string"
+       },
+       {
+        "type": "null"
+       }
+      ]
+     }
+    },
+    "required": [
+     "value",
+     "quote",
+     "source",
+     "alternatives"
+    ],
+    "type": "object"
+   },
+   "defender_mission": {
+    "properties": {
+     "alternatives": {
+      "items": {
+       "enum": [
+        "hold",
+        "delay"
+       ],
+       "type": "string"
+      },
+      "maxItems": 4,
+      "type": "array"
+     },
+     "quote": {
+      "type": "string"
+     },
+     "source": {
+      "type": "string"
+     },
+     "value": {
+      "anyOf": [
+       {
+        "enum": [
+         "hold",
+         "delay"
+        ],
+        "type": "string"
+       },
+       {
+        "type": "null"
+       }
+      ]
+     }
+    },
+    "required": [
+     "value",
+     "quote",
+     "source",
+     "alternatives"
+    ],
+    "type": "object"
+   },
+   "defender_units": {
+    "properties": {
+     "alternatives": {
+      "items": {
+       "type": "integer"
+      },
+      "maxItems": 4,
+      "type": "array"
+     },
+     "quote": {
+      "type": "string"
+     },
+     "source": {
+      "type": "string"
+     },
+     "value": {
+      "anyOf": [
+       {
+        "type": "integer"
+       },
+       {
+        "type": "null"
+       }
+      ]
+     }
+    },
+    "required": [
+     "value",
+     "quote",
+     "source",
+     "alternatives"
+    ],
+    "type": "object"
+   },
+   "duration_ticks": {
+    "properties": {
+     "alternatives": {
+      "items": {
+       "type": "integer"
+      },
+      "maxItems": 4,
+      "type": "array"
+     },
+     "quote": {
+      "type": "string"
+     },
+     "source": {
+      "type": "string"
+     },
+     "value": {
+      "anyOf": [
+       {
+        "type": "integer"
+       },
+       {
+        "type": "null"
+       }
+      ]
+     }
+    },
+    "required": [
+     "value",
+     "quote",
+     "source",
+     "alternatives"
+    ],
+    "type": "object"
+   }
+  },
+  "required": [
+   "duration_ticks",
+   "attacker_units",
+   "defender_units",
+   "defender_mission",
+   "attacker_doctrine",
+   "defender_doctrine"
+  ],
+  "type": "object"
+ },
+ "seed": 0
+}

@@ -1,0 +1,29 @@
+{
+  "scenario_id": null,
+  "sources": [
+    {
+      "source_id": "oe417",
+      "source_type": "historical_record",
+      "timestamp": "2026-12-04",
+      "confidence": 0.7,
+      "version": "Zenodo 15507759 (2025-05-25)",
+      "modified_by": "scripts/data/extract_historical.py"
+    }
+  ],
+  "timestamps": {
+    "retrieved": "2026-12-04"
+  },
+  "confidence": {
+    "oe417": 0.7
+  },
+  "modified_by": "scripts/data/extract_historical.py",
+  "input_version": "Zenodo 15507759 (2025-05-25)",
+  "reliability_notes": [
+    "Self-reported by utilities within hours of an event; restoration is the reported time most customers were restored.",
+    "www.eia.gov refused automated requests, so the files come from a research republication; their content was not compared with the EIA originals."
+  ],
+  "missing_data": [
+    "restoration time, demand loss or customers are 'Unknown' for part of the events",
+    "years before 2011 use another layout and are not reduced"
+  ]
+}

@@ -1,0 +1,183 @@
+{
+  "benchmark_id": "worldgen_benchmark",
+  "version": "1.0",
+  "written": "2026-12-05",
+  "description": "Twelve generation requests covering the four input kinds (NEXUS task, EIDEN-01 intelligence, real data, STARTX branch), the three domains and two languages. Written, with gold.json, before any model ran on them.",
+  "requests": [
+    {
+      "request_id": "bm_mil_01",
+      "nexus_task": {
+        "task_id": "NEXUS-bm01",
+        "issued_at": "2026-12-05T00:00:00Z",
+        "text": "Plan an assault: a platoon of 12 soldiers must seize the road junction beyond the bridge within 30 turns. Expect a defending squad of 5 conducting a delaying action. Our doctrine is aggressive."
+      }
+    },
+    {
+      "request_id": "bm_mil_02",
+      "nexus_task": {
+        "task_id": "NEXUS-bm02",
+        "issued_at": "2026-12-05T00:00:00Z",
+        "text": "攻佔山脊上的敵軍陣地，限時 25 回合，我方投入 9 人。"
+      },
+      "intel": [
+        {
+          "doc_id": "EIDEN-bm02a",
+          "reported_at": "2026-12-05T00:00:00Z",
+          "reliability": "B",
+          "credibility": "2",
+          "text": "偵察回報：山脊頂端有敵軍約 6 人構築工事，採守勢（defensive），任務為死守陣地。"
+        }
+      ]
+    },
+    {
+      "request_id": "bm_mil_03",
+      "nexus_task": {
+        "task_id": "NEXUS-bm03",
+        "issued_at": "2026-12-05T00:00:00Z",
+        "text": "Re-run the assault at Gettysburg with the historical force ratio of CDB90 battle 199, over 40 turns."
+      },
+      "real_data": [
+        {
+          "kind": "geo_site",
+          "id": "gettysburg"
+        },
+        {
+          "kind": "historical",
+          "dataset": "cdb90",
+          "record": "199"
+        }
+      ]
+    },
+    {
+      "request_id": "bm_mil_04",
+      "nexus_task": {
+        "task_id": "NEXUS-bm04",
+        "issued_at": "2026-12-05T00:00:00Z",
+        "text": "Clear the courtyard. Use an overwatch approach with 8 soldiers."
+      },
+      "intel": [
+        {
+          "doc_id": "EIDEN-bm04a",
+          "reported_at": "2026-12-05T00:00:00Z",
+          "reliability": "D",
+          "credibility": "4",
+          "text": "Unconfirmed: between 4 and 7 hostiles may be inside the ring of buildings."
+        }
+      ],
+      "startx_branch": {
+        "branch_id": "STARTX-bm04",
+        "parent": "STARTX-root",
+        "assumptions": [
+          {
+            "assumption_id": "A1",
+            "statement": "The defender is reinforced before the assault.",
+            "field": "defender_units",
+            "value": 10,
+            "probability": 0.3
+          }
+        ]
+      }
+    },
+    {
+      "request_id": "bm_mil_05",
+      "nexus_task": {
+        "task_id": "NEXUS-bm05",
+        "issued_at": "2026-12-05T00:00:00Z",
+        "text": "Meeting engagement in open ground: 6 against 6, both sides aggressive, 20 turns."
+      }
+    },
+    {
+      "request_id": "bm_city_01",
+      "nexus_task": {
+        "task_id": "NEXUS-bc01",
+        "issued_at": "2026-12-05T00:00:00Z",
+        "text": "Simulate a flood in the Harbor starting at tick 3 and lasting 10 ticks, severity 0.7. The city has 2 repair crews. Run 40 ticks."
+      }
+    },
+    {
+      "request_id": "bm_city_02",
+      "nexus_task": {
+        "task_id": "NEXUS-bc02",
+        "issued_at": "2026-12-05T00:00:00Z",
+        "text": "工業區在第 6 回合發生火災，嚴重度 0.5，持續 4 回合；城市只有 1 個修復班，模擬 30 回合。"
+      }
+    },
+    {
+      "request_id": "bm_city_03",
+      "nexus_task": {
+        "task_id": "NEXUS-bc03",
+        "issued_at": "2026-12-05T00:00:00Z",
+        "text": "Assess the sabotage risk to the power grid of the harbour city over 30 ticks."
+      },
+      "intel": [
+        {
+          "doc_id": "EIDEN-bc03a",
+          "reported_at": "2026-12-05T00:00:00Z",
+          "reliability": "B",
+          "credibility": "3",
+          "text": "A source reports a planned attack on the Old Center substation around tick 5."
+        }
+      ]
+    },
+    {
+      "request_id": "bm_city_04",
+      "nexus_task": {
+        "task_id": "NEXUS-bc04",
+        "issued_at": "2026-12-05T00:00:00Z",
+        "text": "A hurricane surge floods New Orleans East from phase 2 for 12 phases with severity 0.8; 3 repair crews are available."
+      },
+      "real_data": [
+        {
+          "kind": "geo_site",
+          "id": "new_orleans"
+        }
+      ]
+    },
+    {
+      "request_id": "bm_air_01",
+      "nexus_task": {
+        "task_id": "NEXUS-ba01",
+        "issued_at": "2026-12-05T00:00:00Z",
+        "text": "Three waves of 4 low-altitude drones attack the power station, the first wave at tick 2. Run 30 ticks."
+      }
+    },
+    {
+      "request_id": "bm_air_02",
+      "nexus_task": {
+        "task_id": "NEXUS-ba02",
+        "issued_at": "2026-12-05T00:00:00Z",
+        "text": "兩波無人機，每波 6 架，中空飛行，目標是指揮所，第一波於第 5 回合抵達。"
+      }
+    },
+    {
+      "request_id": "bm_air_03",
+      "nexus_task": {
+        "task_id": "NEXUS-ba03",
+        "issued_at": "2026-12-05T00:00:00Z",
+        "text": "Defend against the expected drone raid on the command post."
+      },
+      "intel": [
+        {
+          "doc_id": "EIDEN-ba03a",
+          "reported_at": "2026-12-05T00:00:00Z",
+          "reliability": "C",
+          "credibility": "3",
+          "text": "Intercepted chatter suggests 2 to 3 waves of 5 drones flying low."
+        }
+      ],
+      "startx_branch": {
+        "branch_id": "STARTX-ba03",
+        "parent": "STARTX-root",
+        "assumptions": [
+          {
+            "assumption_id": "A1",
+            "statement": "The raid flies at medium altitude to stay above the guns.",
+            "field": "altitude",
+            "value": "medium",
+            "probability": 0.35
+          }
+        ]
+      }
+    }
+  ]
+}

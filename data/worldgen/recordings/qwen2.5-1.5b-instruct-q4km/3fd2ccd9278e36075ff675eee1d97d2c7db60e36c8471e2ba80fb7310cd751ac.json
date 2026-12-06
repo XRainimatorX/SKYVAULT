@@ -1,0 +1,259 @@
+{
+ "completion": {
+  "completion_tokens": 297,
+  "model_id": "qwen2.5-1.5b-instruct-q4km",
+  "prompt_tokens": 285,
+  "replayed": false,
+  "runtime": {
+   "llama_cpp_python": "0.3.38"
+  },
+  "seconds": 25.797,
+  "text": "{\"duration_ticks\": {\"value\": 30, \"quote\": \"Three waves of 4 low-altitude drones attack the power station, the first wave at tick 2.\", \"source\": \"NEXUS-ba01\", \"alternatives\": []}, \"waves\": {\"value\": 3, \"quote\": \"Three waves of 4 low-altitude drones attack the power station\", \"source\": \"NEXUS-ba01\", \"alternatives\": []}, \"drones_per_wave\": {\"value\": 4, \"quote\": \"Three waves of 4 low-altitude drones attack the power station\", \"source\": \"NEXUS-ba01\", \"alternatives\": []}, \"altitude\": {\"value\": \"low\", \"quote\": \"Three waves of 4 low-altitude drones attack the power station\", \"source\": \"NEXUS-ba01\", \"alternatives\": []}, \"first_wave_tick\": {\"value\": 2, \"quote\": \"Three waves of 4 low-altitude drones attack the power station, the first wave at tick 2.\", \"source\": \"NEXUS-ba01\", \"alternatives\": []}, \"target\": {\"value\": \"power_station\", \"quote\": \"Three waves of 4 low-altitude drones attack the power station\", \"source\": \"NEXUS-ba01\", \"alternatives\": []}}",
+  "weights_sha256": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e"
+ },
+ "key": "3fd2ccd9278e36075ff675eee1d97d2c7db60e36c8471e2ba80fb7310cd751ac",
+ "messages": [
+  {
+   "content": "You read orders and intelligence for the SKYVAULT simulator and fill in a world draft. Use only what the sources say. For every field give: value (null when no source states it), quote (the exact words in the source that state it, copied character for character), source (the source id, without brackets) and alternatives (when a source gives a range or several possibilities, every possible value; otherwise an empty list). Answer with JSON only.",
+   "role": "system"
+  },
+  {
+   "content": "Sources:\n[NEXUS-ba01] (NEXUS task) Three waves of 4 low-altitude drones attack the power station, the first wave at tick 2. Run 30 ticks.\n\nSite power_station (airspace): A power station and a command post on a 20 x 20 grid with radars, guns and a missile launcher.\nPlaces:\n- power_station: power station, 發電廠\n- command_post: command post, 指揮所\n\nFields:\n- duration_ticks: how many turns, ticks or phases the run lasts\n- waves: how many waves of drones attack\n- drones_per_wave: how many drones each wave has\n- altitude: low or medium altitude\n- first_wave_tick: the tick the first wave arrives\n- target: the place id the drones attack\n\nFill in every field.",
+   "role": "user"
+  }
+ ],
+ "schema": {
+  "properties": {
+   "altitude": {
+    "properties": {
+     "alternatives": {
+      "items": {
+       "enum": [
+        "low",
+        "medium"
+       ],
+       "type": "string"
+      },
+      "maxItems": 4,
+      "type": "array"
+     },
+     "quote": {
+      "type": "string"
+     },
+     "source": {
+      "type": "string"
+     },
+     "value": {
+      "anyOf": [
+       {
+        "enum": [
+         "low",
+         "medium"
+        ],
+        "type": "string"
+       },
+       {
+        "type": "null"
+       }
+      ]
+     }
+    },
+    "required": [
+     "value",
+     "quote",
+     "source",
+     "alternatives"
+    ],
+    "type": "object"
+   },
+   "drones_per_wave": {
+    "properties": {
+     "alternatives": {
+      "items": {
+       "type": "integer"
+      },
+      "maxItems": 4,
+      "type": "array"
+     },
+     "quote": {
+      "type": "string"
+     },
+     "source": {
+      "type": "string"
+     },
+     "value": {
+      "anyOf": [
+       {
+        "type": "integer"
+       },
+       {
+        "type": "null"
+       }
+      ]
+     }
+    },
+    "required": [
+     "value",
+     "quote",
+     "source",
+     "alternatives"
+    ],
+    "type": "object"
+   },
+   "duration_ticks": {
+    "properties": {
+     "alternatives": {
+      "items": {
+       "type": "integer"
+      },
+      "maxItems": 4,
+      "type": "array"
+     },
+     "quote": {
+      "type": "string"
+     },
+     "source": {
+      "type": "string"
+     },
+     "value": {
+      "anyOf": [
+       {
+        "type": "integer"
+       },
+       {
+        "type": "null"
+       }
+      ]
+     }
+    },
+    "required": [
+     "value",
+     "quote",
+     "source",
+     "alternatives"
+    ],
+    "type": "object"
+   },
+   "first_wave_tick": {
+    "properties": {
+     "alternatives": {
+      "items": {
+       "type": "integer"
+      },
+      "maxItems": 4,
+      "type": "array"
+     },
+     "quote": {
+      "type": "string"
+     },
+     "source": {
+      "type": "string"
+     },
+     "value": {
+      "anyOf": [
+       {
+        "type": "integer"
+       },
+       {
+        "type": "null"
+       }
+      ]
+     }
+    },
+    "required": [
+     "value",
+     "quote",
+     "source",
+     "alternatives"
+    ],
+    "type": "object"
+   },
+   "target": {
+    "properties": {
+     "alternatives": {
+      "items": {
+       "enum": [
+        "command_post",
+        "power_station"
+       ],
+       "type": "string"
+      },
+      "maxItems": 4,
+      "type": "array"
+     },
+     "quote": {
+      "type": "string"
+     },
+     "source": {
+      "type": "string"
+     },
+     "value": {
+      "anyOf": [
+       {
+        "enum": [
+         "command_post",
+         "power_station"
+        ],
+        "type": "string"
+       },
+       {
+        "type": "null"
+       }
+      ]
+     }
+    },
+    "required": [
+     "value",
+     "quote",
+     "source",
+     "alternatives"
+    ],
+    "type": "object"
+   },
+   "waves": {
+    "properties": {
+     "alternatives": {
+      "items": {
+       "type": "integer"
+      },
+      "maxItems": 4,
+      "type": "array"
+     },
+     "quote": {
+      "type": "string"
+     },
+     "source": {
+      "type": "string"
+     },
+     "value": {
+      "anyOf": [
+       {
+        "type": "integer"
+       },
+       {
+        "type": "null"
+       }
+      ]
+     }
+    },
+    "required": [
+     "value",
+     "quote",
+     "source",
+     "alternatives"
+    ],
+    "type": "object"
+   }
+  },
+  "required": [
+   "duration_ticks",
+   "waves",
+   "drones_per_wave",
+   "altitude",
+   "first_wave_tick",
+   "target"
+  ],
+  "type": "object"
+ },
+ "seed": 0
+}

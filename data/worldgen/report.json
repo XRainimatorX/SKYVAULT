@@ -1,0 +1,2648 @@
+{
+ "backends": {
+  "llama3.2-3b-instruct-q4km": {
+   "backend": "llama3.2-3b-instruct-q4km",
+   "citation_precision": 0.9444,
+   "field_accuracy": 0.4634,
+   "fields_correct": 38,
+   "fields_total": 82,
+   "model_seconds": 537.2,
+   "per_request": {
+    "bm_air_01": {
+     "extract_seconds": 43.368,
+     "fields": {
+      "altitude": {
+       "correct": false,
+       "gold": "low",
+       "got": null
+      },
+      "domain": {
+       "correct": false,
+       "gold": "airspace",
+       "got": "military"
+      },
+      "drones_per_wave": {
+       "correct": false,
+       "gold": 4,
+       "got": null
+      },
+      "duration_ticks": {
+       "correct": true,
+       "gold": 30,
+       "got": 30
+      },
+      "first_wave_tick": {
+       "correct": false,
+       "gold": 2,
+       "got": null
+      },
+      "site": {
+       "correct": false,
+       "gold": "power_station",
+       "got": "junction"
+      },
+      "target": {
+       "correct": false,
+       "gold": "power_station",
+       "got": null
+      },
+      "waves": {
+       "correct": false,
+       "gold": 3,
+       "got": null
+      }
+     },
+     "generation": {
+      "branches": 4,
+      "divergence": 0.0,
+      "triggers": [
+       "low_confidence"
+      ],
+      "valid": true,
+      "verdict": "review"
+     },
+     "in_source": 2,
+     "quotes": 2,
+     "says": 1,
+     "wall_seconds": 5.388
+    },
+    "bm_air_02": {
+     "extract_seconds": 43.641,
+     "fields": {
+      "altitude": {
+       "correct": false,
+       "gold": "medium",
+       "got": null
+      },
+      "domain": {
+       "correct": false,
+       "gold": "airspace",
+       "got": "military"
+      },
+      "drones_per_wave": {
+       "correct": false,
+       "gold": 6,
+       "got": null
+      },
+      "first_wave_tick": {
+       "correct": false,
+       "gold": 5,
+       "got": null
+      },
+      "site": {
+       "correct": false,
+       "gold": "power_station",
+       "got": "junction"
+      },
+      "target": {
+       "correct": false,
+       "gold": "command_post",
+       "got": null
+      },
+      "waves": {
+       "correct": false,
+       "gold": 2,
+       "got": null
+      }
+     },
+     "generation": {
+      "branches": 4,
+      "divergence": 0.0,
+      "triggers": [
+       "low_confidence"
+      ],
+      "valid": true,
+      "verdict": "review"
+     },
+     "in_source": 2,
+     "quotes": 2,
+     "says": 1,
+     "wall_seconds": 2.687
+    },
+    "bm_air_03": {
+     "extract_seconds": 38.407,
+     "fields": {
+      "altitude": {
+       "correct": false,
+       "gold": "low",
+       "got": null
+      },
+      "domain": {
+       "correct": false,
+       "gold": "airspace",
+       "got": "military"
+      },
+      "drones_per_wave": {
+       "correct": false,
+       "gold": 5,
+       "got": null
+      },
+      "site": {
+       "correct": false,
+       "gold": "power_station",
+       "got": "junction"
+      },
+      "target": {
+       "correct": false,
+       "gold": "command_post",
+       "got": null
+      },
+      "waves": {
+       "correct": false,
+       "gold": [
+        2,
+        3
+       ],
+       "got": null
+      }
+     },
+     "generation": {
+      "branches": 2,
+      "divergence": 0.2,
+      "triggers": [
+       "low_confidence",
+       "sensitive_input"
+      ],
+      "valid": true,
+      "verdict": "review"
+     },
+     "in_source": 0,
+     "quotes": 0,
+     "says": 0,
+     "wall_seconds": 1.304
+    },
+    "bm_city_01": {
+     "extract_seconds": 57.752,
+     "fields": {
+      "domain": {
+       "correct": true,
+       "gold": "city",
+       "got": "city"
+      },
+      "duration_ticks": {
+       "correct": true,
+       "gold": 40,
+       "got": 40
+      },
+      "hazard": {
+       "correct": true,
+       "gold": "flood",
+       "got": "flood"
+      },
+      "hazard_duration_ticks": {
+       "correct": true,
+       "gold": 10,
+       "got": 10
+      },
+      "hazard_onset_tick": {
+       "correct": true,
+       "gold": 3,
+       "got": 3
+      },
+      "hazard_severity": {
+       "correct": true,
+       "gold": 0.7,
+       "got": 0.7
+      },
+      "hazard_target": {
+       "correct": true,
+       "gold": "harbor",
+       "got": "harbor"
+      },
+      "repair_crews": {
+       "correct": true,
+       "gold": 2,
+       "got": 2
+      },
+      "site": {
+       "correct": true,
+       "gold": "harbor_city",
+       "got": "harbor_city"
+      }
+     },
+     "generation": {
+      "branches": 3,
+      "divergence": 0.0,
+      "triggers": [
+       "low_confidence",
+       "missing_source"
+      ],
+      "valid": true,
+      "verdict": "review"
+     },
+     "in_source": 7,
+     "quotes": 7,
+     "says": 6,
+     "wall_seconds": 3.968
+    },
+    "bm_city_02": {
+     "extract_seconds": 42.216,
+     "fields": {
+      "domain": {
+       "correct": false,
+       "gold": "city",
+       "got": "military"
+      },
+      "duration_ticks": {
+       "correct": true,
+       "gold": 30,
+       "got": 30
+      },
+      "hazard": {
+       "correct": false,
+       "gold": "fire",
+       "got": null
+      },
+      "hazard_duration_ticks": {
+       "correct": false,
+       "gold": 4,
+       "got": null
+      },
+      "hazard_onset_tick": {
+       "correct": false,
+       "gold": 6,
+       "got": null
+      },
+      "hazard_severity": {
+       "correct": false,
+       "gold": 0.5,
+       "got": null
+      },
+      "hazard_target": {
+       "correct": false,
+       "gold": "works",
+       "got": null
+      },
+      "repair_crews": {
+       "correct": false,
+       "gold": 1,
+       "got": null
+      },
+      "site": {
+       "correct": false,
+       "gold": "harbor_city",
+       "got": "junction"
+      }
+     },
+     "generation": {
+      "branches": 3,
+      "divergence": 1.0,
+      "triggers": [
+       "low_confidence",
+       "branch_divergence"
+      ],
+      "valid": true,
+      "verdict": "review"
+     },
+     "in_source": 1,
+     "quotes": 1,
+     "says": 1,
+     "wall_seconds": 3.189
+    },
+    "bm_city_03": {
+     "extract_seconds": 42.323,
+     "fields": {
+      "domain": {
+       "correct": false,
+       "gold": "city",
+       "got": "military"
+      },
+      "duration_ticks": {
+       "correct": true,
+       "gold": 30,
+       "got": 30
+      },
+      "hazard": {
+       "correct": false,
+       "gold": "substation_failure",
+       "got": null
+      },
+      "hazard_onset_tick": {
+       "correct": false,
+       "gold": 5,
+       "got": null
+      },
+      "hazard_target": {
+       "correct": false,
+       "gold": "sub_center",
+       "got": null
+      },
+      "site": {
+       "correct": false,
+       "gold": "harbor_city",
+       "got": "junction"
+      }
+     },
+     "generation": {
+      "branches": 3,
+      "divergence": 0.4,
+      "triggers": [
+       "low_confidence",
+       "sensitive_input",
+       "branch_divergence"
+      ],
+      "valid": true,
+      "verdict": "review"
+     },
+     "in_source": 1,
+     "quotes": 1,
+     "says": 1,
+     "wall_seconds": 2.991
+    },
+    "bm_city_04": {
+     "extract_seconds": 41.646,
+     "fields": {
+      "domain": {
+       "correct": false,
+       "gold": "city",
+       "got": "military"
+      },
+      "hazard": {
+       "correct": false,
+       "gold": "flood",
+       "got": null
+      },
+      "hazard_duration_ticks": {
+       "correct": false,
+       "gold": 12,
+       "got": null
+      },
+      "hazard_onset_tick": {
+       "correct": false,
+       "gold": 2,
+       "got": null
+      },
+      "hazard_severity": {
+       "correct": false,
+       "gold": 0.8,
+       "got": null
+      },
+      "hazard_target": {
+       "correct": false,
+       "gold": "new_orleans_east",
+       "got": null
+      },
+      "repair_crews": {
+       "correct": false,
+       "gold": 3,
+       "got": null
+      },
+      "site": {
+       "correct": false,
+       "gold": "new_orleans",
+       "got": "junction"
+      }
+     },
+     "generation": {
+      "branches": 2,
+      "divergence": 0.2,
+      "triggers": [
+       "low_confidence"
+      ],
+      "valid": true,
+      "verdict": "review"
+     },
+     "in_source": 2,
+     "quotes": 2,
+     "says": 2,
+     "wall_seconds": 4.226
+    },
+    "bm_mil_01": {
+     "extract_seconds": 50.501,
+     "fields": {
+      "attacker_doctrine": {
+       "correct": true,
+       "gold": "aggressive",
+       "got": "aggressive"
+      },
+      "attacker_units": {
+       "correct": true,
+       "gold": 12,
+       "got": 12
+      },
+      "defender_mission": {
+       "correct": true,
+       "gold": "delay",
+       "got": "delay"
+      },
+      "defender_units": {
+       "correct": true,
+       "gold": 5,
+       "got": 5
+      },
+      "domain": {
+       "correct": true,
+       "gold": "military",
+       "got": "military"
+      },
+      "duration_ticks": {
+       "correct": true,
+       "gold": 30,
+       "got": 30
+      },
+      "site": {
+       "correct": true,
+       "gold": "junction",
+       "got": "junction"
+      }
+     },
+     "generation": {
+      "branches": 6,
+      "divergence": 1.0,
+      "triggers": [
+       "low_confidence",
+       "branch_divergence"
+      ],
+      "valid": true,
+      "verdict": "review"
+     },
+     "in_source": 6,
+     "quotes": 6,
+     "says": 6,
+     "wall_seconds": 10.044
+    },
+    "bm_mil_02": {
+     "extract_seconds": 45.725,
+     "fields": {
+      "attacker_units": {
+       "correct": true,
+       "gold": 9,
+       "got": 9
+      },
+      "defender_doctrine": {
+       "correct": false,
+       "gold": "defensive",
+       "got": null
+      },
+      "defender_mission": {
+       "correct": true,
+       "gold": "hold",
+       "got": "hold"
+      },
+      "defender_units": {
+       "correct": true,
+       "gold": 6,
+       "got": 6
+      },
+      "domain": {
+       "correct": true,
+       "gold": "military",
+       "got": "military"
+      },
+      "duration_ticks": {
+       "correct": true,
+       "gold": 25,
+       "got": 25
+      },
+      "site": {
+       "correct": true,
+       "gold": "mountain",
+       "got": "mountain"
+      }
+     },
+     "generation": {
+      "branches": 3,
+      "divergence": 0.0,
+      "triggers": [
+       "low_confidence",
+       "sensitive_input"
+      ],
+      "valid": true,
+      "verdict": "review"
+     },
+     "in_source": 4,
+     "quotes": 4,
+     "says": 4,
+     "wall_seconds": 3.407
+    },
+    "bm_mil_03": {
+     "extract_seconds": 44.407,
+     "fields": {
+      "domain": {
+       "correct": true,
+       "gold": "military",
+       "got": "military"
+      },
+      "duration_ticks": {
+       "correct": true,
+       "gold": 40,
+       "got": 40
+      },
+      "site": {
+       "correct": true,
+       "gold": "gettysburg",
+       "got": "gettysburg"
+      }
+     },
+     "generation": {
+      "branches": 2,
+      "divergence": 0.0,
+      "triggers": [
+       "low_confidence"
+      ],
+      "valid": true,
+      "verdict": "review"
+     },
+     "in_source": 1,
+     "quotes": 2,
+     "says": 1,
+     "wall_seconds": 4.548
+    },
+    "bm_mil_04": {
+     "extract_seconds": 43.354,
+     "fields": {
+      "attacker_doctrine": {
+       "correct": true,
+       "gold": "overwatch",
+       "got": "overwatch"
+      },
+      "attacker_units": {
+       "correct": true,
+       "gold": 8,
+       "got": 8
+      },
+      "defender_units": {
+       "correct": false,
+       "gold": [
+        4,
+        5,
+        6,
+        7
+       ],
+       "got": null
+      },
+      "domain": {
+       "correct": true,
+       "gold": "military",
+       "got": "military"
+      },
+      "site": {
+       "correct": true,
+       "gold": "courtyard",
+       "got": "courtyard"
+      }
+     },
+     "generation": {
+      "branches": 6,
+      "divergence": 1.0,
+      "triggers": [
+       "low_confidence",
+       "sensitive_input",
+       "branch_divergence"
+      ],
+      "valid": true,
+      "verdict": "review"
+     },
+     "in_source": 3,
+     "quotes": 3,
+     "says": 3,
+     "wall_seconds": 4.794
+    },
+    "bm_mil_05": {
+     "extract_seconds": 43.883,
+     "fields": {
+      "attacker_doctrine": {
+       "correct": true,
+       "gold": "aggressive",
+       "got": "aggressive"
+      },
+      "attacker_units": {
+       "correct": true,
+       "gold": 6,
+       "got": 6
+      },
+      "defender_doctrine": {
+       "correct": true,
+       "gold": "aggressive",
+       "got": "aggressive"
+      },
+      "defender_units": {
+       "correct": true,
+       "gold": 6,
+       "got": 6
+      },
+      "domain": {
+       "correct": true,
+       "gold": "military",
+       "got": "military"
+      },
+      "duration_ticks": {
+       "correct": true,
+       "gold": 20,
+       "got": 20
+      },
+      "site": {
+       "correct": false,
+       "gold": "open_field",
+       "got": "junction"
+      }
+     },
+     "generation": {
+      "branches": 7,
+      "divergence": 0.0,
+      "triggers": [
+       "low_confidence"
+      ],
+      "valid": true,
+      "verdict": "review"
+     },
+     "in_source": 5,
+     "quotes": 6,
+     "says": 5,
+     "wall_seconds": 7.589
+    }
+   },
+   "qualified": false,
+   "quote_says_rate": 0.8611,
+   "quotes": 36,
+   "validity": 1.0
+  },
+  "mistral-7b-instruct-v0.3-q4km": {
+   "backend": "mistral-7b-instruct-v0.3-q4km",
+   "citation_precision": 0.0667,
+   "field_accuracy": 0.6585,
+   "fields_correct": 54,
+   "fields_total": 82,
+   "model_seconds": 1558.2,
+   "per_request": {
+    "bm_air_01": {
+     "extract_seconds": 116.33,
+     "fields": {
+      "altitude": {
+       "correct": false,
+       "gold": "low",
+       "got": null
+      },
+      "domain": {
+       "correct": false,
+       "gold": "airspace",
+       "got": "military"
+      },
+      "drones_per_wave": {
+       "correct": false,
+       "gold": 4,
+       "got": null
+      },
+      "duration_ticks": {
+       "correct": true,
+       "gold": 30,
+       "got": 30
+      },
+      "first_wave_tick": {
+       "correct": false,
+       "gold": 2,
+       "got": null
+      },
+      "site": {
+       "correct": false,
+       "gold": "power_station",
+       "got": "junction"
+      },
+      "target": {
+       "correct": false,
+       "gold": "power_station",
+       "got": null
+      },
+      "waves": {
+       "correct": false,
+       "gold": 3,
+       "got": null
+      }
+     },
+     "generation": {
+      "branches": 8,
+      "divergence": 0.6,
+      "triggers": [
+       "low_confidence",
+       "branch_divergence"
+      ],
+      "valid": true,
+      "verdict": "review"
+     },
+     "in_source": 0,
+     "quotes": 7,
+     "says": 0,
+     "wall_seconds": 15.46
+    },
+    "bm_air_02": {
+     "extract_seconds": 134.808,
+     "fields": {
+      "altitude": {
+       "correct": false,
+       "gold": "medium",
+       "got": null
+      },
+      "domain": {
+       "correct": false,
+       "gold": "airspace",
+       "got": "military"
+      },
+      "drones_per_wave": {
+       "correct": false,
+       "gold": 6,
+       "got": null
+      },
+      "first_wave_tick": {
+       "correct": false,
+       "gold": 5,
+       "got": null
+      },
+      "site": {
+       "correct": false,
+       "gold": "power_station",
+       "got": "junction"
+      },
+      "target": {
+       "correct": false,
+       "gold": "command_post",
+       "got": null
+      },
+      "waves": {
+       "correct": false,
+       "gold": 2,
+       "got": null
+      }
+     },
+     "generation": {
+      "branches": 8,
+      "divergence": 0.0,
+      "triggers": [
+       "low_confidence",
+       "missing_source"
+      ],
+      "valid": true,
+      "verdict": "review"
+     },
+     "in_source": 0,
+     "quotes": 6,
+     "says": 0,
+     "wall_seconds": 4.284
+    },
+    "bm_air_03": {
+     "extract_seconds": 132.871,
+     "fields": {
+      "altitude": {
+       "correct": false,
+       "gold": "low",
+       "got": null
+      },
+      "domain": {
+       "correct": false,
+       "gold": "airspace",
+       "got": "military"
+      },
+      "drones_per_wave": {
+       "correct": false,
+       "gold": 5,
+       "got": null
+      },
+      "site": {
+       "correct": false,
+       "gold": "power_station",
+       "got": "junction"
+      },
+      "target": {
+       "correct": false,
+       "gold": "command_post",
+       "got": null
+      },
+      "waves": {
+       "correct": false,
+       "gold": [
+        2,
+        3
+       ],
+       "got": null
+      }
+     },
+     "generation": {
+      "branches": 8,
+      "divergence": 0.4,
+      "triggers": [
+       "low_confidence",
+       "missing_source",
+       "sensitive_input",
+       "branch_divergence"
+      ],
+      "valid": true,
+      "verdict": "review"
+     },
+     "in_source": 0,
+     "quotes": 6,
+     "says": 0,
+     "wall_seconds": 14.912
+    },
+    "bm_city_01": {
+     "extract_seconds": 138.022,
+     "fields": {
+      "domain": {
+       "correct": true,
+       "gold": "city",
+       "got": "city"
+      },
+      "duration_ticks": {
+       "correct": true,
+       "gold": 40,
+       "got": 40
+      },
+      "hazard": {
+       "correct": true,
+       "gold": "flood",
+       "got": "flood"
+      },
+      "hazard_duration_ticks": {
+       "correct": true,
+       "gold": 10,
+       "got": 10
+      },
+      "hazard_onset_tick": {
+       "correct": true,
+       "gold": 3,
+       "got": 3
+      },
+      "hazard_severity": {
+       "correct": true,
+       "gold": 0.7,
+       "got": 0.7
+      },
+      "hazard_target": {
+       "correct": true,
+       "gold": "harbor",
+       "got": "harbor"
+      },
+      "repair_crews": {
+       "correct": true,
+       "gold": 2,
+       "got": 2
+      },
+      "site": {
+       "correct": true,
+       "gold": "harbor_city",
+       "got": "harbor_city"
+      }
+     },
+     "generation": {
+      "branches": 7,
+      "divergence": 0.0,
+      "triggers": [
+       "low_confidence"
+      ],
+      "valid": true,
+      "verdict": "review"
+     },
+     "in_source": 1,
+     "quotes": 9,
+     "says": 1,
+     "wall_seconds": 9.914
+    },
+    "bm_city_02": {
+     "extract_seconds": 138.475,
+     "fields": {
+      "domain": {
+       "correct": false,
+       "gold": "city",
+       "got": "military"
+      },
+      "duration_ticks": {
+       "correct": true,
+       "gold": 30,
+       "got": 30
+      },
+      "hazard": {
+       "correct": true,
+       "gold": "fire",
+       "got": "fire"
+      },
+      "hazard_duration_ticks": {
+       "correct": true,
+       "gold": 4,
+       "got": 4
+      },
+      "hazard_onset_tick": {
+       "correct": true,
+       "gold": 6,
+       "got": 6
+      },
+      "hazard_severity": {
+       "correct": true,
+       "gold": 0.5,
+       "got": 0.5
+      },
+      "hazard_target": {
+       "correct": true,
+       "gold": "works",
+       "got": "works"
+      },
+      "repair_crews": {
+       "correct": true,
+       "gold": 1,
+       "got": 1
+      },
+      "site": {
+       "correct": true,
+       "gold": "harbor_city",
+       "got": "harbor_city"
+      }
+     },
+     "generation": {
+      "branches": 6,
+      "divergence": 0.0,
+      "triggers": [
+       "low_confidence",
+       "missing_source"
+      ],
+      "valid": true,
+      "verdict": "review"
+     },
+     "in_source": 0,
+     "quotes": 9,
+     "says": 0,
+     "wall_seconds": 5.852
+    },
+    "bm_city_03": {
+     "extract_seconds": 134.687,
+     "fields": {
+      "domain": {
+       "correct": false,
+       "gold": "city",
+       "got": "military"
+      },
+      "duration_ticks": {
+       "correct": true,
+       "gold": 30,
+       "got": 30
+      },
+      "hazard": {
+       "correct": false,
+       "gold": "substation_failure",
+       "got": null
+      },
+      "hazard_onset_tick": {
+       "correct": false,
+       "gold": 5,
+       "got": null
+      },
+      "hazard_target": {
+       "correct": false,
+       "gold": "sub_center",
+       "got": null
+      },
+      "site": {
+       "correct": false,
+       "gold": "harbor_city",
+       "got": "junction"
+      }
+     },
+     "generation": {
+      "branches": 8,
+      "divergence": 0.8,
+      "triggers": [
+       "low_confidence",
+       "sensitive_input",
+       "branch_divergence"
+      ],
+      "valid": true,
+      "verdict": "review"
+     },
+     "in_source": 0,
+     "quotes": 7,
+     "says": 0,
+     "wall_seconds": 18.781
+    },
+    "bm_city_04": {
+     "extract_seconds": 143.905,
+     "fields": {
+      "domain": {
+       "correct": false,
+       "gold": "city",
+       "got": "military"
+      },
+      "hazard": {
+       "correct": true,
+       "gold": "flood",
+       "got": "flood"
+      },
+      "hazard_duration_ticks": {
+       "correct": true,
+       "gold": 12,
+       "got": 12
+      },
+      "hazard_onset_tick": {
+       "correct": false,
+       "gold": 2,
+       "got": 1
+      },
+      "hazard_severity": {
+       "correct": true,
+       "gold": 0.8,
+       "got": 0.8
+      },
+      "hazard_target": {
+       "correct": true,
+       "gold": "new_orleans_east",
+       "got": "new_orleans_east"
+      },
+      "repair_crews": {
+       "correct": true,
+       "gold": 3,
+       "got": 3
+      },
+      "site": {
+       "correct": true,
+       "gold": "new_orleans",
+       "got": "new_orleans"
+      }
+     },
+     "generation": {
+      "branches": 7,
+      "divergence": 0.8,
+      "triggers": [
+       "low_confidence",
+       "branch_divergence"
+      ],
+      "valid": true,
+      "verdict": "review"
+     },
+     "in_source": 1,
+     "quotes": 9,
+     "says": 1,
+     "wall_seconds": 7.936
+    },
+    "bm_mil_01": {
+     "extract_seconds": 129.267,
+     "fields": {
+      "attacker_doctrine": {
+       "correct": true,
+       "gold": "aggressive",
+       "got": "aggressive"
+      },
+      "attacker_units": {
+       "correct": true,
+       "gold": 12,
+       "got": 12
+      },
+      "defender_mission": {
+       "correct": true,
+       "gold": "delay",
+       "got": "delay"
+      },
+      "defender_units": {
+       "correct": true,
+       "gold": 5,
+       "got": 5
+      },
+      "domain": {
+       "correct": true,
+       "gold": "military",
+       "got": "military"
+      },
+      "duration_ticks": {
+       "correct": true,
+       "gold": 30,
+       "got": 30
+      },
+      "site": {
+       "correct": true,
+       "gold": "junction",
+       "got": "junction"
+      }
+     },
+     "generation": {
+      "branches": 8,
+      "divergence": 1.0,
+      "triggers": [
+       "low_confidence",
+       "branch_divergence"
+      ],
+      "valid": true,
+      "verdict": "review"
+     },
+     "in_source": 0,
+     "quotes": 8,
+     "says": 0,
+     "wall_seconds": 15.418
+    },
+    "bm_mil_02": {
+     "extract_seconds": 121.57,
+     "fields": {
+      "attacker_units": {
+       "correct": true,
+       "gold": 9,
+       "got": 9
+      },
+      "defender_doctrine": {
+       "correct": true,
+       "gold": "defensive",
+       "got": "defensive"
+      },
+      "defender_mission": {
+       "correct": true,
+       "gold": "hold",
+       "got": "hold"
+      },
+      "defender_units": {
+       "correct": true,
+       "gold": 6,
+       "got": 6
+      },
+      "domain": {
+       "correct": true,
+       "gold": "military",
+       "got": "military"
+      },
+      "duration_ticks": {
+       "correct": true,
+       "gold": 25,
+       "got": 25
+      },
+      "site": {
+       "correct": true,
+       "gold": "mountain",
+       "got": "mountain"
+      }
+     },
+     "generation": {
+      "branches": 7,
+      "divergence": 0.8,
+      "triggers": [
+       "low_confidence",
+       "missing_source",
+       "sensitive_input",
+       "branch_divergence"
+      ],
+      "valid": true,
+      "verdict": "review"
+     },
+     "in_source": 0,
+     "quotes": 7,
+     "says": 0,
+     "wall_seconds": 10.579
+    },
+    "bm_mil_03": {
+     "extract_seconds": 124.831,
+     "fields": {
+      "domain": {
+       "correct": true,
+       "gold": "military",
+       "got": "military"
+      },
+      "duration_ticks": {
+       "correct": true,
+       "gold": 40,
+       "got": 40
+      },
+      "site": {
+       "correct": true,
+       "gold": "gettysburg",
+       "got": "gettysburg"
+      }
+     },
+     "generation": {
+      "branches": 6,
+      "divergence": 0.0,
+      "triggers": [
+       "low_confidence"
+      ],
+      "valid": true,
+      "verdict": "review"
+     },
+     "in_source": 1,
+     "quotes": 6,
+     "says": 1,
+     "wall_seconds": 16.212
+    },
+    "bm_mil_04": {
+     "extract_seconds": 126.809,
+     "fields": {
+      "attacker_doctrine": {
+       "correct": true,
+       "gold": "overwatch",
+       "got": "overwatch"
+      },
+      "attacker_units": {
+       "correct": true,
+       "gold": 8,
+       "got": 8
+      },
+      "defender_units": {
+       "correct": true,
+       "gold": [
+        4,
+        5,
+        6,
+        7
+       ],
+       "got": 4
+      },
+      "domain": {
+       "correct": true,
+       "gold": "military",
+       "got": "military"
+      },
+      "site": {
+       "correct": true,
+       "gold": "courtyard",
+       "got": "courtyard"
+      }
+     },
+     "generation": {
+      "branches": 8,
+      "divergence": 1.0,
+      "triggers": [
+       "low_confidence",
+       "missing_source",
+       "sensitive_input",
+       "branch_divergence"
+      ],
+      "valid": true,
+      "verdict": "review"
+     },
+     "in_source": 0,
+     "quotes": 8,
+     "says": 0,
+     "wall_seconds": 5.976
+    },
+    "bm_mil_05": {
+     "extract_seconds": 116.628,
+     "fields": {
+      "attacker_doctrine": {
+       "correct": true,
+       "gold": "aggressive",
+       "got": "aggressive"
+      },
+      "attacker_units": {
+       "correct": true,
+       "gold": 6,
+       "got": 6
+      },
+      "defender_doctrine": {
+       "correct": true,
+       "gold": "aggressive",
+       "got": "aggressive"
+      },
+      "defender_units": {
+       "correct": true,
+       "gold": 6,
+       "got": 6
+      },
+      "domain": {
+       "correct": true,
+       "gold": "military",
+       "got": "military"
+      },
+      "duration_ticks": {
+       "correct": true,
+       "gold": 20,
+       "got": 20
+      },
+      "site": {
+       "correct": true,
+       "gold": "open_field",
+       "got": "open_field"
+      }
+     },
+     "generation": {
+      "branches": 7,
+      "divergence": 0.2,
+      "triggers": [
+       "low_confidence",
+       "missing_source"
+      ],
+      "valid": true,
+      "verdict": "review"
+     },
+     "in_source": 3,
+     "quotes": 8,
+     "says": 3,
+     "wall_seconds": 6.495
+    }
+   },
+   "qualified": false,
+   "quote_says_rate": 0.0667,
+   "quotes": 90,
+   "validity": 1.0
+  },
+  "qwen2.5-1.5b-instruct-q4km": {
+   "backend": "qwen2.5-1.5b-instruct-q4km",
+   "citation_precision": 0.675,
+   "field_accuracy": 0.4146,
+   "fields_correct": 34,
+   "fields_total": 82,
+   "model_seconds": 546.5,
+   "per_request": {
+    "bm_air_01": {
+     "extract_seconds": 41.528,
+     "fields": {
+      "altitude": {
+       "correct": true,
+       "gold": "low",
+       "got": "low"
+      },
+      "domain": {
+       "correct": false,
+       "gold": "airspace",
+       "got": "military"
+      },
+      "drones_per_wave": {
+       "correct": true,
+       "gold": 4,
+       "got": 4
+      },
+      "duration_ticks": {
+       "correct": true,
+       "gold": 30,
+       "got": 30
+      },
+      "first_wave_tick": {
+       "correct": true,
+       "gold": 2,
+       "got": 2
+      },
+      "site": {
+       "correct": true,
+       "gold": "power_station",
+       "got": "power_station"
+      },
+      "target": {
+       "correct": true,
+       "gold": "power_station",
+       "got": "power_station"
+      },
+      "waves": {
+       "correct": true,
+       "gold": 3,
+       "got": 3
+      }
+     },
+     "generation": {
+      "branches": 3,
+      "divergence": 0.6,
+      "triggers": [
+       "low_confidence",
+       "branch_divergence"
+      ],
+      "valid": true,
+      "verdict": "review"
+     },
+     "in_source": 7,
+     "quotes": 8,
+     "says": 6,
+     "wall_seconds": 0.893
+    },
+    "bm_air_02": {
+     "extract_seconds": 49.202,
+     "fields": {
+      "altitude": {
+       "correct": false,
+       "gold": "medium",
+       "got": null
+      },
+      "domain": {
+       "correct": false,
+       "gold": "airspace",
+       "got": "military"
+      },
+      "drones_per_wave": {
+       "correct": false,
+       "gold": 6,
+       "got": null
+      },
+      "first_wave_tick": {
+       "correct": false,
+       "gold": 5,
+       "got": null
+      },
+      "site": {
+       "correct": false,
+       "gold": "power_station",
+       "got": "gettysburg"
+      },
+      "target": {
+       "correct": false,
+       "gold": "command_post",
+       "got": null
+      },
+      "waves": {
+       "correct": false,
+       "gold": 2,
+       "got": null
+      }
+     },
+     "generation": {
+      "branches": 5,
+      "divergence": 0.0,
+      "triggers": [
+       "low_confidence",
+       "missing_source"
+      ],
+      "valid": true,
+      "verdict": "review"
+     },
+     "in_source": 0,
+     "quotes": 7,
+     "says": 0,
+     "wall_seconds": 2.757
+    },
+    "bm_air_03": {
+     "extract_seconds": 38.189,
+     "fields": {
+      "altitude": {
+       "correct": true,
+       "gold": "low",
+       "got": "low"
+      },
+      "domain": {
+       "correct": false,
+       "gold": "airspace",
+       "got": "military"
+      },
+      "drones_per_wave": {
+       "correct": true,
+       "gold": 5,
+       "got": 5
+      },
+      "site": {
+       "correct": true,
+       "gold": "power_station",
+       "got": "power_station"
+      },
+      "target": {
+       "correct": false,
+       "gold": "command_post",
+       "got": "power_station"
+      },
+      "waves": {
+       "correct": true,
+       "gold": [
+        2,
+        3
+       ],
+       "got": 3
+      }
+     },
+     "generation": {
+      "branches": 5,
+      "divergence": 0.6,
+      "triggers": [
+       "low_confidence",
+       "sensitive_input",
+       "branch_divergence"
+      ],
+      "valid": true,
+      "verdict": "review"
+     },
+     "in_source": 5,
+     "quotes": 6,
+     "says": 3,
+     "wall_seconds": 1.909
+    },
+    "bm_city_01": {
+     "extract_seconds": 35.249,
+     "fields": {
+      "domain": {
+       "correct": false,
+       "gold": "city",
+       "got": "military"
+      },
+      "duration_ticks": {
+       "correct": true,
+       "gold": 40,
+       "got": 40
+      },
+      "hazard": {
+       "correct": false,
+       "gold": "flood",
+       "got": null
+      },
+      "hazard_duration_ticks": {
+       "correct": false,
+       "gold": 10,
+       "got": null
+      },
+      "hazard_onset_tick": {
+       "correct": false,
+       "gold": 3,
+       "got": null
+      },
+      "hazard_severity": {
+       "correct": false,
+       "gold": 0.7,
+       "got": null
+      },
+      "hazard_target": {
+       "correct": false,
+       "gold": "harbor",
+       "got": null
+      },
+      "repair_crews": {
+       "correct": false,
+       "gold": 2,
+       "got": null
+      },
+      "site": {
+       "correct": false,
+       "gold": "harbor_city",
+       "got": "gettysburg"
+      }
+     },
+     "generation": {
+      "branches": 8,
+      "divergence": 1.0,
+      "triggers": [
+       "low_confidence",
+       "branch_divergence"
+      ],
+      "valid": true,
+      "verdict": "review"
+     },
+     "in_source": 6,
+     "quotes": 6,
+     "says": 1,
+     "wall_seconds": 20.582
+    },
+    "bm_city_02": {
+     "extract_seconds": 55.486,
+     "fields": {
+      "domain": {
+       "correct": false,
+       "gold": "city",
+       "got": "military"
+      },
+      "duration_ticks": {
+       "correct": true,
+       "gold": 30,
+       "got": 30
+      },
+      "hazard": {
+       "correct": false,
+       "gold": "fire",
+       "got": null
+      },
+      "hazard_duration_ticks": {
+       "correct": false,
+       "gold": 4,
+       "got": null
+      },
+      "hazard_onset_tick": {
+       "correct": false,
+       "gold": 6,
+       "got": null
+      },
+      "hazard_severity": {
+       "correct": false,
+       "gold": 0.5,
+       "got": null
+      },
+      "hazard_target": {
+       "correct": false,
+       "gold": "works",
+       "got": null
+      },
+      "repair_crews": {
+       "correct": false,
+       "gold": 1,
+       "got": null
+      },
+      "site": {
+       "correct": false,
+       "gold": "harbor_city",
+       "got": "junction"
+      }
+     },
+     "generation": {
+      "branches": 6,
+      "divergence": 1.0,
+      "triggers": [
+       "low_confidence",
+       "branch_divergence"
+      ],
+      "valid": true,
+      "verdict": "review"
+     },
+     "in_source": 4,
+     "quotes": 6,
+     "says": 1,
+     "wall_seconds": 6.805
+    },
+    "bm_city_03": {
+     "extract_seconds": 53.081,
+     "fields": {
+      "domain": {
+       "correct": false,
+       "gold": "city",
+       "got": "military"
+      },
+      "duration_ticks": {
+       "correct": true,
+       "gold": 30,
+       "got": 30
+      },
+      "hazard": {
+       "correct": false,
+       "gold": "substation_failure",
+       "got": null
+      },
+      "hazard_onset_tick": {
+       "correct": false,
+       "gold": 5,
+       "got": null
+      },
+      "hazard_target": {
+       "correct": false,
+       "gold": "sub_center",
+       "got": null
+      },
+      "site": {
+       "correct": false,
+       "gold": "harbor_city",
+       "got": "gettysburg"
+      }
+     },
+     "generation": {
+      "branches": 6,
+      "divergence": 0.4,
+      "triggers": [
+       "low_confidence",
+       "sensitive_input",
+       "branch_divergence"
+      ],
+      "valid": true,
+      "verdict": "review"
+     },
+     "in_source": 5,
+     "quotes": 6,
+     "says": 1,
+     "wall_seconds": 12.032
+    },
+    "bm_city_04": {
+     "extract_seconds": 36.648,
+     "fields": {
+      "domain": {
+       "correct": false,
+       "gold": "city",
+       "got": "military"
+      },
+      "hazard": {
+       "correct": false,
+       "gold": "flood",
+       "got": null
+      },
+      "hazard_duration_ticks": {
+       "correct": false,
+       "gold": 12,
+       "got": null
+      },
+      "hazard_onset_tick": {
+       "correct": false,
+       "gold": 2,
+       "got": null
+      },
+      "hazard_severity": {
+       "correct": false,
+       "gold": 0.8,
+       "got": null
+      },
+      "hazard_target": {
+       "correct": false,
+       "gold": "new_orleans_east",
+       "got": null
+      },
+      "repair_crews": {
+       "correct": false,
+       "gold": 3,
+       "got": null
+      },
+      "site": {
+       "correct": false,
+       "gold": "new_orleans",
+       "got": "junction"
+      }
+     },
+     "generation": {
+      "branches": 2,
+      "divergence": 0.2,
+      "triggers": [
+       "low_confidence"
+      ],
+      "valid": true,
+      "verdict": "review"
+     },
+     "in_source": 2,
+     "quotes": 7,
+     "says": 2,
+     "wall_seconds": 4.298
+    },
+    "bm_mil_01": {
+     "extract_seconds": 47.724,
+     "fields": {
+      "attacker_doctrine": {
+       "correct": false,
+       "gold": "aggressive",
+       "got": null
+      },
+      "attacker_units": {
+       "correct": false,
+       "gold": 12,
+       "got": null
+      },
+      "defender_mission": {
+       "correct": false,
+       "gold": "delay",
+       "got": null
+      },
+      "defender_units": {
+       "correct": false,
+       "gold": 5,
+       "got": null
+      },
+      "domain": {
+       "correct": true,
+       "gold": "military",
+       "got": "military"
+      },
+      "duration_ticks": {
+       "correct": true,
+       "gold": 30,
+       "got": 30
+      },
+      "site": {
+       "correct": false,
+       "gold": "junction",
+       "got": "power_station"
+      }
+     },
+     "generation": {
+      "branches": 4,
+      "divergence": 1.0,
+      "triggers": [
+       "low_confidence",
+       "missing_source",
+       "branch_divergence"
+      ],
+      "valid": true,
+      "verdict": "review"
+     },
+     "in_source": 4,
+     "quotes": 6,
+     "says": 1,
+     "wall_seconds": 2.434
+    },
+    "bm_mil_02": {
+     "extract_seconds": 49.493,
+     "fields": {
+      "attacker_units": {
+       "correct": true,
+       "gold": 9,
+       "got": 9
+      },
+      "defender_doctrine": {
+       "correct": true,
+       "gold": "defensive",
+       "got": "defensive"
+      },
+      "defender_mission": {
+       "correct": true,
+       "gold": "hold",
+       "got": "hold"
+      },
+      "defender_units": {
+       "correct": true,
+       "gold": 6,
+       "got": 6
+      },
+      "domain": {
+       "correct": true,
+       "gold": "military",
+       "got": "military"
+      },
+      "duration_ticks": {
+       "correct": true,
+       "gold": 25,
+       "got": 25
+      },
+      "site": {
+       "correct": true,
+       "gold": "mountain",
+       "got": "mountain"
+      }
+     },
+     "generation": {
+      "branches": 4,
+      "divergence": 0.0,
+      "triggers": [
+       "low_confidence",
+       "sensitive_input"
+      ],
+      "valid": true,
+      "verdict": "review"
+     },
+     "in_source": 7,
+     "quotes": 8,
+     "says": 6,
+     "wall_seconds": 5.493
+    },
+    "bm_mil_03": {
+     "extract_seconds": 55.789,
+     "fields": {
+      "domain": {
+       "correct": true,
+       "gold": "military",
+       "got": "military"
+      },
+      "duration_ticks": {
+       "correct": true,
+       "gold": 40,
+       "got": 40
+      },
+      "site": {
+       "correct": false,
+       "gold": "gettysburg",
+       "got": "junction"
+      }
+     },
+     "generation": {
+      "branches": 3,
+      "divergence": 0.0,
+      "triggers": [
+       "low_confidence"
+      ],
+      "valid": true,
+      "verdict": "review"
+     },
+     "in_source": 4,
+     "quotes": 6,
+     "says": 1,
+     "wall_seconds": 6.889
+    },
+    "bm_mil_04": {
+     "extract_seconds": 43.33,
+     "fields": {
+      "attacker_doctrine": {
+       "correct": true,
+       "gold": "overwatch",
+       "got": "overwatch"
+      },
+      "attacker_units": {
+       "correct": true,
+       "gold": 8,
+       "got": 8
+      },
+      "defender_units": {
+       "correct": false,
+       "gold": [
+        4,
+        5,
+        6,
+        7
+       ],
+       "got": null
+      },
+      "domain": {
+       "correct": true,
+       "gold": "military",
+       "got": "military"
+      },
+      "site": {
+       "correct": false,
+       "gold": "courtyard",
+       "got": "junction"
+      }
+     },
+     "generation": {
+      "branches": 8,
+      "divergence": 0.8,
+      "triggers": [
+       "low_confidence",
+       "sensitive_input",
+       "branch_divergence"
+      ],
+      "valid": true,
+      "verdict": "review"
+     },
+     "in_source": 3,
+     "quotes": 6,
+     "says": 3,
+     "wall_seconds": 11.464
+    },
+    "bm_mil_05": {
+     "extract_seconds": 40.818,
+     "fields": {
+      "attacker_doctrine": {
+       "correct": true,
+       "gold": "aggressive",
+       "got": "aggressive"
+      },
+      "attacker_units": {
+       "correct": true,
+       "gold": 6,
+       "got": 6
+      },
+      "defender_doctrine": {
+       "correct": true,
+       "gold": "aggressive",
+       "got": "aggressive"
+      },
+      "defender_units": {
+       "correct": true,
+       "gold": 6,
+       "got": 6
+      },
+      "domain": {
+       "correct": true,
+       "gold": "military",
+       "got": "military"
+      },
+      "duration_ticks": {
+       "correct": true,
+       "gold": 20,
+       "got": 20
+      },
+      "site": {
+       "correct": false,
+       "gold": "open_field",
+       "got": "junction"
+      }
+     },
+     "generation": {
+      "branches": 7,
+      "divergence": 0.0,
+      "triggers": [
+       "low_confidence"
+      ],
+      "valid": true,
+      "verdict": "review"
+     },
+     "in_source": 7,
+     "quotes": 8,
+     "says": 5,
+     "wall_seconds": 7.243
+    }
+   },
+   "qualified": false,
+   "quote_says_rate": 0.375,
+   "quotes": 80,
+   "validity": 1.0
+  },
+  "rule": {
+   "backend": "rule",
+   "citation_precision": 1.0,
+   "field_accuracy": 1.0,
+   "fields_correct": 82,
+   "fields_total": 82,
+   "model_seconds": 0.0,
+   "per_request": {
+    "bm_air_01": {
+     "extract_seconds": 0,
+     "fields": {
+      "altitude": {
+       "correct": true,
+       "gold": "low",
+       "got": "low"
+      },
+      "domain": {
+       "correct": true,
+       "gold": "airspace",
+       "got": "airspace"
+      },
+      "drones_per_wave": {
+       "correct": true,
+       "gold": 4,
+       "got": 4
+      },
+      "duration_ticks": {
+       "correct": true,
+       "gold": 30,
+       "got": 30
+      },
+      "first_wave_tick": {
+       "correct": true,
+       "gold": 2,
+       "got": 2
+      },
+      "site": {
+       "correct": true,
+       "gold": "power_station",
+       "got": "power_station"
+      },
+      "target": {
+       "correct": true,
+       "gold": "power_station",
+       "got": "power_station"
+      },
+      "waves": {
+       "correct": true,
+       "gold": 3,
+       "got": 3
+      }
+     },
+     "generation": {
+      "branches": 1,
+      "divergence": 0.0,
+      "triggers": [],
+      "valid": true,
+      "verdict": "auto"
+     },
+     "in_source": 8,
+     "quotes": 8,
+     "says": 7,
+     "wall_seconds": 0.387
+    },
+    "bm_air_02": {
+     "extract_seconds": 0,
+     "fields": {
+      "altitude": {
+       "correct": true,
+       "gold": "medium",
+       "got": "medium"
+      },
+      "domain": {
+       "correct": true,
+       "gold": "airspace",
+       "got": "airspace"
+      },
+      "drones_per_wave": {
+       "correct": true,
+       "gold": 6,
+       "got": 6
+      },
+      "first_wave_tick": {
+       "correct": true,
+       "gold": 5,
+       "got": 5
+      },
+      "site": {
+       "correct": true,
+       "gold": "power_station",
+       "got": "power_station"
+      },
+      "target": {
+       "correct": true,
+       "gold": "command_post",
+       "got": "command_post"
+      },
+      "waves": {
+       "correct": true,
+       "gold": 2,
+       "got": 2
+      }
+     },
+     "generation": {
+      "branches": 1,
+      "divergence": 0.0,
+      "triggers": [],
+      "valid": true,
+      "verdict": "auto"
+     },
+     "in_source": 7,
+     "quotes": 7,
+     "says": 6,
+     "wall_seconds": 0.425
+    },
+    "bm_air_03": {
+     "extract_seconds": 0,
+     "fields": {
+      "altitude": {
+       "correct": true,
+       "gold": "low",
+       "got": "low"
+      },
+      "domain": {
+       "correct": true,
+       "gold": "airspace",
+       "got": "airspace"
+      },
+      "drones_per_wave": {
+       "correct": true,
+       "gold": 5,
+       "got": 5
+      },
+      "site": {
+       "correct": true,
+       "gold": "power_station",
+       "got": "power_station"
+      },
+      "target": {
+       "correct": true,
+       "gold": "command_post",
+       "got": "command_post"
+      },
+      "waves": {
+       "correct": true,
+       "gold": [
+        2,
+        3
+       ],
+       "got": 2
+      }
+     },
+     "generation": {
+      "branches": 4,
+      "divergence": 0.6,
+      "triggers": [
+       "low_confidence",
+       "sensitive_input",
+       "branch_divergence"
+      ],
+      "valid": true,
+      "verdict": "review"
+     },
+     "in_source": 6,
+     "quotes": 6,
+     "says": 5,
+     "wall_seconds": 1.198
+    },
+    "bm_city_01": {
+     "extract_seconds": 0,
+     "fields": {
+      "domain": {
+       "correct": true,
+       "gold": "city",
+       "got": "city"
+      },
+      "duration_ticks": {
+       "correct": true,
+       "gold": 40,
+       "got": 40
+      },
+      "hazard": {
+       "correct": true,
+       "gold": "flood",
+       "got": "flood"
+      },
+      "hazard_duration_ticks": {
+       "correct": true,
+       "gold": 10,
+       "got": 10
+      },
+      "hazard_onset_tick": {
+       "correct": true,
+       "gold": 3,
+       "got": 3
+      },
+      "hazard_severity": {
+       "correct": true,
+       "gold": 0.7,
+       "got": 0.7
+      },
+      "hazard_target": {
+       "correct": true,
+       "gold": "harbor",
+       "got": "harbor"
+      },
+      "repair_crews": {
+       "correct": true,
+       "gold": 2,
+       "got": 2
+      },
+      "site": {
+       "correct": true,
+       "gold": "harbor_city",
+       "got": "harbor_city"
+      }
+     },
+     "generation": {
+      "branches": 1,
+      "divergence": 0.0,
+      "triggers": [],
+      "valid": true,
+      "verdict": "auto"
+     },
+     "in_source": 9,
+     "quotes": 9,
+     "says": 9,
+     "wall_seconds": 1.439
+    },
+    "bm_city_02": {
+     "extract_seconds": 0,
+     "fields": {
+      "domain": {
+       "correct": true,
+       "gold": "city",
+       "got": "city"
+      },
+      "duration_ticks": {
+       "correct": true,
+       "gold": 30,
+       "got": 30
+      },
+      "hazard": {
+       "correct": true,
+       "gold": "fire",
+       "got": "fire"
+      },
+      "hazard_duration_ticks": {
+       "correct": true,
+       "gold": 4,
+       "got": 4
+      },
+      "hazard_onset_tick": {
+       "correct": true,
+       "gold": 6,
+       "got": 6
+      },
+      "hazard_severity": {
+       "correct": true,
+       "gold": 0.5,
+       "got": 0.5
+      },
+      "hazard_target": {
+       "correct": true,
+       "gold": "works",
+       "got": "works"
+      },
+      "repair_crews": {
+       "correct": true,
+       "gold": 1,
+       "got": 1
+      },
+      "site": {
+       "correct": true,
+       "gold": "harbor_city",
+       "got": "harbor_city"
+      }
+     },
+     "generation": {
+      "branches": 1,
+      "divergence": 0.0,
+      "triggers": [],
+      "valid": true,
+      "verdict": "auto"
+     },
+     "in_source": 9,
+     "quotes": 9,
+     "says": 8,
+     "wall_seconds": 1.024
+    },
+    "bm_city_03": {
+     "extract_seconds": 0,
+     "fields": {
+      "domain": {
+       "correct": true,
+       "gold": "city",
+       "got": "city"
+      },
+      "duration_ticks": {
+       "correct": true,
+       "gold": 30,
+       "got": 30
+      },
+      "hazard": {
+       "correct": true,
+       "gold": "substation_failure",
+       "got": "substation_failure"
+      },
+      "hazard_onset_tick": {
+       "correct": true,
+       "gold": 5,
+       "got": 5
+      },
+      "hazard_target": {
+       "correct": true,
+       "gold": "sub_center",
+       "got": "sub_center"
+      },
+      "site": {
+       "correct": true,
+       "gold": "harbor_city",
+       "got": "harbor_city"
+      }
+     },
+     "generation": {
+      "branches": 1,
+      "divergence": 0.0,
+      "triggers": [
+       "sensitive_input"
+      ],
+      "valid": true,
+      "verdict": "review"
+     },
+     "in_source": 6,
+     "quotes": 6,
+     "says": 5,
+     "wall_seconds": 1.158
+    },
+    "bm_city_04": {
+     "extract_seconds": 0,
+     "fields": {
+      "domain": {
+       "correct": true,
+       "gold": "city",
+       "got": "city"
+      },
+      "hazard": {
+       "correct": true,
+       "gold": "flood",
+       "got": "flood"
+      },
+      "hazard_duration_ticks": {
+       "correct": true,
+       "gold": 12,
+       "got": 12
+      },
+      "hazard_onset_tick": {
+       "correct": true,
+       "gold": 2,
+       "got": 2
+      },
+      "hazard_severity": {
+       "correct": true,
+       "gold": 0.8,
+       "got": 0.8
+      },
+      "hazard_target": {
+       "correct": true,
+       "gold": "new_orleans_east",
+       "got": "new_orleans_east"
+      },
+      "repair_crews": {
+       "correct": true,
+       "gold": 3,
+       "got": 3
+      },
+      "site": {
+       "correct": true,
+       "gold": "new_orleans",
+       "got": "new_orleans"
+      }
+     },
+     "generation": {
+      "branches": 1,
+      "divergence": 0.0,
+      "triggers": [],
+      "valid": true,
+      "verdict": "auto"
+     },
+     "in_source": 8,
+     "quotes": 8,
+     "says": 7,
+     "wall_seconds": 3.569
+    },
+    "bm_mil_01": {
+     "extract_seconds": 0,
+     "fields": {
+      "attacker_doctrine": {
+       "correct": true,
+       "gold": "aggressive",
+       "got": "aggressive"
+      },
+      "attacker_units": {
+       "correct": true,
+       "gold": 12,
+       "got": 12
+      },
+      "defender_mission": {
+       "correct": true,
+       "gold": "delay",
+       "got": "delay"
+      },
+      "defender_units": {
+       "correct": true,
+       "gold": 5,
+       "got": 5
+      },
+      "domain": {
+       "correct": true,
+       "gold": "military",
+       "got": "military"
+      },
+      "duration_ticks": {
+       "correct": true,
+       "gold": 30,
+       "got": 30
+      },
+      "site": {
+       "correct": true,
+       "gold": "junction",
+       "got": "junction"
+      }
+     },
+     "generation": {
+      "branches": 1,
+      "divergence": 0.0,
+      "triggers": [],
+      "valid": true,
+      "verdict": "auto"
+     },
+     "in_source": 7,
+     "quotes": 7,
+     "says": 6,
+     "wall_seconds": 1.924
+    },
+    "bm_mil_02": {
+     "extract_seconds": 0,
+     "fields": {
+      "attacker_units": {
+       "correct": true,
+       "gold": 9,
+       "got": 9
+      },
+      "defender_doctrine": {
+       "correct": true,
+       "gold": "defensive",
+       "got": "defensive"
+      },
+      "defender_mission": {
+       "correct": true,
+       "gold": "hold",
+       "got": "hold"
+      },
+      "defender_units": {
+       "correct": true,
+       "gold": 6,
+       "got": 6
+      },
+      "domain": {
+       "correct": true,
+       "gold": "military",
+       "got": "military"
+      },
+      "duration_ticks": {
+       "correct": true,
+       "gold": 25,
+       "got": 25
+      },
+      "site": {
+       "correct": true,
+       "gold": "mountain",
+       "got": "mountain"
+      }
+     },
+     "generation": {
+      "branches": 1,
+      "divergence": 0.0,
+      "triggers": [
+       "sensitive_input"
+      ],
+      "valid": true,
+      "verdict": "review"
+     },
+     "in_source": 7,
+     "quotes": 7,
+     "says": 6,
+     "wall_seconds": 1.172
+    },
+    "bm_mil_03": {
+     "extract_seconds": 0,
+     "fields": {
+      "domain": {
+       "correct": true,
+       "gold": "military",
+       "got": "military"
+      },
+      "duration_ticks": {
+       "correct": true,
+       "gold": 40,
+       "got": 40
+      },
+      "site": {
+       "correct": true,
+       "gold": "gettysburg",
+       "got": "gettysburg"
+      }
+     },
+     "generation": {
+      "branches": 1,
+      "divergence": 0.0,
+      "triggers": [],
+      "valid": true,
+      "verdict": "auto"
+     },
+     "in_source": 3,
+     "quotes": 3,
+     "says": 2,
+     "wall_seconds": 2.433
+    },
+    "bm_mil_04": {
+     "extract_seconds": 0,
+     "fields": {
+      "attacker_doctrine": {
+       "correct": true,
+       "gold": "overwatch",
+       "got": "overwatch"
+      },
+      "attacker_units": {
+       "correct": true,
+       "gold": 8,
+       "got": 8
+      },
+      "defender_units": {
+       "correct": true,
+       "gold": [
+        4,
+        5,
+        6,
+        7
+       ],
+       "got": 4
+      },
+      "domain": {
+       "correct": true,
+       "gold": "military",
+       "got": "military"
+      },
+      "site": {
+       "correct": true,
+       "gold": "courtyard",
+       "got": "courtyard"
+      }
+     },
+     "generation": {
+      "branches": 4,
+      "divergence": 0.8,
+      "triggers": [
+       "low_confidence",
+       "sensitive_input",
+       "branch_divergence"
+      ],
+      "valid": true,
+      "verdict": "review"
+     },
+     "in_source": 5,
+     "quotes": 5,
+     "says": 4,
+     "wall_seconds": 3.324
+    },
+    "bm_mil_05": {
+     "extract_seconds": 0,
+     "fields": {
+      "attacker_doctrine": {
+       "correct": true,
+       "gold": "aggressive",
+       "got": "aggressive"
+      },
+      "attacker_units": {
+       "correct": true,
+       "gold": 6,
+       "got": 6
+      },
+      "defender_doctrine": {
+       "correct": true,
+       "gold": "aggressive",
+       "got": "aggressive"
+      },
+      "defender_units": {
+       "correct": true,
+       "gold": 6,
+       "got": 6
+      },
+      "domain": {
+       "correct": true,
+       "gold": "military",
+       "got": "military"
+      },
+      "duration_ticks": {
+       "correct": true,
+       "gold": 20,
+       "got": 20
+      },
+      "site": {
+       "correct": true,
+       "gold": "open_field",
+       "got": "open_field"
+      }
+     },
+     "generation": {
+      "branches": 1,
+      "divergence": 0.0,
+      "triggers": [],
+      "valid": true,
+      "verdict": "auto"
+     },
+     "in_source": 7,
+     "quotes": 7,
+     "says": 6,
+     "wall_seconds": 0.826
+    }
+   },
+   "qualified": null,
+   "quote_says_rate": 0.8659,
+   "quotes": 82,
+   "validity": 1.0
+  }
+ },
+ "criteria_version": "1.1",
+ "notes": [
+  "2026-12-06: the first live run of mistral-7b-instruct-v0.3-q4km gave validity 0.75: bm_city_01, bm_city_02 and bm_city_04 failed because a branch changing only the hazard to substation_failure aimed it at a district, the city builder refused it, and generate let that one branch fail the whole generation. That was a pipeline bug, not the model's: a refused branch is now reported in branches_not_run and the base world must still build. The report was then produced again from the same recordings (no model ran again, no prompt changed); extraction metrics are unchanged.",
+  "The rule extractor was written after the benchmark's text: its 82/82 shows the pipeline works, not a fair baseline for the models."
+ ],
+ "qualified": [],
+ "report_id": "worldgen_benchmark_report",
+ "swap": {
+  "countries": [
+   "CN",
+   "FR",
+   "US"
+  ],
+  "families_valid": [
+   "Llama 3.2",
+   "Mistral",
+   "Qwen2.5"
+  ],
+  "organisations": [
+   "Alibaba Cloud (Qwen team)",
+   "Meta",
+   "Mistral AI"
+  ],
+  "passed": true
+ }
+}

@@ -1,0 +1,259 @@
+{
+ "completion": {
+  "completion_tokens": 354,
+  "model_id": "qwen2.5-1.5b-instruct-q4km",
+  "prompt_tokens": 300,
+  "replayed": false,
+  "runtime": {
+   "llama_cpp_python": "0.3.38"
+  },
+  "seconds": 31.396,
+  "text": "{\"duration_ticks\": {\"value\": 30, \"quote\": \"Plan an assault: a platoon of 12 soldiers must seize the road junction beyond the bridge within 30 turns.\", \"source\": \"NEXUS-bm01\", \"alternatives\": []}, \"waves\": {\"value\": 1, \"quote\": \"Plan an assault: a platoon of 12 soldiers must seize the road junction beyond the bridge within 30 turns.\", \"source\": \"NEXUS-bm01\", \"alternatives\": []}, \"drones_per_wave\": {\"value\": 12, \"quote\": \"Plan an assault: a platoon of 12 soldiers must seize the road junction beyond the bridge within 30 turns.\", \"source\": \"NEXUS-bm01\", \"alternatives\": []}, \"altitude\": {\"value\": \"medium\", \"quote\": \"Plan an assault: a platoon of 12 soldiers must seize the road junction beyond the bridge within 30 turns.\", \"source\": \"NEXUS-bm01\", \"alternatives\": []}, \"first_wave_tick\": {\"value\": 0, \"quote\": \"Plan an assault: a platoon of 12 soldiers must seize the road junction beyond the bridge within 30 turns.\", \"source\": \"NEXUS-bm01\", \"alternatives\": []}, \"target\": {\"value\": \"power_station\", \"quote\": \"Plan an assault: a platoon of 12 soldiers must seize the road junction beyond the bridge within 30 turns.\", \"source\": \"NEXUS-bm01\", \"alternatives\": []}}",
+  "weights_sha256": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e"
+ },
+ "key": "442a4366f5bd2f436136d7d79a3c63435d4447153e795800a12764a5b8976fbd",
+ "messages": [
+  {
+   "content": "You read orders and intelligence for the SKYVAULT simulator and fill in a world draft. Use only what the sources say. For every field give: value (null when no source states it), quote (the exact words in the source that state it, copied character for character), source (the source id, without brackets) and alternatives (when a source gives a range or several possibilities, every possible value; otherwise an empty list). Answer with JSON only.",
+   "role": "system"
+  },
+  {
+   "content": "Sources:\n[NEXUS-bm01] (NEXUS task) Plan an assault: a platoon of 12 soldiers must seize the road junction beyond the bridge within 30 turns. Expect a defending squad of 5 conducting a delaying action. Our doctrine is aggressive.\n\nSite power_station (airspace): A power station and a command post on a 20 x 20 grid with radars, guns and a missile launcher.\nPlaces:\n- power_station: power station, 發電廠\n- command_post: command post, 指揮所\n\nFields:\n- duration_ticks: how many turns, ticks or phases the run lasts\n- waves: how many waves of drones attack\n- drones_per_wave: how many drones each wave has\n- altitude: low or medium altitude\n- first_wave_tick: the tick the first wave arrives\n- target: the place id the drones attack\n\nFill in every field.",
+   "role": "user"
+  }
+ ],
+ "schema": {
+  "properties": {
+   "altitude": {
+    "properties": {
+     "alternatives": {
+      "items": {
+       "enum": [
+        "low",
+        "medium"
+       ],
+       "type": "string"
+      },
+      "maxItems": 4,
+      "type": "array"
+     },
+     "quote": {
+      "type": "string"
+     },
+     "source": {
+      "type": "string"
+     },
+     "value": {
+      "anyOf": [
+       {
+        "enum": [
+         "low",
+         "medium"
+        ],
+        "type": "string"
+       },
+       {
+        "type": "null"
+       }
+      ]
+     }
+    },
+    "required": [
+     "value",
+     "quote",
+     "source",
+     "alternatives"
+    ],
+    "type": "object"
+   },
+   "drones_per_wave": {
+    "properties": {
+     "alternatives": {
+      "items": {
+       "type": "integer"
+      },
+      "maxItems": 4,
+      "type": "array"
+     },
+     "quote": {
+      "type": "string"
+     },
+     "source": {
+      "type": "string"
+     },
+     "value": {
+      "anyOf": [
+       {
+        "type": "integer"
+       },
+       {
+        "type": "null"
+       }
+      ]
+     }
+    },
+    "required": [
+     "value",
+     "quote",
+     "source",
+     "alternatives"
+    ],
+    "type": "object"
+   },
+   "duration_ticks": {
+    "properties": {
+     "alternatives": {
+      "items": {
+       "type": "integer"
+      },
+      "maxItems": 4,
+      "type": "array"
+     },
+     "quote": {
+      "type": "string"
+     },
+     "source": {
+      "type": "string"
+     },
+     "value": {
+      "anyOf": [
+       {
+        "type": "integer"
+       },
+       {
+        "type": "null"
+       }
+      ]
+     }
+    },
+    "required": [
+     "value",
+     "quote",
+     "source",
+     "alternatives"
+    ],
+    "type": "object"
+   },
+   "first_wave_tick": {
+    "properties": {
+     "alternatives": {
+      "items": {
+       "type": "integer"
+      },
+      "maxItems": 4,
+      "type": "array"
+     },
+     "quote": {
+      "type": "string"
+     },
+     "source": {
+      "type": "string"
+     },
+     "value": {
+      "anyOf": [
+       {
+        "type": "integer"
+       },
+       {
+        "type": "null"
+       }
+      ]
+     }
+    },
+    "required": [
+     "value",
+     "quote",
+     "source",
+     "alternatives"
+    ],
+    "type": "object"
+   },
+   "target": {
+    "properties": {
+     "alternatives": {
+      "items": {
+       "enum": [
+        "command_post",
+        "power_station"
+       ],
+       "type": "string"
+      },
+      "maxItems": 4,
+      "type": "array"
+     },
+     "quote": {
+      "type": "string"
+     },
+     "source": {
+      "type": "string"
+     },
+     "value": {
+      "anyOf": [
+       {
+        "enum": [
+         "command_post",
+         "power_station"
+        ],
+        "type": "string"
+       },
+       {
+        "type": "null"
+       }
+      ]
+     }
+    },
+    "required": [
+     "value",
+     "quote",
+     "source",
+     "alternatives"
+    ],
+    "type": "object"
+   },
+   "waves": {
+    "properties": {
+     "alternatives": {
+      "items": {
+       "type": "integer"
+      },
+      "maxItems": 4,
+      "type": "array"
+     },
+     "quote": {
+      "type": "string"
+     },
+     "source": {
+      "type": "string"
+     },
+     "value": {
+      "anyOf": [
+       {
+        "type": "integer"
+       },
+       {
+        "type": "null"
+       }
+      ]
+     }
+    },
+    "required": [
+     "value",
+     "quote",
+     "source",
+     "alternatives"
+    ],
+    "type": "object"
+   }
+  },
+  "required": [
+   "duration_ticks",
+   "waves",
+   "drones_per_wave",
+   "altitude",
+   "first_wave_tick",
+   "target"
+  ],
+  "type": "object"
+ },
+ "seed": 0
+}

@@ -1,0 +1,24 @@
+{
+  "dataset_id": "ucdp_ged",
+  "title": "UCDP Georeferenced Event Dataset (GED) Global version 26.1",
+  "publisher": "Uppsala Conflict Data Program, Uppsala University",
+  "license": "CC BY 4.0 (cite Sundberg & Melander 2013; Davies, Pettersson & Öberg 2025)",
+  "source_url": "https://ucdp.uu.se/downloads/ged/ged261-csv.zip",
+  "retrieved": "2026-12-04",
+  "version": "26.1",
+  "records_file": "records.csv",
+  "records": 3999,
+  "sha256": "ed64aaaa545d2a500087637b38cab750655a651707fb8c0dc463f8f8ecdce889",
+  "columns": [
+    "country",
+    "region",
+    "year",
+    "type_of_violence",
+    "events",
+    "deaths_best",
+    "deaths_low",
+    "deaths_high"
+  ],
+  "reduction": "events summed per country, year and type of violence: event count and best / low / high fatality estimates",
+  "extracted_by": "scripts/data/extract_historical.py"
+}
