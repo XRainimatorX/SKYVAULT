@@ -89,8 +89,16 @@ def evaluate(
     replay: bool = False,
     record: bool = False,
     recordings: Path = RECORDINGS,
+    seeds: int | None = None,
 ) -> dict[str, Any]:
-    """The backend ('rule' or a registered model id) on the whole benchmark."""
+    """
+    The backend ('rule' or a registered model id) on the whole benchmark.
+
+    seeds: per branch (None: the registered number). The scored metrics and
+    validity do not depend on it; verdicts and divergence do, so the
+    committed report uses the registered number and acceptance, which
+    compares only the metrics, replays with one.
+    """
     requests, gold = benchmark()
     rules = criteria()
     model: TextModel | None = None
@@ -117,7 +125,9 @@ def evaluate(
         seconds += sum(c.seconds for c in completions)
         scored = score_draft(draft, gold[request["request_id"]], known)
         try:
-            package = generate(data, model=replayer, qualified_models=set())
+            package = generate(
+                data, model=replayer, qualified_models=set(), seeds=seeds
+            )
             outcome = {
                 "valid": True,
                 "verdict": package["verdict"],

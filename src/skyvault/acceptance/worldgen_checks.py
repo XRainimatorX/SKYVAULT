@@ -53,7 +53,7 @@ def sovereign_models(s: Service, shared: dict[str, Any]) -> dict[str, Any]:
         if committed is None:
             replayed[model_id] = "not in the report"
             continue
-        again = evaluate(model_id, replay=True)
+        again = evaluate(model_id, replay=True, seeds=1)
         replayed[model_id] = all(again[k] == committed[k] for k in COMPARED)
     return {
         "passed": not closed
