@@ -291,7 +291,7 @@ git diff                                           # 註解掉的除錯碼、死
 4. 先 commit fixture，再寫程式
 ```
 
-**單一工作者時，一個 phase 只開一份 issue**，Frozen Shape / Frozen Interface 寫在它的第 6 節，不拆 section、不另開共同基準 issue。範例：[#17](https://github.com/XRainimatorX/SKYVAULT/issues/17)（Phase 1，19 條）、[#19](https://github.com/XRainimatorX/SKYVAULT/issues/19)（Phase 2，17 條）、[#20](https://github.com/XRainimatorX/SKYVAULT/issues/20)（Phase 3，18 條）、[#21](https://github.com/XRainimatorX/SKYVAULT/issues/21)（Phase 7，19 條）、[#22](https://github.com/XRainimatorX/SKYVAULT/issues/22)（Phase 8，18 條）、[#23](https://github.com/XRainimatorX/SKYVAULT/issues/23)（Phase 9，17 條）、[#24](https://github.com/XRainimatorX/SKYVAULT/issues/24)（Phase 10，18 條）、[#25](https://github.com/XRainimatorX/SKYVAULT/issues/25)（Phase 17，17 條）、[#26](https://github.com/XRainimatorX/SKYVAULT/issues/26)（Phase 13，18 條）、[#27](https://github.com/XRainimatorX/SKYVAULT/issues/27)（Phase 18，18 條）、[#28](https://github.com/XRainimatorX/SKYVAULT/issues/28)（Phase 5，16 條）、[#29](https://github.com/XRainimatorX/SKYVAULT/issues/29)（Phase 6，17 條）、[#30](https://github.com/XRainimatorX/SKYVAULT/issues/30)（Phase 11，19 條）、[#31](https://github.com/XRainimatorX/SKYVAULT/issues/31)（Phase 12，17 條）、[#32](https://github.com/XRainimatorX/SKYVAULT/issues/32)（Phase 14，16 條）、[#33](https://github.com/XRainimatorX/SKYVAULT/issues/33)（Phase 15，16 條）、[#34](https://github.com/XRainimatorX/SKYVAULT/issues/34)（Phase 16，16 條）、[#35](https://github.com/XRainimatorX/SKYVAULT/issues/35)（Phase 19，16 條）、[#36](https://github.com/XRainimatorX/SKYVAULT/issues/36)（Phase 20，16 條）、[#37](https://github.com/XRainimatorX/SKYVAULT/issues/37)（Phase 21，14 條）、[#38](https://github.com/XRainimatorX/SKYVAULT/issues/38)（Phase 22，16 條）、[#39](https://github.com/XRainimatorX/SKYVAULT/issues/39)（Phase 23，10 條）、[#40](https://github.com/XRainimatorX/SKYVAULT/issues/40)（Phase 24，16 條）、[#41](https://github.com/XRainimatorX/SKYVAULT/issues/41)（Phase 25，14 條）。
+**單一工作者時，一個 phase 只開一份 issue**，Frozen Shape / Frozen Interface 寫在它的第 6 節，不拆 section、不另開共同基準 issue。範例：[#17](https://github.com/XRainimatorX/SKYVAULT/issues/17)（Phase 1，19 條）、[#19](https://github.com/XRainimatorX/SKYVAULT/issues/19)（Phase 2，17 條）、[#20](https://github.com/XRainimatorX/SKYVAULT/issues/20)（Phase 3，18 條）、[#21](https://github.com/XRainimatorX/SKYVAULT/issues/21)（Phase 7，19 條）、[#22](https://github.com/XRainimatorX/SKYVAULT/issues/22)（Phase 8，18 條）、[#23](https://github.com/XRainimatorX/SKYVAULT/issues/23)（Phase 9，17 條）、[#24](https://github.com/XRainimatorX/SKYVAULT/issues/24)（Phase 10，18 條）、[#25](https://github.com/XRainimatorX/SKYVAULT/issues/25)（Phase 17，17 條）、[#26](https://github.com/XRainimatorX/SKYVAULT/issues/26)（Phase 13，18 條）、[#27](https://github.com/XRainimatorX/SKYVAULT/issues/27)（Phase 18，18 條）、[#28](https://github.com/XRainimatorX/SKYVAULT/issues/28)（Phase 5，16 條）、[#29](https://github.com/XRainimatorX/SKYVAULT/issues/29)（Phase 6，17 條）、[#30](https://github.com/XRainimatorX/SKYVAULT/issues/30)（Phase 11，19 條）、[#31](https://github.com/XRainimatorX/SKYVAULT/issues/31)（Phase 12，17 條）、[#32](https://github.com/XRainimatorX/SKYVAULT/issues/32)（Phase 14，16 條）、[#33](https://github.com/XRainimatorX/SKYVAULT/issues/33)（Phase 15，16 條）、[#34](https://github.com/XRainimatorX/SKYVAULT/issues/34)（Phase 16，16 條）、[#35](https://github.com/XRainimatorX/SKYVAULT/issues/35)（Phase 19，16 條）、[#36](https://github.com/XRainimatorX/SKYVAULT/issues/36)（Phase 20，16 條）、[#37](https://github.com/XRainimatorX/SKYVAULT/issues/37)（Phase 21，14 條）、[#38](https://github.com/XRainimatorX/SKYVAULT/issues/38)（Phase 22，16 條）、[#39](https://github.com/XRainimatorX/SKYVAULT/issues/39)（Phase 23，10 條）、[#40](https://github.com/XRainimatorX/SKYVAULT/issues/40)（Phase 24，16 條）、[#41](https://github.com/XRainimatorX/SKYVAULT/issues/41)（Phase 25，14 條）、[#42](https://github.com/XRainimatorX/SKYVAULT/issues/42)（Phase 26，20 條）。
 
 設計依賴現有系統的行為時，**開設前先量**，把數字寫進 issue 第 1 節（Phase 9 回顧改法 4）。
 
@@ -333,18 +333,21 @@ GitHub Wiki            Phase 0 原稿的存檔，不再更新
 
 ## 9. 下一步
 
-**roadmap 的二十一個 Phase 與之後的 Phase 21–25 已完成**（Phase 0–25）。Phase 22 起，**SKYVAULT 2.0 以兩份創始文件驗收**：`skyvault acceptance` 逐條檢查《Long-Term Framework & Formal Spec》（§0 九條、§2–§18 契約逐欄、§21 Phase A–J）與《SKYVAULT Definition》（Ⅰ–Ⅸ），開發計劃的 15 / 14 / 6 / 5 作為回歸（目前 ACCEPTED，output/v2/acceptance.md）—— 之後任何變更都應該讓它保持 ACCEPTED（CI 的 Full v2 acceptance 與 SKYVAULT on its own 步驟會擋）。
+**roadmap 的二十一個 Phase 與之後的 Phase 21–26 已完成**（Phase 0–26）。Phase 22 起，**SKYVAULT 2.0 以兩份創始文件驗收**：`skyvault acceptance` 逐條檢查《Long-Term Framework & Formal Spec》（§0 九條、§2–§18 契約逐欄、§21 Phase A–J）與《SKYVAULT Definition》（Ⅰ–Ⅸ），開發計劃的 15 / 14 / 6 / 5 作為回歸（目前 ACCEPTED，output/v2/acceptance.md）—— 之後任何變更都應該讓它保持 ACCEPTED（CI 的 Full v2 acceptance 與 SKYVAULT on its own 步驟會擋）。
 
 兩份創始文件的原文不在 repo（使用者的決定）；它們對系統的要求以可執行的形式存在：`data/v2/spec_acceptance.json`（每條附章節）、`src/skyvault/acceptance/spec_fields.py`（原文範例的欄位）、`failure/taxonomy.py`（§14.2）、`virtualtest/conditions.py`（Definition Ⅶ）、`interface/systems.py` 的 `RETURNS`（§9.2）。改契約前先看這幾個檔。
 
-**下一步（2026-12-04 使用者定的順序）見 [`plan/next_phases.md`](plan/next_phases.md)：真實世界輸入 + 歷史資料（Phase 24，已完成）→ 重寫路線圖（`plan/roadmap_v3.md`，已完成）→ 資料產生器（Phase 25，已完成）→ 世界生成（Phase 26，開始前先問使用者）。**
+**下一步（2026-12-04 使用者定的順序）見 [`plan/next_phases.md`](plan/next_phases.md)：真實世界輸入 + 歷史資料（Phase 24，已完成）→ 重寫路線圖（`plan/roadmap_v3.md`，已完成）→ 資料產生器（Phase 25，已完成）→ 世界生成（Phase 26，已完成；使用者的四個答案與[帝國 AI 來源規則](plan/imperial_ai_rules.md)寫在 ADR 028）。之後照路線圖 v3：Phase 27 起，每個 Phase 開工前對照帝國 AI 來源規則（路線圖第 5 節）。**
 
 之後的變更先讀：
 
 ```text
+docs/plan/imperial_ai_rules.md            帝國 AI 來源規則（使用者原文，凍結）：只用可下載、可修改、可本地運行、可再訓練、可替換的模型
+docs/phases/phase26_world_generation.md   世界生成、三個 open-weights 模型的基準結果、送審的行為
+docs/decisions/028_world_generation.md    草稿 + 範本、模型層與守護、信心公式、分支、審核、微調紀錄
 docs/phases/phase25_training_ground.md    訓練場、獎勵的一次失敗、學得動的判定、一萬個 episode
 docs/decisions/027_training_ground.md     學習者席位、介面、獎勵規格、generator、produce、CEM
-docs/plan/roadmap_v3.md                   Phase 25–32 的路線圖（26 開工前先問使用者）
+docs/plan/roadmap_v3.md                   Phase 25–32 的路線圖；第 5 節是帝國 AI 來源規則的符合程度與差距
 docs/phases/phase24_real_world_input.md   GIS、FMU、五份歷史資料、驗證結果（兩個 not validated）
 docs/decisions/026_real_world_input.md    geo_reference、co-simulation、criteria 與校準規則、real_world 驗收
 docs/postmortems/phase24.md               回顧：差距在結構；推送前收集整套、乾淨 venv

@@ -2142,3 +2142,32 @@ produce(generator, policy, episodes, workers)
 ```
 
 `SideEnv` 把一方包成 Gymnasium 環境（MultiDiscrete 行動、Box 觀測）。`cem` 是不需要深度學習框架的基準學習者。驗收的 data_generator 群組：`acceptance/generator_checks.py`。
+
+## 世界生成（Phase 26）
+
+`worldgen/`（rank 4，因為它經過 edition 把關）把請求變成世界。模型只寫草稿：
+
+```text
+generate(request, model | None, edition)
+  validate_request → gate(edition)              四種輸入；edition 沒掛的系統一律拒絕
+  retrieve(request)                             BM25：地點、domain spec、CDB90 / NOAA / OE-417
+  LLMExtractor(model).extract  ┐                兩次 schema 約束的提問：domain + site，然後欄位
+  RuleExtractor().extract      ┘ 交叉檢查       值不同 → alternatives；地點不同 → 另一個地點的分支
+  draft = 抽取 + 真實資料（GIS 地點、CDB90 兵力比）+ 範本值；STARTX 假設掛在欄位上
+  confidence.score（criteria.json）            模型的自評不進信心
+  branches.plan → 每個分支 compose → build（domain 的 builder）→ publish → compile_scenario → run × seeds
+  triggers_for → verdict auto | review（generation_review：facts、分支比較、may_execute_final_decision false）
+  record → 可微調的 JSONL（records.export_jsonl）
+```
+
+模型層：
+
+```text
+TextModel.complete(messages, schema, seed) → Completion{text, model_id, weights_sha256, ...}
+  LlamaCppModel     models.json 登記、鐵律五項、sha256 驗證；llama.cpp、temperature 0
+  ReplayModel       data/worldgen/recordings/<model_id>/<sha256(messages + schema)>.json
+  RecordingModel    跑模型並錄下；已錄過的直接回放
+guard               src/ 與 pyproject 不得出現封閉 API 的用戶端、主機或相依
+```
+
+標明是生成的：scenario_id `gen_…`、World Contract provenance `source_type: generated`、§11.3 reliability_notes 第一行 `GENERATED WORLD`、package `generated: true`。

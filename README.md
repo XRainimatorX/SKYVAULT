@@ -56,6 +56,8 @@ scenario → world state → actor policy → action → validation
 
 SKYVAULT 也是資料產生器（Phase 25）：TAC ANGEL 或任何學習者都能在訓練場裡 reset / step 一個世界 —— 每個受控單位拿到自己的 TAC_ANGEL 觀測（特徵向量 + action mask），交出行動表的編號，拿回整方共享、有版本的獎勵；一方可以包成 Gymnasium 環境。世界由 generator spec 隨機抽出（commit 的地圖含 Gettysburg 真實地形、程序產生的地圖、兵力、對手 doctrine），平行產生的 episode 寫成 Parquet，依刷分標籤分成 clean / risky / rejected，manifest 帶著溯源與模型的驗證狀態。一萬個 episode（125 萬筆 transition）4 個 worker 約 14 分鐘。
 
+SKYVAULT 自己生成世界（Phase 26）：NEXUS 的任務、EIDEN-01 的情報、真實資料（GIS、CDB90）與 STARTX 的戰略分支，經檢索（本地 BM25）與抽取變成一份小草稿 —— 每個值帶原文引用、§11.3 來源與 SKYVAULT 自己算的信心 —— 再鋪到 commit 的地點範本上，交給 domain 自己的 builder，通過 World Contract、§3.3 scenario 與 compile_scenario 才算生成。來源留下的不確定（範圍、兩個抽取器不一致、STARTX 假設）各做一個分支一起跑、比較 pass rate；信心低、沒有來源、輸入含情報或戰略分支、分支差太多的世界交回 NEXUS / 陛下，package 不替人選。模型依[帝國 AI 來源規則](docs/plan/imperial_ai_rules.md)只用本地運行的 open-weights 模型（Qwen2.5、Llama 3.2、Mistral，llama.cpp），走同一個介面；核心沒有任何封閉 API（守護測試）。每次生成與每次人的修正都存成可微調的 JSONL。三個小模型在先登記的基準上目前都**不合格**，所以它們生成的世界一律送審。
+
 世界本身由 World Contract 建立（`src/skyvault/runtime/`）：grid / graph / network 三種空間、tick / phase / event-driven 三種時間、實體登記、資源帳，任一時刻的世界都能只靠 event memory 還原。scenario 必須說明誰做決定：`runtime.policy` 指名一個 policy，或它的 domain pack 帶預設 policy —— 都沒有就被拒絕，SKYVAULT 不替它挑一個。系統的基線是 `military_urban_001` v0.2。
 
 actor 的每個 action 都走同一條路（`src/skyvault/actions/`）：驗證 → 結算出 Consequence → 套用，每個改動一筆帶 action id 的 event。十種 action type（move、attack、observe、wait、repair、supply、deploy、withdraw、scan、communicate），軍事線使用其中五種。
@@ -133,10 +135,12 @@ skyvault status
 
 ```bash
 skyvault virtual-test pax_test_001                # 一份裝備 profile 的三重篩查與判斷
-skyvault acceptance                               # Formal Spec 9 / 19 / 10 + Definition 12 + real-world 4 + data generator 1，回歸 15 / 14 / 6 / 5 → ACCEPTED
+skyvault acceptance                               # Formal Spec 9 / 19 / 10 + Definition 12 + real-world 4 + data generator 1 + world generation 2，回歸 15 / 14 / 6 / 5 → ACCEPTED
 skyvault calibration                              # 城市係數的值、可信度、重要度；--sweep 重跑敏感度分析
 skyvault validate                                 # 模型對歷史的誤差與判定（Phase 24）
 skyvault training-ground --episodes 1000 --workers 4 --out tg   # 訓練場的 episode → Parquet dataset（Phase 25）
+skyvault worldgen generate request.json --model qwen2.5-1.5b-instruct-q4km  # 請求 → 生成的世界（Phase 26）
+skyvault worldgen models                          # 登記的 open-weights 模型、權重是否在、是否合格
 skyvault virtual-test pax_test_001 --cosim        # 戰術 run 裡以 FMU 共同模擬電池與熱
 ```
 
@@ -229,6 +233,7 @@ src/skyvault/       SKYVAULT 本身
   cosim/            FMI / FMU：FMPy 執行 FMU、隨世界 tick 共同模擬（Phase 24）
   validation/       模型對歷史：先登記的標準、訓練 / 測試分割、判定（Phase 24）
   trainingground/   訓練場：TrainingGround、Gymnasium SideEnv、行動表、特徵、獎勵、generator、produce、CEM（Phase 25）
+  worldgen/         世界生成：模型層（llama.cpp、重播）、守護、請求、BM25、抽取、信心、組成、分支、審核、微調紀錄、基準（Phase 26）
   acceptance/       2.0 的驗收：Formal Spec §0、§2–§18、§21 與 Definition 逐條，Phase 20 的檢查作為回歸
   boundary.py       Final Authority Boundary：role、may、may not
   training/         訓練資料：transition、anti-gaming 標籤與過濾、分支評估、registry、RAG index
@@ -252,6 +257,7 @@ data/historical/    五份歷史資料：抽取後的紀錄、dataset.json、§1
 data/geo/           真實地點：範圍、來源、抽取後的 OSM 地物與每格高程
 data/fmu/           FMU 與它的原始碼（pythonfmu）
 data/trainingground/ generator spec 與基準學習者的紀錄（Phase 25）
+data/worldgen/      地點目錄、模型登記、先登記的 criteria、基準與標準答案、模型的錄音、基準報告（Phase 26）
 data/validation/    驗證標準（criteria.json，先登記）、校準搜尋、最近一次的結果
 data/observers/     五個系統的 observer profile
 data/service/       world service 的 governance 政策
