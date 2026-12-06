@@ -10,7 +10,8 @@ is below the registered threshold (the other version is the template's), or
 when a STARTX assumption sets it. The base branch takes every value as the
 draft holds it; each other branch changes exactly one uncertain value, so a
 difference in results points at one cause. At most max_branches run; the
-rest are listed as not run, never dropped silently.
+rest are listed as not run, never dropped silently, and so is a branch whose
+one change makes a world the builder refuses (generate keeps the reason).
 
 Each branch runs seeds_per_branch seeds; divergence is the spread of the
 pass rate (evaluation_result.overall_judgement.status), as registered.

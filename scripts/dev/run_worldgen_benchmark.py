@@ -20,6 +20,22 @@ from skyvault.worldgen.benchmark import REPORT, evaluate, report  # noqa: E402
 from skyvault.worldgen.models import registry  # noqa: E402
 
 
+# what happened on the way to the committed report, kept with it
+NOTES = [
+    "2026-12-06: the first live run of mistral-7b-instruct-v0.3-q4km gave "
+    "validity 0.75: bm_city_01, bm_city_02 and bm_city_04 failed because a "
+    "branch changing only the hazard to substation_failure aimed it at a "
+    "district, the city builder refused it, and generate let that one branch "
+    "fail the whole generation. That was a pipeline bug, not the model's: a "
+    "refused branch is now reported in branches_not_run and the base world "
+    "must still build. The report was then produced again from the same "
+    "recordings (no model ran again, no prompt changed); extraction metrics "
+    "are unchanged.",
+    "The rule extractor was written after the benchmark's text: its 82/82 "
+    "shows the pipeline works, not a fair baseline for the models.",
+]
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     parser.add_argument("backends", nargs="*")
@@ -40,6 +56,7 @@ def main() -> int:
             flush=True,
         )
     data = report(results, models)
+    data["notes"] = NOTES
     REPORT.write_text(
         json.dumps(data, ensure_ascii=False, indent=1, sort_keys=True) + "\n",
         encoding="utf-8",

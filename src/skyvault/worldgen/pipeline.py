@@ -418,11 +418,21 @@ def generate(
     )
     built: dict[str, Any] = {}
     runs: dict[str, Any] = {}
+    refused: list[dict[str, Any]] = []
     for branch in branches:
         scenario_id = f"{generation_id}_{branch['branch_id']}"
         place = sites()[branch.get("site", site["site_id"])]
-        spec = compose(branch["values"], place, scenario_id, purpose)
-        compiled = build(spec, place["domain"])
+        try:
+            spec = compose(branch["values"], place, scenario_id, purpose)
+            compiled = build(spec, place["domain"])
+        except GenerationError as error:
+            # the base world must build; a branch that changes one value into
+            # a world the builder refuses (a substation failure aimed at a
+            # district) is reported, not run
+            if branch["branch_id"] == "b0":
+                raise
+            refused.append({**branch, "refused": str(error)})
+            continue
         compiled["world_contract"]["world_id"] = scenario_id
         compiled["world_contract"]["data_provenance"] = {
             "source_type": "generated",
@@ -440,6 +450,7 @@ def generate(
             "scenario": scenario,
         }
         runs[branch["branch_id"]] = run(again, seeds)
+    branches = [b for b in branches if b["branch_id"] in runs]
     comparison = compare(runs)
     fired = triggers_for(request, draft, known, comparison["divergence"], rules)
     verdict = "review" if fired else "auto"
@@ -472,7 +483,9 @@ def generate(
             {k: b[k] for k in b if k != "values"} | {"run": runs[b["branch_id"]]}
             for b in branches
         ],
-        "branches_not_run": [{k: b[k] for k in b if k != "values"} for b in skipped],
+        "branches_not_run": [
+            {k: b[k] for k in b if k != "values"} for b in skipped + refused
+        ],
         "comparison": comparison,
         "worlds": built,
         "verdict": verdict,

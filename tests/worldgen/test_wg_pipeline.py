@@ -220,3 +220,44 @@ def test_a_request_with_no_place_cannot_be_generated():
 
     with pytest.raises(GenerationError, match="where"):
         generate({"request_id": "x", "nexus_task": {"task_id": "N", "text": "zzz"}})
+
+
+def test_a_branch_the_builder_refuses_is_reported_not_fatal():
+    # a model that lists every hazard as possible: changing only the hazard
+    # to substation_failure aims it at a district, which the city refuses
+    class EveryHazard:
+        model_id = "every"
+
+        def complete(self, messages, schema, seed=0):
+            names = schema["required"]
+            empty = {"value": None, "quote": "", "source": "", "alternatives": []}
+            answer = {n: dict(empty) for n in names}
+            if "site" in names:
+                answer["site"] = {
+                    **empty,
+                    "value": "harbor_city",
+                    "quote": "city",
+                    "source": "NEXUS-bc01",
+                }
+            else:
+                answer["hazard"] = {
+                    "value": "flood",
+                    "quote": "flood",
+                    "source": "NEXUS-bc01",
+                    "alternatives": ["flood", "fire", "substation_failure"],
+                }
+                answer["hazard_target"] = {
+                    **empty,
+                    "value": "harbor",
+                    "quote": "Harbor",
+                    "source": "NEXUS-bc01",
+                }
+            return Completion(json.dumps(answer), "every", "")
+
+    package = generate(REQUESTS["bm_city_01"], model=EveryHazard(), seeds=1)
+    refused = [b for b in package["branches_not_run"] if "refused" in b]
+    assert [b["changes"] for b in refused] == [{"hazard": "substation_failure"}]
+    assert "no substation 'harbor'" in refused[0]["refused"]
+    run = {b["branch_id"] for b in package["branches"]}
+    assert set(package["comparison"]["pass_rate"]) == run
+    assert {"hazard": "fire"} in [b["changes"] for b in package["branches"]]
