@@ -1,0 +1,10 @@
+# Every file is checked out with LF line endings on every platform: the
+# historical datasets, recordings and committed outputs are verified by
+# sha256 or compared byte for byte, and a Windows checkout that turned LF
+# into CRLF broke them (Phase 26, worldgen-portable). Binary files stay as
+# they are.
+* text=auto eol=lf
+*.fmu binary
+*.gguf binary
+*.png binary
+*.parquet binary

@@ -1,0 +1,26 @@
+{
+  "dataset_id": "fema_declarations",
+  "title": "OpenFEMA Disaster Declarations Summaries v2",
+  "publisher": "U.S. Federal Emergency Management Agency",
+  "license": "Public domain (U.S. Government work); FEMA asks not to imply endorsement",
+  "source_url": "https://www.fema.gov/api/open/v2/DisasterDeclarationsSummaries",
+  "retrieved": "2026-12-04",
+  "version": "v2, retrieved 2026-12-04",
+  "records_file": "records.csv",
+  "records": 950,
+  "sha256": "ceed025149f0fbd166292c281db51615d11e6e0a4d4c354e2bca309f0c127ffc",
+  "columns": [
+    "disaster_number",
+    "state",
+    "declaration_type",
+    "incident_type",
+    "title",
+    "incident_begin",
+    "incident_end",
+    "declaration_date",
+    "areas",
+    "declaration_days"
+  ],
+  "reduction": "weather incidents (hurricane, flood, severe / coastal / tropical storm) beginning 2011 or later, one row per declaration with its designated-area count and days from incident start to declaration",
+  "extracted_by": "scripts/data/extract_historical.py"
+}

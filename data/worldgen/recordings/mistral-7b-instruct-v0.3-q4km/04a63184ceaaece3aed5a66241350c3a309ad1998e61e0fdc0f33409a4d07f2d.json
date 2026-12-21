@@ -1,0 +1,308 @@
+{
+ "completion": {
+  "completion_tokens": 372,
+  "model_id": "mistral-7b-instruct-v0.3-q4km",
+  "prompt_tokens": 331,
+  "replayed": false,
+  "runtime": {
+   "llama_cpp_python": "0.3.38"
+  },
+  "seconds": 94.842,
+  "text": "{ \"duration_ticks\": {\"value\": 12, \"quote\": \"The hurricane surge floods New Orleans East for 12 six-hour phases.\" ,\"source\": \"NEXUS-bc04\" ,\"alternatives\": []}, \"hazard\": {\"value\": \"flood\", \"quote\": \"The hazard is a flood.\", \"source\": \"NEXUS-bc04\", \"alternatives\": [\"fire\", \"substation_failure\"]}, \"hazard_target\": {\"value\": \"new_orleans_east\", \"quote\": \"The flood strikes New Orleans East.\", \"source\": \"NEXUS-bc04\", \"alternatives\": [\"french_quarter\", \"gentilly\", \"lakeshore\", \"mid_city\"]} , \"hazard_onset_tick\": {\"value\": 1, \"quote\": \"The flood starts in phase 1.\", \"source\": \"NEXUS-bc04\", \"alternatives\": []}, \"hazard_duration_ticks\": {\"value\": 12, \"quote\": \"The flood lasts for 12 six-hour phases.\", \"source\": \"NEXUS-bc04\", \"alternatives\": []}, \"hazard_severity\": {\"value\": 0.8, \"quote\": \"The flood has a severity of 0.8.\", \"source\": \"NEXUS-bc04\", \"alternatives\": []}, \"repair_crews\": {\"value\": 3, \"quote\": \"Three repair crews are available.\", \"source\": \"NEXUS-bc04\", \"alternatives\": []} }",
+  "weights_sha256": "1270d22c0fbb3d092fb725d4d96c457b7b687a5f5a715abe1e818da303e562b6"
+ },
+ "key": "04a63184ceaaece3aed5a66241350c3a309ad1998e61e0fdc0f33409a4d07f2d",
+ "messages": [
+  {
+   "content": "You read orders and intelligence for the SKYVAULT simulator and fill in a world draft. Use only what the sources say. For every field give: value (null when no source states it), quote (the exact words in the source that state it, copied character for character), source (the source id, without brackets) and alternatives (when a source gives a range or several possibilities, every possible value; otherwise an empty list). Answer with JSON only.",
+   "role": "system"
+  },
+  {
+   "content": "Sources:\n[NEXUS-bc04] (NEXUS task) A hurricane surge floods New Orleans East from phase 2 for 12 phases with severity 0.8; 3 repair crews are available.\n\nSite new_orleans (city): New Orleans on its real districts, substations and roads (OpenStreetMap); six-hour phases.\nPlaces:\n- new_orleans_east: New Orleans East, 紐奧良東區\n- french_quarter: French Quarter, 法國區\n- gentilly: Gentilly\n- lakeshore: Lakeshore\n- mid_city: Mid-City\n- bywater: Bywater\n- uptown: Uptown\n- garden_district: Garden District\n\nFields:\n- duration_ticks: how many turns, ticks or phases the run lasts\n- hazard: flood, fire, or substation_failure (an attack or sabotage on a substation)\n- hazard_target: the place id the hazard strikes\n- hazard_onset_tick: the tick or phase the hazard starts\n- hazard_duration_ticks: how many ticks or phases the hazard lasts\n- hazard_severity: the hazard's severity between 0 and 1\n- repair_crews: how many repair crews the city has\n\nFill in every field.",
+   "role": "user"
+  }
+ ],
+ "schema": {
+  "properties": {
+   "duration_ticks": {
+    "properties": {
+     "alternatives": {
+      "items": {
+       "type": "integer"
+      },
+      "maxItems": 4,
+      "type": "array"
+     },
+     "quote": {
+      "type": "string"
+     },
+     "source": {
+      "type": "string"
+     },
+     "value": {
+      "anyOf": [
+       {
+        "type": "integer"
+       },
+       {
+        "type": "null"
+       }
+      ]
+     }
+    },
+    "required": [
+     "value",
+     "quote",
+     "source",
+     "alternatives"
+    ],
+    "type": "object"
+   },
+   "hazard": {
+    "properties": {
+     "alternatives": {
+      "items": {
+       "enum": [
+        "flood",
+        "fire",
+        "substation_failure"
+       ],
+       "type": "string"
+      },
+      "maxItems": 4,
+      "type": "array"
+     },
+     "quote": {
+      "type": "string"
+     },
+     "source": {
+      "type": "string"
+     },
+     "value": {
+      "anyOf": [
+       {
+        "enum": [
+         "flood",
+         "fire",
+         "substation_failure"
+        ],
+        "type": "string"
+       },
+       {
+        "type": "null"
+       }
+      ]
+     }
+    },
+    "required": [
+     "value",
+     "quote",
+     "source",
+     "alternatives"
+    ],
+    "type": "object"
+   },
+   "hazard_duration_ticks": {
+    "properties": {
+     "alternatives": {
+      "items": {
+       "type": "integer"
+      },
+      "maxItems": 4,
+      "type": "array"
+     },
+     "quote": {
+      "type": "string"
+     },
+     "source": {
+      "type": "string"
+     },
+     "value": {
+      "anyOf": [
+       {
+        "type": "integer"
+       },
+       {
+        "type": "null"
+       }
+      ]
+     }
+    },
+    "required": [
+     "value",
+     "quote",
+     "source",
+     "alternatives"
+    ],
+    "type": "object"
+   },
+   "hazard_onset_tick": {
+    "properties": {
+     "alternatives": {
+      "items": {
+       "type": "integer"
+      },
+      "maxItems": 4,
+      "type": "array"
+     },
+     "quote": {
+      "type": "string"
+     },
+     "source": {
+      "type": "string"
+     },
+     "value": {
+      "anyOf": [
+       {
+        "type": "integer"
+       },
+       {
+        "type": "null"
+       }
+      ]
+     }
+    },
+    "required": [
+     "value",
+     "quote",
+     "source",
+     "alternatives"
+    ],
+    "type": "object"
+   },
+   "hazard_severity": {
+    "properties": {
+     "alternatives": {
+      "items": {
+       "type": "number"
+      },
+      "maxItems": 4,
+      "type": "array"
+     },
+     "quote": {
+      "type": "string"
+     },
+     "source": {
+      "type": "string"
+     },
+     "value": {
+      "anyOf": [
+       {
+        "type": "number"
+       },
+       {
+        "type": "null"
+       }
+      ]
+     }
+    },
+    "required": [
+     "value",
+     "quote",
+     "source",
+     "alternatives"
+    ],
+    "type": "object"
+   },
+   "hazard_target": {
+    "properties": {
+     "alternatives": {
+      "items": {
+       "enum": [
+        "bywater",
+        "french_quarter",
+        "garden_district",
+        "gentilly",
+        "lakeshore",
+        "mid_city",
+        "new_orleans_east",
+        "uptown"
+       ],
+       "type": "string"
+      },
+      "maxItems": 4,
+      "type": "array"
+     },
+     "quote": {
+      "type": "string"
+     },
+     "source": {
+      "type": "string"
+     },
+     "value": {
+      "anyOf": [
+       {
+        "enum": [
+         "bywater",
+         "french_quarter",
+         "garden_district",
+         "gentilly",
+         "lakeshore",
+         "mid_city",
+         "new_orleans_east",
+         "uptown"
+        ],
+        "type": "string"
+       },
+       {
+        "type": "null"
+       }
+      ]
+     }
+    },
+    "required": [
+     "value",
+     "quote",
+     "source",
+     "alternatives"
+    ],
+    "type": "object"
+   },
+   "repair_crews": {
+    "properties": {
+     "alternatives": {
+      "items": {
+       "type": "integer"
+      },
+      "maxItems": 4,
+      "type": "array"
+     },
+     "quote": {
+      "type": "string"
+     },
+     "source": {
+      "type": "string"
+     },
+     "value": {
+      "anyOf": [
+       {
+        "type": "integer"
+       },
+       {
+        "type": "null"
+       }
+      ]
+     }
+    },
+    "required": [
+     "value",
+     "quote",
+     "source",
+     "alternatives"
+    ],
+    "type": "object"
+   }
+  },
+  "required": [
+   "duration_ticks",
+   "hazard",
+   "hazard_target",
+   "hazard_onset_tick",
+   "hazard_duration_ticks",
+   "hazard_severity",
+   "repair_crews"
+  ],
+  "type": "object"
+ },
+ "seed": 0
+}

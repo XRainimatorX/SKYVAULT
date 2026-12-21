@@ -1,0 +1,77 @@
+{
+  "registry_id": "worldgen_models",
+  "version": "1.0",
+  "description": "The language models world generation may load. The imperial AI source rules (docs/plan/imperial_ai_rules.md) admit only a model whose weights can be downloaded, modified, run locally, retrained and replaced; load_model refuses any entry that does not say all five. Weights are fetched by scripts/data/fetch_models.py into SKYVAULT_MODEL_DIR (default ~/.cache/skyvault/models) and checked against sha256; they are never committed.",
+  "runtime": "llama.cpp through llama-cpp-python (MIT), CPU, GGUF weights",
+  "models": [
+    {
+      "model_id": "qwen2.5-1.5b-instruct-q4km",
+      "family": "Qwen2.5",
+      "organisation": "Alibaba Cloud (Qwen team)",
+      "country": "CN",
+      "license": "Apache-2.0",
+      "base_model": "Qwen/Qwen2.5-1.5B-Instruct",
+      "parameters": "1.5B",
+      "quantisation": "Q4_K_M",
+      "context": 4096,
+      "downloadable": true,
+      "modifiable": true,
+      "runs_locally": true,
+      "retrainable": true,
+      "replaceable": true,
+      "source": {
+        "repository": "Qwen/Qwen2.5-1.5B-Instruct-GGUF",
+        "file": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+        "url": "https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct-GGUF/resolve/main/qwen2.5-1.5b-instruct-q4_k_m.gguf",
+        "bytes": 1117320736,
+        "sha256": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e"
+      }
+    },
+    {
+      "model_id": "llama3.2-3b-instruct-q4km",
+      "family": "Llama 3.2",
+      "organisation": "Meta",
+      "country": "US",
+      "license": "Llama 3.2 Community License (open weights; not an OSI licence: use above 700 million monthly users needs Meta's permission, and the name must be credited)",
+      "base_model": "meta-llama/Llama-3.2-3B-Instruct",
+      "parameters": "3B",
+      "quantisation": "Q4_K_M",
+      "context": 4096,
+      "downloadable": true,
+      "modifiable": true,
+      "runs_locally": true,
+      "retrainable": true,
+      "replaceable": true,
+      "source": {
+        "repository": "bartowski/Llama-3.2-3B-Instruct-GGUF",
+        "file": "Llama-3.2-3B-Instruct-Q4_K_M.gguf",
+        "url": "https://huggingface.co/bartowski/Llama-3.2-3B-Instruct-GGUF/resolve/main/Llama-3.2-3B-Instruct-Q4_K_M.gguf",
+        "bytes": 2019377696,
+        "sha256": "6c1a2b41161032677be168d354123594c0e6e67d2b9227c84f296ad037c728ff"
+      }
+    },
+    {
+      "model_id": "mistral-7b-instruct-v0.3-q4km",
+      "family": "Mistral",
+      "organisation": "Mistral AI",
+      "country": "FR",
+      "license": "Apache-2.0",
+      "base_model": "mistralai/Mistral-7B-Instruct-v0.3",
+      "parameters": "7B",
+      "quantisation": "Q4_K_M",
+      "context": 4096,
+      "downloadable": true,
+      "modifiable": true,
+      "runs_locally": true,
+      "retrainable": true,
+      "replaceable": true,
+      "source": {
+        "repository": "bartowski/Mistral-7B-Instruct-v0.3-GGUF",
+        "file": "Mistral-7B-Instruct-v0.3-Q4_K_M.gguf",
+        "url": "https://huggingface.co/bartowski/Mistral-7B-Instruct-v0.3-GGUF/resolve/main/Mistral-7B-Instruct-v0.3-Q4_K_M.gguf",
+        "bytes": 4372812000,
+        "sha256": "1270d22c0fbb3d092fb725d4d96c457b7b687a5f5a715abe1e818da303e562b6"
+      }
+    }
+  ]
+}

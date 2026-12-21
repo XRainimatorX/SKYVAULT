@@ -1,0 +1,367 @@
+{
+ "criteria_id": "historical_validation",
+ "criteria_version": "1.0",
+ "note": "What each case's training-split search chose. Choosing is not adopting: scripts/dev/run_validation.py adopts a choice only when every test standard passes with it (criteria.json).",
+ "cases": {
+  "military_cdb90": {
+   "chosen": {
+    "morale.morale_loss_when_hit": 10,
+    "morale.retreat_threshold": 65,
+    "units.*.ammo": 1.0,
+    "weapons.*.accuracy": 0.6
+   },
+   "search": {
+    "script": "scripts/dev/calibrate_military.py",
+    "battles": "every third training battle (145), seed 1",
+    "objective": "outcome_skill + exchange_skill - |model trend - historical trend|",
+    "grid": {
+     "morale.retreat_threshold": [
+      25,
+      45,
+      65
+     ],
+     "morale.morale_loss_when_hit": [
+      10,
+      20
+     ],
+     "units.*.ammo": [
+      1.0,
+      2.0
+     ],
+     "weapons.*.accuracy": [
+      1.0,
+      0.6
+     ]
+    },
+    "candidates": [
+     {
+      "choice": {
+       "morale.morale_loss_when_hit": 10,
+       "morale.retreat_threshold": 65,
+       "units.*.ammo": 1.0,
+       "weapons.*.accuracy": 0.6
+      },
+      "score": -2.237651,
+      "outcome_skill": -0.993513,
+      "exchange_skill": -0.260038,
+      "exchange_trend": -0.747726
+     },
+     {
+      "choice": {
+       "morale.morale_loss_when_hit": 10,
+       "morale.retreat_threshold": 25,
+       "units.*.ammo": 1.0,
+       "weapons.*.accuracy": 0.6
+      },
+      "score": -2.247364,
+      "outcome_skill": -1.022405,
+      "exchange_skill": -0.215648,
+      "exchange_trend": -0.772937
+     },
+     {
+      "choice": {
+       "morale.morale_loss_when_hit": 10,
+       "morale.retreat_threshold": 45,
+       "units.*.ammo": 1.0,
+       "weapons.*.accuracy": 0.6
+      },
+      "score": -2.247364,
+      "outcome_skill": -1.022405,
+      "exchange_skill": -0.215648,
+      "exchange_trend": -0.772937
+     },
+     {
+      "choice": {
+       "morale.morale_loss_when_hit": 20,
+       "morale.retreat_threshold": 65,
+       "units.*.ammo": 1.0,
+       "weapons.*.accuracy": 0.6
+      },
+      "score": -2.256617,
+      "outcome_skill": -0.906839,
+      "exchange_skill": -0.320837,
+      "exchange_trend": -0.792567
+     },
+     {
+      "choice": {
+       "morale.morale_loss_when_hit": 20,
+       "morale.retreat_threshold": 25,
+       "units.*.ammo": 1.0,
+       "weapons.*.accuracy": 0.6
+      },
+      "score": -2.276112,
+      "outcome_skill": -1.051296,
+      "exchange_skill": -0.215648,
+      "exchange_trend": -0.772794
+     },
+     {
+      "choice": {
+       "morale.morale_loss_when_hit": 20,
+       "morale.retreat_threshold": 45,
+       "units.*.ammo": 1.0,
+       "weapons.*.accuracy": 0.6
+      },
+      "score": -2.326552,
+      "outcome_skill": -1.051296,
+      "exchange_skill": -0.260038,
+      "exchange_trend": -0.778844
+     },
+     {
+      "choice": {
+       "morale.morale_loss_when_hit": 20,
+       "morale.retreat_threshold": 25,
+       "units.*.ammo": 2.0,
+       "weapons.*.accuracy": 0.6
+      },
+      "score": -2.328862,
+      "outcome_skill": -0.993513,
+      "exchange_skill": -0.291992,
+      "exchange_trend": -0.806983
+     },
+     {
+      "choice": {
+       "morale.morale_loss_when_hit": 10,
+       "morale.retreat_threshold": 25,
+       "units.*.ammo": 2.0,
+       "weapons.*.accuracy": 0.6
+      },
+      "score": -2.330537,
+      "outcome_skill": -0.964622,
+      "exchange_skill": -0.325973,
+      "exchange_trend": -0.803568
+     },
+     {
+      "choice": {
+       "morale.morale_loss_when_hit": 10,
+       "morale.retreat_threshold": 45,
+       "units.*.ammo": 2.0,
+       "weapons.*.accuracy": 0.6
+      },
+      "score": -2.330537,
+      "outcome_skill": -0.964622,
+      "exchange_skill": -0.325973,
+      "exchange_trend": -0.803568
+     },
+     {
+      "choice": {
+       "morale.morale_loss_when_hit": 20,
+       "morale.retreat_threshold": 45,
+       "units.*.ammo": 1.0,
+       "weapons.*.accuracy": 1.0
+      },
+      "score": -2.359497,
+      "outcome_skill": -0.993513,
+      "exchange_skill": -0.319787,
+      "exchange_trend": -0.809823
+     },
+     {
+      "choice": {
+       "morale.morale_loss_when_hit": 10,
+       "morale.retreat_threshold": 65,
+       "units.*.ammo": 1.0,
+       "weapons.*.accuracy": 1.0
+      },
+      "score": -2.370989,
+      "outcome_skill": -0.993513,
+      "exchange_skill": -0.331375,
+      "exchange_trend": -0.809727
+     },
+     {
+      "choice": {
+       "morale.morale_loss_when_hit": 10,
+       "morale.retreat_threshold": 25,
+       "units.*.ammo": 1.0,
+       "weapons.*.accuracy": 1.0
+      },
+      "score": -2.382608,
+      "outcome_skill": -1.022405,
+      "exchange_skill": -0.348138,
+      "exchange_trend": -0.775691
+     },
+     {
+      "choice": {
+       "morale.morale_loss_when_hit": 10,
+       "morale.retreat_threshold": 45,
+       "units.*.ammo": 1.0,
+       "weapons.*.accuracy": 1.0
+      },
+      "score": -2.382608,
+      "outcome_skill": -1.022405,
+      "exchange_skill": -0.348138,
+      "exchange_trend": -0.775691
+     },
+     {
+      "choice": {
+       "morale.morale_loss_when_hit": 20,
+       "morale.retreat_threshold": 25,
+       "units.*.ammo": 1.0,
+       "weapons.*.accuracy": 1.0
+      },
+      "score": -2.414813,
+      "outcome_skill": -1.051296,
+      "exchange_skill": -0.348138,
+      "exchange_trend": -0.779005
+     },
+     {
+      "choice": {
+       "morale.morale_loss_when_hit": 20,
+       "morale.retreat_threshold": 65,
+       "units.*.ammo": 2.0,
+       "weapons.*.accuracy": 0.6
+      },
+      "score": -2.416364,
+      "outcome_skill": -0.964622,
+      "exchange_skill": -0.423246,
+      "exchange_trend": -0.792122
+     },
+     {
+      "choice": {
+       "morale.morale_loss_when_hit": 20,
+       "morale.retreat_threshold": 45,
+       "units.*.ammo": 2.0,
+       "weapons.*.accuracy": 0.6
+      },
+      "score": -2.41714,
+      "outcome_skill": -0.93573,
+      "exchange_skill": -0.453107,
+      "exchange_trend": -0.791929
+     },
+     {
+      "choice": {
+       "morale.morale_loss_when_hit": 20,
+       "morale.retreat_threshold": 65,
+       "units.*.ammo": 1.0,
+       "weapons.*.accuracy": 1.0
+      },
+      "score": -2.428138,
+      "outcome_skill": -0.993513,
+      "exchange_skill": -0.377485,
+      "exchange_trend": -0.820766
+     },
+     {
+      "choice": {
+       "morale.morale_loss_when_hit": 20,
+       "morale.retreat_threshold": 65,
+       "units.*.ammo": 2.0,
+       "weapons.*.accuracy": 1.0
+      },
+      "score": -2.475289,
+      "outcome_skill": -0.906839,
+      "exchange_skill": -0.536779,
+      "exchange_trend": -0.795297
+     },
+     {
+      "choice": {
+       "morale.morale_loss_when_hit": 10,
+       "morale.retreat_threshold": 65,
+       "units.*.ammo": 2.0,
+       "weapons.*.accuracy": 0.6
+      },
+      "score": -2.479917,
+      "outcome_skill": -1.051296,
+      "exchange_skill": -0.412243,
+      "exchange_trend": -0.780004
+     },
+     {
+      "choice": {
+       "morale.morale_loss_when_hit": 20,
+       "morale.retreat_threshold": 45,
+       "units.*.ammo": 2.0,
+       "weapons.*.accuracy": 1.0
+      },
+      "score": -2.530793,
+      "outcome_skill": -1.051296,
+      "exchange_skill": -0.452255,
+      "exchange_trend": -0.790868
+     },
+     {
+      "choice": {
+       "morale.morale_loss_when_hit": 20,
+       "morale.retreat_threshold": 25,
+       "units.*.ammo": 2.0,
+       "weapons.*.accuracy": 1.0
+      },
+      "score": -2.577136,
+      "outcome_skill": -1.051296,
+      "exchange_skill": -0.53485,
+      "exchange_trend": -0.754616
+     },
+     {
+      "choice": {
+       "morale.morale_loss_when_hit": 10,
+       "morale.retreat_threshold": 65,
+       "units.*.ammo": 2.0,
+       "weapons.*.accuracy": 1.0
+      },
+      "score": -2.591508,
+      "outcome_skill": -1.051296,
+      "exchange_skill": -0.513042,
+      "exchange_trend": -0.790796
+     },
+     {
+      "choice": {
+       "morale.morale_loss_when_hit": 10,
+       "morale.retreat_threshold": 25,
+       "units.*.ammo": 2.0,
+       "weapons.*.accuracy": 1.0
+      },
+      "score": -2.596821,
+      "outcome_skill": -1.080188,
+      "exchange_skill": -0.52142,
+      "exchange_trend": -0.758839
+     },
+     {
+      "choice": {
+       "morale.morale_loss_when_hit": 10,
+       "morale.retreat_threshold": 45,
+       "units.*.ammo": 2.0,
+       "weapons.*.accuracy": 1.0
+      },
+      "score": -2.596821,
+      "outcome_skill": -1.080188,
+      "exchange_skill": -0.52142,
+      "exchange_trend": -0.758839
+     }
+    ]
+   }
+  },
+  "city_outage_duration": {
+   "chosen": {
+    "repair": {
+     "failure_ticks": 1
+    }
+   },
+   "search": {
+    "script": "by hand (one parameter)",
+    "objective": "|log2(model median / 2011-2017 median)|",
+    "candidates": [
+     {
+      "repair.failure_ticks": 1,
+      "model_median_hours": 54.0
+     },
+     {
+      "repair.failure_ticks": 2,
+      "model_median_hours": 60.0
+     },
+     {
+      "repair.failure_ticks": 3,
+      "model_median_hours": 66.0
+     },
+     {
+      "repair.failure_ticks": 4,
+      "model_median_hours": 72.0
+     },
+     {
+      "repair.failure_ticks": 5,
+      "model_median_hours": 78.0
+     },
+     {
+      "repair.failure_ticks": 6,
+      "model_median_hours": 84.0
+     }
+    ],
+    "training_median_hours": 33.68
+   }
+  }
+ }
+}

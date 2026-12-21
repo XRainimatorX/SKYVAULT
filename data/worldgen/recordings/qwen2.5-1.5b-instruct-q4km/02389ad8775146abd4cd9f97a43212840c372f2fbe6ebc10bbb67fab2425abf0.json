@@ -1,0 +1,133 @@
+{
+ "completion": {
+  "completion_tokens": 178,
+  "model_id": "qwen2.5-1.5b-instruct-q4km",
+  "prompt_tokens": 648,
+  "replayed": false,
+  "runtime": {
+   "llama_cpp_python": "0.3.38"
+  },
+  "seconds": 22.231,
+  "text": "{\"domain\": {\"value\": \"military\", \"quote\": \"A road junction across a single bridge over a river; the attacker comes from the west. Also called: road junction, junction, bridge, river crossing, 路口, 橋, 渡河.\", \"source\": \"NEXUS-bm04\", \"alternatives\": [\"military\", \"city\", \"airspace\"]}, \"site\": {\"value\": \"junction\", \"quote\": \"A road junction across a single bridge over a river; the attacker comes from the west. Also called: road junction, junction, bridge, river crossing, 路口, 橡, 渡河.\", \"source\": \"NEXUS-bm04\", \"alternatives\": [\"mountain\", \"open_field\", \"courtyard\", \"gettysburg\"]}}",
+  "weights_sha256": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e"
+ },
+ "key": "02389ad8775146abd4cd9f97a43212840c372f2fbe6ebc10bbb67fab2425abf0",
+ "messages": [
+  {
+   "content": "You read orders and intelligence for the SKYVAULT simulator and fill in a world draft. Use only what the sources say. For every field give: value (null when no source states it), quote (the exact words in the source that state it, copied character for character), source (the source id, without brackets) and alternatives (when a source gives a range or several possibilities, every possible value; otherwise an empty list). Answer with JSON only.",
+   "role": "system"
+  },
+  {
+   "content": "Sources:\n[NEXUS-bm04] (NEXUS task) Clear the courtyard. Use an overwatch approach with 8 soldiers.\n[EIDEN-bm04a] (EIDEN-01 intelligence, reliability D4) Unconfirmed: between 4 and 7 hostiles may be inside the ring of buildings.\n\nSites:\n- junction (military): A road junction across a single bridge over a river; the attacker comes from the west. Also called: road junction, junction, bridge, river crossing, 路口, 橋, 渡河.\n- mountain (military): A ridge between rocks; the defender is dug in on the high ground. Also called: ridge, mountain, hill, uphill, 山脊, 山地, 高地.\n- open_field (military): Open ground with patches of forest. Also called: open ground, open field, forest patches, meeting engagement, 開闊地, 平原, 遭遇戰.\n- courtyard (military): A courtyard inside a ring of buildings. Also called: courtyard, urban, buildings, town block, 庭院, 城鎮, 巷戰, 建築群.\n- gettysburg (military): The real ground south of Gettysburg (OpenStreetMap and USGS elevation, 100 m cells), high ground in the south-east. Also called: gettysburg, cemetery ridge, pennsylvania, 蓋茨堡, 葛底斯堡.\n- harbor_city (city): A fictional harbour city of eight districts with one power plant and four substations. Also called: the city, harbor city, old center, market quarter, industrial works, 港市, 舊城區, 市場區, 工業區.\n- new_orleans (city): New Orleans on its real districts, substations and roads (OpenStreetMap); six-hour phases. Also called: new orleans, louisiana, nola, 紐奧良, 新奧爾良.\n- power_station (airspace): A power station and a command post on a 20 x 20 grid with radars, guns and a missile launcher. Also called: power station, command post, drone, air defence, air defense, 發電廠, 指揮所, 無人機, 防空.\n\nFields:\n- domain: military, city or airspace\n- site: the site id the place is\n\nWhich domain and site do the sources describe?",
+   "role": "user"
+  }
+ ],
+ "schema": {
+  "properties": {
+   "domain": {
+    "properties": {
+     "alternatives": {
+      "items": {
+       "enum": [
+        "military",
+        "city",
+        "airspace"
+       ],
+       "type": "string"
+      },
+      "maxItems": 4,
+      "type": "array"
+     },
+     "quote": {
+      "type": "string"
+     },
+     "source": {
+      "type": "string"
+     },
+     "value": {
+      "anyOf": [
+       {
+        "enum": [
+         "military",
+         "city",
+         "airspace"
+        ],
+        "type": "string"
+       },
+       {
+        "type": "null"
+       }
+      ]
+     }
+    },
+    "required": [
+     "value",
+     "quote",
+     "source",
+     "alternatives"
+    ],
+    "type": "object"
+   },
+   "site": {
+    "properties": {
+     "alternatives": {
+      "items": {
+       "enum": [
+        "junction",
+        "mountain",
+        "open_field",
+        "courtyard",
+        "gettysburg",
+        "harbor_city",
+        "new_orleans",
+        "power_station"
+       ],
+       "type": "string"
+      },
+      "maxItems": 4,
+      "type": "array"
+     },
+     "quote": {
+      "type": "string"
+     },
+     "source": {
+      "type": "string"
+     },
+     "value": {
+      "anyOf": [
+       {
+        "enum": [
+         "junction",
+         "mountain",
+         "open_field",
+         "courtyard",
+         "gettysburg",
+         "harbor_city",
+         "new_orleans",
+         "power_station"
+        ],
+        "type": "string"
+       },
+       {
+        "type": "null"
+       }
+      ]
+     }
+    },
+    "required": [
+     "value",
+     "quote",
+     "source",
+     "alternatives"
+    ],
+    "type": "object"
+   }
+  },
+  "required": [
+   "domain",
+   "site"
+  ],
+  "type": "object"
+ },
+ "seed": 0
+}

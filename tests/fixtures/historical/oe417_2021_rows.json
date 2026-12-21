@@ -1,0 +1,80 @@
+[
+ {
+  "Month": "August",
+  "Date Event Began": "08/29/2021",
+  "Time Event Began": "11:30:00",
+  "Date of Restoration": "Unknown",
+  "Time of Restoration": "Unknown",
+  "Area Affected": "Louisiana:",
+  "NERC Region": "SERC",
+  "Alert Criteria": "Loss of electric service to more than 50,000 customers for 1 hour or more",
+  "Event Type": "Severe Weather",
+  "Demand Loss (MW)": "Unknown",
+  "Number of Customers Affected": "Unknown"
+ },
+ {
+  "Month": "August",
+  "Date Event Began": "08/29/2021",
+  "Time Event Began": "18:04:00",
+  "Date of Restoration": "08/31/2021",
+  "Time of Restoration": "22:36:00",
+  "Area Affected": "Louisiana: St. Charles Parish;",
+  "NERC Region": "SERC",
+  "Alert Criteria": "Complete loss of off-site power (LOOP) affecting a nuclear generating station per the Nuclear Plant Interface Requirements.",
+  "Event Type": "Severe Weather",
+  "Demand Loss (MW)": "Unknown",
+  "Number of Customers Affected": "Unknown"
+ },
+ {
+  "Month": "August",
+  "Date Event Began": "08/29/2021",
+  "Time Event Began": "18:00:00",
+  "Date of Restoration": "09/03/2021",
+  "Time of Restoration": "13:41:00",
+  "Area Affected": "Louisiana:",
+  "NERC Region": "SERC",
+  "Alert Criteria": "Loss of electric service to more than 50,000 customers for 1 hour or more",
+  "Event Type": "Severe Weather",
+  "Demand Loss (MW)": "Unknown",
+  "Number of Customers Affected": "91315"
+ },
+ {
+  "Month": "August",
+  "Date Event Began": "08/29/2021",
+  "Time Event Began": "22:39:00",
+  "Date of Restoration": "09/03/2021",
+  "Time of Restoration": "08:38:00",
+  "Area Affected": "Louisiana:",
+  "NERC Region": "SERC",
+  "Alert Criteria": "Loss of electric service to more than 50,000 customers for 1 hour or more",
+  "Event Type": "Severe Weather",
+  "Demand Loss (MW)": "Unknown",
+  "Number of Customers Affected": "50000"
+ },
+ {
+  "Month": "August",
+  "Date Event Began": "08/29/2021",
+  "Time Event Began": "09:32:00",
+  "Date of Restoration": "08/29/2021",
+  "Time of Restoration": "21:32:00",
+  "Area Affected": "Louisiana: Pointe Coupee Parish;",
+  "NERC Region": "SERC",
+  "Alert Criteria": "Unexpected Transmission loss within its area, contrary to design, of three or more Bulk Electric System Facilities caused by a common disturbance (excluding successful automatic reclosing).",
+  "Event Type": "Transmission Interruption",
+  "Demand Loss (MW)": "Unknown",
+  "Number of Customers Affected": "Unknown"
+ },
+ {
+  "Month": "August",
+  "Date Event Began": "08/29/2021",
+  "Time Event Began": "17:53:00",
+  "Date of Restoration": "Unknown",
+  "Time of Restoration": "Unknown",
+  "Area Affected": "Louisiana:",
+  "NERC Region": "SERC",
+  "Alert Criteria": "Electrical System Separation (Islanding) where part or parts of a power grid remain(s) operational in an otherwise blacked out area or within the partial failure of an integrated electrical system",
+  "Event Type": "Severe Weather",
+  "Demand Loss (MW)": "Unknown",
+  "Number of Customers Affected": "Unknown"
+ }
+]

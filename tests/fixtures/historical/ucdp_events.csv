@@ -1,0 +1,6 @@
+country,region,year,type_of_violence,best,low,high,id
+Paraguay,Americas,1989,1,150,17,300,115459
+Paraguay,Americas,2016,2,1,1,1,238993
+Paraguay,Americas,2018,3,1,1,1,279899
+Paraguay,Americas,2020,3,1,1,1,381745
+Paraguay,Americas,2021,3,4,4,4,429869

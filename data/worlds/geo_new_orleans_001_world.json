@@ -1,0 +1,433 @@
+{
+ "world_id": "geo_new_orleans_001_world",
+ "world_scope": "city_environment",
+ "purpose": [
+  "crisis_response",
+  "real_world_input"
+ ],
+ "space_model": {
+  "type": "district_network",
+  "nodes": [
+   "broadmoor",
+   "bywater",
+   "faubourg_marigny",
+   "faubourg_st_john",
+   "french_quarter",
+   "garden_district",
+   "gentilly",
+   "greenville",
+   "hollygrove",
+   "lakeshore",
+   "mid_city",
+   "milneburg",
+   "new_orleans_east",
+   "spanish_fort",
+   "uptown",
+   "west_end"
+  ],
+  "edges": [
+   [
+    "broadmoor",
+    "french_quarter",
+    1.0
+   ],
+   [
+    "broadmoor",
+    "garden_district",
+    1.0
+   ],
+   [
+    "broadmoor",
+    "hollygrove",
+    1.0
+   ],
+   [
+    "broadmoor",
+    "mid_city",
+    1.0
+   ],
+   [
+    "broadmoor",
+    "uptown",
+    1.0
+   ],
+   [
+    "bywater",
+    "faubourg_marigny",
+    1.0
+   ],
+   [
+    "bywater",
+    "french_quarter",
+    1.0
+   ],
+   [
+    "bywater",
+    "garden_district",
+    2.0
+   ],
+   [
+    "bywater",
+    "new_orleans_east",
+    2.0
+   ],
+   [
+    "faubourg_marigny",
+    "french_quarter",
+    1.0
+   ],
+   [
+    "faubourg_marigny",
+    "gentilly",
+    2.0
+   ],
+   [
+    "faubourg_st_john",
+    "gentilly",
+    2.0
+   ],
+   [
+    "faubourg_st_john",
+    "hollygrove",
+    1.0
+   ],
+   [
+    "faubourg_st_john",
+    "mid_city",
+    1.0
+   ],
+   [
+    "faubourg_st_john",
+    "spanish_fort",
+    1.0
+   ],
+   [
+    "faubourg_st_john",
+    "west_end",
+    2.0
+   ],
+   [
+    "french_quarter",
+    "garden_district",
+    1.0
+   ],
+   [
+    "french_quarter",
+    "mid_city",
+    1.0
+   ],
+   [
+    "garden_district",
+    "uptown",
+    1.0
+   ],
+   [
+    "gentilly",
+    "milneburg",
+    1.0
+   ],
+   [
+    "gentilly",
+    "new_orleans_east",
+    2.0
+   ],
+   [
+    "greenville",
+    "hollygrove",
+    1.0
+   ],
+   [
+    "greenville",
+    "uptown",
+    1.0
+   ],
+   [
+    "hollygrove",
+    "mid_city",
+    1.0
+   ],
+   [
+    "hollygrove",
+    "west_end",
+    2.0
+   ],
+   [
+    "lakeshore",
+    "spanish_fort",
+    1.0
+   ],
+   [
+    "lakeshore",
+    "west_end",
+    1.0
+   ],
+   [
+    "milneburg",
+    "spanish_fort",
+    1.0
+   ]
+  ],
+  "units": [
+   "district"
+  ],
+  "geo_reference": {
+   "crs": "EPSG:4326",
+   "bbox": [
+    29.9,
+    -90.14,
+    30.07,
+    -89.92
+   ],
+   "sources": [
+    {
+     "id": "openstreetmap",
+     "license": "ODbL 1.0, (c) OpenStreetMap contributors",
+     "retrieved": "2026-12-04",
+     "via": "Overpass API (overpass.kumi.systems)",
+     "used_for": "suburbs (place=suburb), substations (power=substation), hospitals, motorway to secondary roads",
+     "osm_base": "2026-07-24T11:04:51Z"
+    },
+    {
+     "id": "noaa_storm_events",
+     "license": "Public domain (U.S. Government work)",
+     "retrieved": "2026-12-04",
+     "via": "data/historical/noaa_storm_events",
+     "used_for": "the storm surge's district and 72 hours"
+    }
+   ],
+   "node_coordinates": {
+    "broadmoor": [
+     29.948305,
+     -90.104235
+    ],
+    "bywater": [
+     29.965481,
+     -90.040904
+    ],
+    "faubourg_marigny": [
+     29.965759,
+     -90.054238
+    ],
+    "faubourg_st_john": [
+     29.979483,
+     -90.086231
+    ],
+    "french_quarter": [
+     29.959493,
+     -90.06554
+    ],
+    "garden_district": [
+     29.929605,
+     -90.084405
+    ],
+    "gentilly": [
+     30.015625,
+     -90.051836
+    ],
+    "greenville": [
+     29.934927,
+     -90.128685
+    ],
+    "hollygrove": [
+     29.966846,
+     -90.120374
+    ],
+    "lakeshore": [
+     30.023899,
+     -90.105712
+    ],
+    "mid_city": [
+     29.968704,
+     -90.092899
+    ],
+    "milneburg": [
+     30.024369,
+     -90.061183
+    ],
+    "new_orleans_east": [
+     30.040169,
+     -89.978993
+    ],
+    "spanish_fort": [
+     30.021035,
+     -90.082572
+    ],
+    "uptown": [
+     29.936406,
+     -90.101181
+    ],
+    "west_end": [
+     30.021785,
+     -90.120051
+    ]
+   }
+  }
+ },
+ "time_model": {
+  "type": "phase_event_hybrid",
+  "phase_length": "6_hours",
+  "max_duration": "14_days"
+ },
+ "entity_model": {
+  "entity_types": [
+   "city_office",
+   "convoy",
+   "depot",
+   "district",
+   "police",
+   "power_plant",
+   "repair_crew",
+   "substation"
+  ]
+ },
+ "environment_state": {},
+ "resource_state": {},
+ "rule_set": {
+  "city": {
+   "pack_id": "city",
+   "version": "0.2",
+   "order": {
+    "stable": 70,
+    "tense": 50,
+    "unrest": 30,
+    "hunger": -6.0,
+    "short_food": -2.0,
+    "dark": -2.5,
+    "medical_par": 0.5,
+    "medical_weight": 4.0,
+    "administration_par": 0.4,
+    "administration_weight": 6.0,
+    "recovery": 2.0,
+    "riot_neighbour": -1.0,
+    "pressure_per_100k": 1.0,
+    "noise": 3.0,
+    "patrol": [
+     4.0,
+     8.0
+    ]
+   },
+   "food": {
+    "per_10k": 0.08,
+    "short_ticks": 2
+   },
+   "power": {
+    "demand_per_10k": 1.0,
+    "dark_medical": 0.5,
+    "dark_communication": 0.6
+   },
+   "supply": {
+    "delay_factor": 1.0
+   },
+   "repair": {
+    "failure_ticks": 4,
+    "trip_ticks": 1
+   },
+   "recovery": {
+    "industry_up": 0.02,
+    "industry_down": 0.03,
+    "administration_up": 0.01,
+    "administration_down": 0.02,
+    "administer": 0.05,
+    "rebuild": 0.0002
+   },
+   "time": {
+    "step_hours": 6,
+    "night_from": 18,
+    "night_to": 6
+   },
+   "information_defaults": {
+    "shortage": 4.0,
+    "dark": 3.0,
+    "unrest": 2.0,
+    "spread": 0.25,
+    "decay": 0.1,
+    "order_weight": 2.0,
+    "backlash_threshold": 60.0,
+    "backlash": 5.0,
+    "backlash_dampen": 0.6,
+    "counter_share": 0.14,
+    "inform_at": 50.0
+   },
+   "disaster_effects": {
+    "flood": {
+     "food_loss": 1.0,
+     "medical_loss": 0.5,
+     "order_drop": 10.0,
+     "road_cut_at": 0.6,
+     "power_cut_at": 0.0
+    },
+    "fire": {
+     "industry_loss": 1.0,
+     "administration_loss": 0.5,
+     "medical_loss": 0.5,
+     "order_drop": 5.0
+    }
+   },
+   "score": {
+    "weights": {
+     "order": 0.4,
+     "services": 0.3,
+     "administration": 0.15,
+     "trend": 0.15
+    },
+    "window": 0.33,
+    "trend_span": 5
+   },
+   "incidents": [],
+   "disasters": [
+    {
+     "type": "flood",
+     "tick": 1,
+     "district": "new_orleans_east",
+     "severity": 0.6,
+     "duration": 12
+    }
+   ]
+  }
+ },
+ "actor_slots": [
+  "NEXUS",
+  "STARTX",
+  "TAC_ANGEL",
+  "EIDEN_01",
+  "CYBERHOUND"
+ ],
+ "event_memory": {
+  "format": "event_sourcing",
+  "snapshot_every": 5
+ },
+ "evaluation_targets": [
+  "world_state_changed",
+  "event_memory_created",
+  "result_package_created"
+ ],
+ "assumption_registry": {
+  "coefficients": "city calibration v0.1: 1 anchored, 5 derived, 23 assumed",
+  "movement_model": "road_network_travel_ticks",
+  "public_order": "banded_state_machine",
+  "power": "substation_backup_with_overload_trip",
+  "supply": "convoys_on_shortest_road",
+  "actor_policy": "city_administration_baseline",
+  "distance_model": "travel_ticks",
+  "district_population": "uniform 20,000 (assumed; not from data)",
+  "district_state": "uniform template (assumed)",
+  "plant": "one plant in New Orleans East (assumed)",
+  "forces": "template positions (assumed)",
+  "flood_severity": "0.6 (assumed; NOAA gives no inundation share)",
+  "road_travel": "1 step up to 5 km by straight line x 1.3, else 2 (assumed)",
+  "substation_capacity": "1.5 x the demand it serves (assumed)"
+ },
+ "data_provenance": {
+  "source_type": "openstreetmap+noaa_storm_events",
+  "source_quality": "medium",
+  "timestamp": "2026-12-04",
+  "version": "v0.1"
+ },
+ "failure_variables": [
+  "supply_delay",
+  "civilian_pressure",
+  "resource_shortage",
+  "communication_failure",
+  "public_order_collapse"
+ ]
+}

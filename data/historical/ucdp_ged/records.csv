@@ -1,0 +1,4000 @@
+country,region,year,type_of_violence,events,deaths_best,deaths_low,deaths_high
+Afghanistan,Asia,1989,1,137,5174,1904,17051
+Afghanistan,Asia,1989,2,8,237,237,591
+Afghanistan,Asia,1990,1,39,1478,1323,2275
+Afghanistan,Asia,1990,2,6,36,36,36
+Afghanistan,Asia,1991,1,60,3302,3156,3802
+Afghanistan,Asia,1991,2,4,251,251,251
+Afghanistan,Asia,1992,1,69,4287,4270,5471
+Afghanistan,Asia,1992,2,3,90,90,90
+Afghanistan,Asia,1992,3,4,8,8,304
+Afghanistan,Asia,1993,1,105,4071,4063,8185
+Afghanistan,Asia,1993,2,1,8,8,8
+Afghanistan,Asia,1993,3,9,26,26,240
+Afghanistan,Asia,1994,1,234,8937,8937,11955
+Afghanistan,Asia,1994,2,10,119,69,119
+Afghanistan,Asia,1995,1,208,5499,5499,6598
+Afghanistan,Asia,1995,2,10,115,115,275
+Afghanistan,Asia,1995,3,1,4,4,4
+Afghanistan,Asia,1996,1,221,3177,3161,3638
+Afghanistan,Asia,1996,2,7,371,191,371
+Afghanistan,Asia,1996,3,6,47,17,47
+Afghanistan,Asia,1997,1,195,6396,4244,8281
+Afghanistan,Asia,1997,2,1,2,2,2
+Afghanistan,Asia,1997,3,3,323,323,323
+Afghanistan,Asia,1998,1,194,6256,6168,7698
+Afghanistan,Asia,1998,2,3,109,109,109
+Afghanistan,Asia,1998,3,20,5809,3739,7389
+Afghanistan,Asia,1999,1,184,4629,4594,4945
+Afghanistan,Asia,1999,3,5,436,436,912
+Afghanistan,Asia,2000,1,194,5235,4053,5511
+Afghanistan,Asia,2000,2,1,3,3,3
+Afghanistan,Asia,2000,3,12,156,156,156
+Afghanistan,Asia,2001,1,230,5055,4890,11511
+Afghanistan,Asia,2001,3,33,498,498,2077
+Afghanistan,Asia,2002,1,60,900,886,1317
+Afghanistan,Asia,2002,2,31,246,226,318
+Afghanistan,Asia,2002,3,3,11,11,11
+Afghanistan,Asia,2003,1,137,687,673,1017
+Afghanistan,Asia,2003,2,36,243,174,278
+Afghanistan,Asia,2003,3,13,14,14,27
+Afghanistan,Asia,2004,1,210,715,673,1247
+Afghanistan,Asia,2004,2,7,49,49,120
+Afghanistan,Asia,2004,3,24,53,51,72
+Afghanistan,Asia,2005,1,373,1595,1412,1959
+Afghanistan,Asia,2005,3,57,116,116,150
+Afghanistan,Asia,2006,1,779,4750,4681,5564
+Afghanistan,Asia,2006,2,2,36,36,36
+Afghanistan,Asia,2006,3,67,196,194,253
+Afghanistan,Asia,2007,1,977,6923,6366,8458
+Afghanistan,Asia,2007,2,1,1,1,1
+Afghanistan,Asia,2007,3,66,113,113,142
+Afghanistan,Asia,2008,1,1080,5553,5111,7074
+Afghanistan,Asia,2008,3,35,108,74,120
+Afghanistan,Asia,2009,1,1450,6341,5610,7997
+Afghanistan,Asia,2009,3,64,158,155,183
+Afghanistan,Asia,2010,1,1719,6864,6709,8210
+Afghanistan,Asia,2010,2,8,99,99,99
+Afghanistan,Asia,2010,3,79,188,187,296
+Afghanistan,Asia,2011,1,2145,7403,7259,8263
+Afghanistan,Asia,2011,2,4,25,25,27
+Afghanistan,Asia,2011,3,48,135,135,222
+Afghanistan,Asia,2012,1,2256,7690,7518,8472
+Afghanistan,Asia,2012,2,3,10,10,10
+Afghanistan,Asia,2012,3,42,83,82,136
+Afghanistan,Asia,2013,1,1875,8056,7617,10181
+Afghanistan,Asia,2013,2,3,10,10,10
+Afghanistan,Asia,2013,3,48,65,63,81
+Afghanistan,Asia,2014,1,2028,12294,11501,15668
+Afghanistan,Asia,2014,2,3,13,13,13
+Afghanistan,Asia,2014,3,88,242,239,302
+Afghanistan,Asia,2015,1,2117,17304,16221,20703
+Afghanistan,Asia,2015,2,45,534,521,775
+Afghanistan,Asia,2015,3,104,180,180,281
+Afghanistan,Asia,2016,1,2283,17993,16580,24820
+Afghanistan,Asia,2016,2,38,676,662,884
+Afghanistan,Asia,2016,3,107,356,351,535
+Afghanistan,Asia,2017,1,2328,19022,18189,20815
+Afghanistan,Asia,2017,2,58,419,389,511
+Afghanistan,Asia,2017,3,96,343,324,459
+Afghanistan,Asia,2018,1,3568,25702,24276,29998
+Afghanistan,Asia,2018,2,51,631,354,783
+Afghanistan,Asia,2018,3,105,562,522,677
+Afghanistan,Asia,2019,1,4536,29940,28051,34779
+Afghanistan,Asia,2019,2,16,113,112,116
+Afghanistan,Asia,2019,3,130,382,342,440
+Afghanistan,Asia,2020,1,3145,20489,18986,21757
+Afghanistan,Asia,2020,2,1,0,0,1
+Afghanistan,Asia,2020,3,171,345,301,439
+Afghanistan,Asia,2021,1,4291,35787,33798,40068
+Afghanistan,Asia,2021,2,2,11,4,11
+Afghanistan,Asia,2021,3,219,588,460,1018
+Afghanistan,Asia,2022,1,296,1010,650,1867
+Afghanistan,Asia,2022,3,145,643,358,1164
+Afghanistan,Asia,2023,1,119,270,193,486
+Afghanistan,Asia,2023,3,77,109,37,167
+Afghanistan,Asia,2024,1,160,264,207,578
+Afghanistan,Asia,2024,3,77,93,51,158
+Afghanistan,Asia,2025,1,120,306,162,806
+Afghanistan,Asia,2025,3,33,26,18,64
+Albania,Europe,1999,1,10,26,26,29
+Algeria,Africa,1990,1,1,1,1,1
+Algeria,Africa,1991,1,4,34,34,34
+Algeria,Africa,1992,1,120,274,274,353
+Algeria,Africa,1993,1,265,800,800,860
+Algeria,Africa,1993,3,4,26,26,26
+Algeria,Africa,1994,1,341,1916,1916,2079
+Algeria,Africa,1994,2,2,15,15,85
+Algeria,Africa,1994,3,7,12,12,12
+Algeria,Africa,1995,1,391,3008,2984,6091
+Algeria,Africa,1995,2,3,51,51,64
+Algeria,Africa,1996,1,122,1084,1078,1507
+Algeria,Africa,1996,3,1,7,7,7
+Algeria,Africa,1997,1,117,1403,1403,2061
+Algeria,Africa,1997,2,1,250,250,250
+Algeria,Africa,1997,3,10,355,160,1117
+Algeria,Africa,1998,1,359,3032,3032,3668
+Algeria,Africa,1998,2,7,143,143,143
+Algeria,Africa,1998,3,17,109,109,629
+Algeria,Africa,1999,1,205,1040,1040,1068
+Algeria,Africa,1999,2,2,3,3,3
+Algeria,Africa,1999,3,19,125,125,179
+Algeria,Africa,2000,1,216,947,947,1026
+Algeria,Africa,2000,3,36,246,246,249
+Algeria,Africa,2001,1,74,642,642,866
+Algeria,Africa,2001,3,6,32,32,32
+Algeria,Africa,2002,1,137,539,539,540
+Algeria,Africa,2002,3,88,519,517,536
+Algeria,Africa,2003,1,198,670,670,686
+Algeria,Africa,2003,3,11,44,44,45
+Algeria,Africa,2004,1,181,410,410,426
+Algeria,Africa,2004,3,38,90,90,98
+Algeria,Africa,2005,1,68,217,216,248
+Algeria,Africa,2005,3,4,15,15,17
+Algeria,Africa,2006,1,79,255,255,286
+Algeria,Africa,2006,3,12,37,37,39
+Algeria,Africa,2007,1,124,472,471,518
+Algeria,Africa,2007,3,4,23,23,23
+Algeria,Africa,2008,1,108,339,339,410
+Algeria,Africa,2008,3,3,6,6,6
+Algeria,Africa,2009,1,174,505,493,674
+Algeria,Africa,2009,3,17,36,34,40
+Algeria,Africa,2010,1,84,236,236,276
+Algeria,Africa,2010,3,8,16,16,17
+Algeria,Africa,2011,1,114,267,259,273
+Algeria,Africa,2011,3,11,9,9,14
+Algeria,Africa,2012,1,114,256,250,310
+Algeria,Africa,2012,3,10,8,8,10
+Algeria,Africa,2013,1,65,169,169,187
+Algeria,Africa,2013,2,5,27,27,27
+Algeria,Africa,2013,3,3,26,26,26
+Algeria,Africa,2014,1,43,111,86,151
+Algeria,Africa,2015,1,46,110,107,117
+Algeria,Africa,2016,1,27,89,85,94
+Algeria,Africa,2017,1,26,77,77,91
+Algeria,Africa,2018,1,9,33,33,37
+Algeria,Africa,2018,3,1,2,2,2
+Algeria,Africa,2019,1,8,14,14,14
+Algeria,Africa,2019,3,1,1,1,1
+Algeria,Africa,2020,1,17,28,28,28
+Algeria,Africa,2021,1,6,18,18,18
+Algeria,Africa,2022,1,3,14,14,14
+Algeria,Africa,2023,1,1,1,1,1
+Algeria,Africa,2024,1,1,3,3,3
+Angola,Africa,1989,1,242,2828,2828,6367
+Angola,Africa,1989,3,18,63,63,465
+Angola,Africa,1990,1,165,2558,2557,4452
+Angola,Africa,1990,3,16,51,51,157
+Angola,Africa,1991,1,19,516,497,688
+Angola,Africa,1992,1,36,2346,2323,3708
+Angola,Africa,1992,3,2,6,6,6
+Angola,Africa,1993,1,200,12054,12054,23329
+Angola,Africa,1993,3,20,344,344,2175
+Angola,Africa,1994,1,290,3974,3924,11221
+Angola,Africa,1994,3,30,35,35,1286
+Angola,Africa,1995,1,65,191,169,613
+Angola,Africa,1995,3,11,47,47,488
+Angola,Africa,1996,1,26,31,8,290
+Angola,Africa,1996,3,2,1,1,51
+Angola,Africa,1997,1,18,51,6,206
+Angola,Africa,1997,3,17,54,54,156
+Angola,Africa,1998,1,72,1087,1054,1873
+Angola,Africa,1998,3,38,104,104,647
+Angola,Africa,1999,1,201,2272,2272,6434
+Angola,Africa,1999,3,44,394,394,509
+Angola,Africa,2000,1,78,951,355,3744
+Angola,Africa,2000,3,52,258,258,617
+Angola,Africa,2001,1,67,1125,1125,2483
+Angola,Africa,2001,3,57,1033,1033,1234
+Angola,Africa,2002,1,47,521,493,900
+Angola,Africa,2002,3,22,58,57,173
+Angola,Africa,2003,1,17,25,22,146
+Angola,Africa,2003,3,20,59,59,75
+Angola,Africa,2004,1,14,25,8,96
+Angola,Africa,2004,3,5,13,13,17
+Angola,Africa,2005,1,6,8,8,36
+Angola,Africa,2005,3,7,7,7,7
+Angola,Africa,2006,1,10,3,3,68
+Angola,Africa,2006,3,2,0,0,3
+Angola,Africa,2007,1,21,25,0,110
+Angola,Africa,2007,3,1,1,1,1
+Angola,Africa,2008,1,9,4,4,29
+Angola,Africa,2009,1,9,25,1,66
+Angola,Africa,2010,1,3,7,7,27
+Angola,Africa,2010,3,1,3,3,3
+Angola,Africa,2011,1,2,1,1,3
+Angola,Africa,2013,1,1,2,2,2
+Angola,Africa,2014,1,6,0,0,15
+Angola,Africa,2015,1,2,1,1,9
+Angola,Africa,2016,1,17,25,9,185
+Angola,Africa,2016,3,1,1,1,1
+Angola,Africa,2017,1,23,25,16,111
+Angola,Africa,2017,3,1,1,1,1
+Angola,Africa,2018,1,1,1,1,5
+Angola,Africa,2018,3,5,23,23,27
+Angola,Africa,2019,1,9,25,10,51
+Angola,Africa,2019,3,2,1,1,3
+Angola,Africa,2020,1,18,21,7,94
+Angola,Africa,2020,3,8,8,8,8
+Angola,Africa,2021,3,4,13,13,28
+Angola,Africa,2022,1,16,20,1,114
+Angola,Africa,2022,3,1,1,1,1
+Angola,Africa,2023,1,1,0,0,5
+Angola,Africa,2024,1,8,25,10,91
+Angola,Africa,2024,3,2,0,0,14
+Angola,Africa,2025,1,5,25,5,78
+Angola,Africa,2025,3,2,0,0,9
+Argentina,Americas,1992,1,1,0,0,29
+Argentina,Americas,1994,3,1,86,86,86
+Argentina,Americas,2022,3,132,138,138,138
+Argentina,Americas,2024,3,24,26,26,26
+Argentina,Americas,2025,3,41,45,45,45
+Armenia,Europe,1992,1,9,85,85,226
+Armenia,Europe,1993,1,7,37,37,66
+Armenia,Europe,1994,1,1,30,30,30
+Armenia,Europe,1995,1,5,7,7,7
+Armenia,Europe,2005,1,1,1,1,1
+Armenia,Europe,2006,1,2,2,2,2
+Armenia,Europe,2012,1,5,9,9,9
+Armenia,Europe,2013,1,1,1,1,1
+Armenia,Europe,2015,1,7,9,9,22
+Armenia,Europe,2015,3,1,7,7,7
+Armenia,Europe,2016,1,1,4,4,7
+Armenia,Europe,2018,1,1,1,1,1
+Armenia,Europe,2019,1,2,2,2,2
+Armenia,Europe,2020,1,8,10,9,10
+Armenia,Europe,2021,1,8,10,10,10
+Armenia,Europe,2022,1,8,154,154,153
+Armenia,Europe,2023,1,10,20,20,20
+Australia,Asia,2018,1,1,1,1,1
+Australia,Asia,2018,3,1,1,1,1
+Austria,Europe,2020,3,1,4,4,4
+Azerbaijan,Europe,1991,1,3,35,35,35
+Azerbaijan,Europe,1992,1,180,2082,2014,3409
+Azerbaijan,Europe,1992,3,2,774,774,1376
+Azerbaijan,Europe,1993,1,72,1194,991,1823
+Azerbaijan,Europe,1994,1,58,1489,1239,3919
+Azerbaijan,Europe,1995,1,10,55,55,83
+Azerbaijan,Europe,1996,1,3,5,3,11
+Azerbaijan,Europe,1997,1,3,29,29,36
+Azerbaijan,Europe,1998,1,4,34,34,38
+Azerbaijan,Europe,1999,1,6,18,18,35
+Azerbaijan,Europe,2000,1,7,13,13,16
+Azerbaijan,Europe,2001,1,5,6,6,7
+Azerbaijan,Europe,2004,1,3,8,8,8
+Azerbaijan,Europe,2005,1,22,24,24,25
+Azerbaijan,Europe,2006,1,8,5,5,8
+Azerbaijan,Europe,2007,1,11,12,12,28
+Azerbaijan,Europe,2008,1,7,30,30,43
+Azerbaijan,Europe,2009,1,6,7,7,13
+Azerbaijan,Europe,2010,1,14,20,20,28
+Azerbaijan,Europe,2011,1,20,21,21,28
+Azerbaijan,Europe,2012,1,12,16,16,18
+Azerbaijan,Europe,2013,1,10,11,11,14
+Azerbaijan,Europe,2014,1,33,46,45,54
+Azerbaijan,Europe,2015,1,43,63,56,99
+Azerbaijan,Europe,2016,1,31,137,137,256
+Azerbaijan,Europe,2017,1,21,36,36,37
+Azerbaijan,Europe,2018,1,17,16,15,20
+Azerbaijan,Europe,2019,1,10,9,7,10
+Azerbaijan,Europe,2020,1,141,7528,7430,7933
+Azerbaijan,Europe,2021,1,18,30,30,33
+Azerbaijan,Europe,2022,1,9,154,154,157
+Azerbaijan,Europe,2023,1,11,442,442,442
+Bahrain,Middle East,1995,3,4,6,6,6
+Bahrain,Middle East,2011,3,28,29,28,34
+Bahrain,Middle East,2012,3,12,2,1,12
+Bangladesh,Asia,1989,1,7,26,26,26
+Bangladesh,Asia,1989,2,2,1,1,2
+Bangladesh,Asia,1989,3,11,54,54,54
+Bangladesh,Asia,1990,1,13,45,45,45
+Bangladesh,Asia,1990,2,2,2,2,2
+Bangladesh,Asia,1990,3,12,47,47,62
+Bangladesh,Asia,1991,1,11,25,22,45
+Bangladesh,Asia,1991,2,5,12,12,17
+Bangladesh,Asia,1991,3,20,70,70,72
+Bangladesh,Asia,1992,1,9,24,24,24
+Bangladesh,Asia,1992,2,3,1,0,3
+Bangladesh,Asia,1992,3,17,200,200,362
+Bangladesh,Asia,1993,1,4,5,5,5
+Bangladesh,Asia,1993,2,11,31,30,34
+Bangladesh,Asia,1993,3,3,7,4,12
+Bangladesh,Asia,1994,1,2,3,3,3
+Bangladesh,Asia,1994,2,3,6,6,9
+Bangladesh,Asia,1994,3,1,23,23,23
+Bangladesh,Asia,1995,1,4,5,5,5
+Bangladesh,Asia,1995,2,8,8,8,13
+Bangladesh,Asia,1995,3,1,1,1,1
+Bangladesh,Asia,1996,1,5,5,5,6
+Bangladesh,Asia,1996,2,15,8,8,17
+Bangladesh,Asia,1996,3,3,33,33,34
+Bangladesh,Asia,1997,1,3,4,4,7
+Bangladesh,Asia,1997,2,7,11,11,13
+Bangladesh,Asia,1997,3,1,1,0,1
+Bangladesh,Asia,1998,2,10,16,13,17
+Bangladesh,Asia,1998,3,1,5,3,5
+Bangladesh,Asia,1999,2,17,13,12,19
+Bangladesh,Asia,1999,3,2,1,1,9
+Bangladesh,Asia,2000,1,1,11,11,11
+Bangladesh,Asia,2000,2,6,90,90,191
+Bangladesh,Asia,2000,3,1,4,4,4
+Bangladesh,Asia,2001,2,26,58,53,70
+Bangladesh,Asia,2001,3,3,14,13,16
+Bangladesh,Asia,2002,1,3,6,5,6
+Bangladesh,Asia,2002,2,2,1,1,2
+Bangladesh,Asia,2003,1,11,7,7,18
+Bangladesh,Asia,2003,2,2,1,1,2
+Bangladesh,Asia,2003,3,2,0,0,5
+Bangladesh,Asia,2004,1,26,24,24,32
+Bangladesh,Asia,2004,2,2,2,2,2
+Bangladesh,Asia,2004,3,10,49,47,77
+Bangladesh,Asia,2005,1,56,62,61,68
+Bangladesh,Asia,2005,2,1,0,0,1
+Bangladesh,Asia,2005,3,9,18,11,18
+Bangladesh,Asia,2006,1,55,74,74,78
+Bangladesh,Asia,2006,2,17,18,18,21
+Bangladesh,Asia,2006,3,2,4,0,4
+Bangladesh,Asia,2007,1,13,18,18,18
+Bangladesh,Asia,2008,1,10,10,10,11
+Bangladesh,Asia,2008,3,1,3,3,3
+Bangladesh,Asia,2009,1,1,1,1,1
+Bangladesh,Asia,2009,2,7,8,8,8
+Bangladesh,Asia,2009,3,1,1,0,1
+Bangladesh,Asia,2010,1,1,1,1,1
+Bangladesh,Asia,2010,2,6,3,3,9
+Bangladesh,Asia,2010,3,1,1,0,1
+Bangladesh,Asia,2011,2,1,0,0,11
+Bangladesh,Asia,2012,2,2,2,1,5
+Bangladesh,Asia,2013,2,33,44,36,47
+Bangladesh,Asia,2013,3,5,10,2,12
+Bangladesh,Asia,2014,2,2,2,2,2
+Bangladesh,Asia,2015,1,1,1,1,1
+Bangladesh,Asia,2015,2,1,2,2,2
+Bangladesh,Asia,2015,3,6,7,7,7
+Bangladesh,Asia,2016,1,12,41,41,41
+Bangladesh,Asia,2016,3,13,32,32,32
+Bangladesh,Asia,2017,1,22,47,47,55
+Bangladesh,Asia,2017,3,1,1,1,1
+Bangladesh,Asia,2018,1,1,2,2,2
+Bangladesh,Asia,2018,2,16,23,23,24
+Bangladesh,Asia,2018,3,3,3,2,3
+Bangladesh,Asia,2019,1,2,3,3,3
+Bangladesh,Asia,2019,3,1,0,0,1
+Bangladesh,Asia,2020,1,3,3,3,3
+Bangladesh,Asia,2020,3,2,2,2,2
+Bangladesh,Asia,2021,2,2,1,1,2
+Bangladesh,Asia,2021,3,1,1,0,1
+Bangladesh,Asia,2022,1,3,6,6,6
+Bangladesh,Asia,2022,3,6,7,7,8
+Bangladesh,Asia,2023,2,2,3,3,3
+Bangladesh,Asia,2023,3,9,9,9,9
+Bangladesh,Asia,2024,1,1,2,2,2
+Bangladesh,Asia,2024,2,44,365,141,397
+Bangladesh,Asia,2024,3,22,37,34,37
+Bangladesh,Asia,2025,2,8,15,15,15
+Bangladesh,Asia,2025,3,2,2,2,2
+Belgium,Europe,2016,1,2,2,2,2
+Belgium,Europe,2016,3,1,32,32,32
+Belgium,Europe,2018,1,1,3,3,3
+Belgium,Europe,2018,3,1,1,1,1
+Belgium,Europe,2023,3,1,2,2,2
+Benin,Africa,2019,3,1,1,1,1
+Benin,Africa,2020,1,1,1,1,1
+Benin,Africa,2021,1,6,11,11,12
+Benin,Africa,2022,1,8,30,30,33
+Benin,Africa,2023,1,15,28,28,33
+Benin,Africa,2023,3,5,18,18,26
+Benin,Africa,2024,1,23,77,73,83
+Benin,Africa,2024,3,6,8,8,14
+Benin,Africa,2025,1,29,149,140,193
+Benin,Africa,2025,3,2,11,11,11
+Bhutan,Asia,1997,1,1,4,4,4
+Bhutan,Asia,2004,3,1,0,0,2
+Bolivia,Americas,1998,2,1,2,2,2
+Bolivia,Americas,2000,2,9,50,46,50
+Bolivia,Americas,2021,2,1,1,1,1
+Bolivia,Americas,2023,2,1,1,1,1
+Bolivia,Americas,2025,2,1,0,0,1
+Bosnia-Herzegovina,Europe,1992,1,3710,20724,17783,22863
+Bosnia-Herzegovina,Europe,1992,3,59,4447,4423,4764
+Bosnia-Herzegovina,Europe,1993,1,2745,13233,12434,15480
+Bosnia-Herzegovina,Europe,1993,2,1,1,1,1
+Bosnia-Herzegovina,Europe,1993,3,82,553,532,994
+Bosnia-Herzegovina,Europe,1994,1,1807,7022,6435,8039
+Bosnia-Herzegovina,Europe,1994,3,55,290,290,395
+Bosnia-Herzegovina,Europe,1995,1,782,8855,8491,11246
+Bosnia-Herzegovina,Europe,1995,3,99,8410,8410,8543
+Botswana,Africa,1990,3,1,1,1,1
+Brazil,Americas,1993,2,2,13,13,13
+Brazil,Americas,1993,3,4,34,34,34
+Brazil,Americas,1994,2,4,28,28,28
+Brazil,Americas,1994,3,3,4,3,17
+Brazil,Americas,1995,2,4,40,40,40
+Brazil,Americas,1995,3,5,13,4,27
+Brazil,Americas,1996,2,2,12,12,12
+Brazil,Americas,1996,3,2,9,9,20
+Brazil,Americas,1997,2,11,37,37,37
+Brazil,Americas,1997,3,3,4,4,4
+Brazil,Americas,1998,2,4,14,14,14
+Brazil,Americas,1998,3,2,2,2,2
+Brazil,Americas,1999,2,13,58,58,58
+Brazil,Americas,1999,3,18,28,28,28
+Brazil,Americas,2000,2,16,46,46,49
+Brazil,Americas,2000,3,11,18,17,18
+Brazil,Americas,2001,2,10,74,74,74
+Brazil,Americas,2001,3,5,10,10,10
+Brazil,Americas,2002,2,16,61,61,65
+Brazil,Americas,2002,3,6,6,6,9
+Brazil,Americas,2003,2,7,43,43,43
+Brazil,Americas,2003,3,5,8,8,8
+Brazil,Americas,2004,2,12,86,86,86
+Brazil,Americas,2005,2,10,20,20,32
+Brazil,Americas,2005,3,8,40,40,48
+Brazil,Americas,2006,2,4,23,23,23
+Brazil,Americas,2007,2,7,36,36,36
+Brazil,Americas,2007,3,2,4,4,4
+Brazil,Americas,2008,2,4,13,13,13
+Brazil,Americas,2008,3,1,7,7,7
+Brazil,Americas,2009,2,3,40,40,45
+Brazil,Americas,2010,2,2,4,4,8
+Brazil,Americas,2011,2,4,34,34,34
+Brazil,Americas,2012,2,7,275,275,275
+Brazil,Americas,2013,2,9,27,27,27
+Brazil,Americas,2013,3,1,1,1,1
+Brazil,Americas,2014,2,3,3,3,3
+Brazil,Americas,2014,3,1,1,1,1
+Brazil,Americas,2015,2,16,82,82,82
+Brazil,Americas,2015,3,1,1,1,1
+Brazil,Americas,2016,2,54,149,149,155
+Brazil,Americas,2016,3,4,7,7,7
+Brazil,Americas,2017,2,299,3052,3052,3054
+Brazil,Americas,2017,3,17,10,10,17
+Brazil,Americas,2018,2,346,2652,2651,2670
+Brazil,Americas,2018,3,11,10,10,11
+Brazil,Americas,2019,2,594,1683,1683,1683
+Brazil,Americas,2019,3,42,48,48,52
+Brazil,Americas,2020,2,721,2638,2638,2638
+Brazil,Americas,2020,3,24,34,34,34
+Brazil,Americas,2021,2,765,2576,2576,2583
+Brazil,Americas,2021,3,78,85,85,88
+Brazil,Americas,2022,2,1391,1565,1558,1576
+Brazil,Americas,2022,3,131,146,145,149
+Brazil,Americas,2023,2,1984,2305,2302,2328
+Brazil,Americas,2023,3,178,177,176,196
+Brazil,Americas,2024,2,1385,1563,1502,1581
+Brazil,Americas,2024,3,110,113,108,129
+Brazil,Americas,2025,2,474,538,444,549
+Brazil,Americas,2025,3,78,81,55,87
+Burkina Faso,Africa,2014,3,4,28,24,28
+Burkina Faso,Africa,2015,3,2,6,6,6
+Burkina Faso,Africa,2016,3,2,26,26,31
+Burkina Faso,Africa,2017,1,4,12,10,15
+Burkina Faso,Africa,2017,2,1,6,6,6
+Burkina Faso,Africa,2017,3,22,36,8,38
+Burkina Faso,Africa,2018,1,30,98,71,122
+Burkina Faso,Africa,2018,2,3,5,5,5
+Burkina Faso,Africa,2018,3,32,92,89,116
+Burkina Faso,Africa,2019,1,80,349,258,541
+Burkina Faso,Africa,2019,2,10,29,5,29
+Burkina Faso,Africa,2019,3,132,868,435,971
+Burkina Faso,Africa,2020,1,88,512,314,541
+Burkina Faso,Africa,2020,2,12,152,152,158
+Burkina Faso,Africa,2020,3,66,503,383,613
+Burkina Faso,Africa,2021,1,130,991,858,1100
+Burkina Faso,Africa,2021,2,7,82,81,83
+Burkina Faso,Africa,2021,3,54,385,364,423
+Burkina Faso,Africa,2022,1,180,2105,1862,2356
+Burkina Faso,Africa,2022,2,9,44,44,44
+Burkina Faso,Africa,2022,3,48,567,534,623
+Burkina Faso,Africa,2023,1,427,4806,4541,5822
+Burkina Faso,Africa,2023,2,6,178,178,181
+Burkina Faso,Africa,2023,3,170,1362,1315,1619
+Burkina Faso,Africa,2024,1,223,2199,2071,2648
+Burkina Faso,Africa,2024,2,6,20,9,20
+Burkina Faso,Africa,2024,3,78,2032,1611,2592
+Burkina Faso,Africa,2025,1,562,3031,2962,4491
+Burkina Faso,Africa,2025,2,13,142,142,214
+Burkina Faso,Africa,2025,3,82,1268,1266,1614
+Burundi,Africa,1990,1,1,7,7,7
+Burundi,Africa,1991,1,11,272,272,551
+Burundi,Africa,1991,3,10,70,70,1300
+Burundi,Africa,1992,1,3,61,61,61
+Burundi,Africa,1993,1,2,6,6,7
+Burundi,Africa,1993,2,232,4082,3937,17374
+Burundi,Africa,1993,3,220,6130,5756,15545
+Burundi,Africa,1994,1,13,56,56,532
+Burundi,Africa,1994,2,13,107,107,393
+Burundi,Africa,1994,3,20,734,494,2060
+Burundi,Africa,1995,1,53,386,312,933
+Burundi,Africa,1995,2,7,31,31,31
+Burundi,Africa,1995,3,66,2411,2148,3170
+Burundi,Africa,1996,1,64,988,788,1463
+Burundi,Africa,1996,2,4,35,35,35
+Burundi,Africa,1996,3,120,17161,9505,19950
+Burundi,Africa,1997,1,89,1159,1048,1944
+Burundi,Africa,1997,2,5,1024,1024,1324
+Burundi,Africa,1997,3,106,2212,1706,2599
+Burundi,Africa,1998,1,57,843,732,933
+Burundi,Africa,1998,3,65,954,864,1341
+Burundi,Africa,1999,1,81,781,545,953
+Burundi,Africa,1999,2,2,20,20,20
+Burundi,Africa,1999,3,117,1051,855,1441
+Burundi,Africa,2000,1,155,1530,1358,2247
+Burundi,Africa,2000,2,1,100,100,300
+Burundi,Africa,2000,3,94,812,736,1010
+Burundi,Africa,2001,1,118,1231,1211,2583
+Burundi,Africa,2001,3,70,403,373,518
+Burundi,Africa,2002,1,169,1349,996,1736
+Burundi,Africa,2002,3,70,641,635,837
+Burundi,Africa,2003,1,101,913,886,1425
+Burundi,Africa,2003,2,14,64,63,78
+Burundi,Africa,2003,3,93,306,302,424
+Burundi,Africa,2004,1,54,437,415,475
+Burundi,Africa,2004,2,11,58,58,66
+Burundi,Africa,2004,3,24,239,221,379
+Burundi,Africa,2005,1,54,298,298,380
+Burundi,Africa,2005,2,1,1,1,1
+Burundi,Africa,2005,3,65,186,186,186
+Burundi,Africa,2006,1,27,141,141,141
+Burundi,Africa,2006,3,28,110,108,113
+Burundi,Africa,2007,1,3,5,5,5
+Burundi,Africa,2007,2,6,52,46,52
+Burundi,Africa,2007,3,16,22,22,25
+Burundi,Africa,2008,1,29,226,226,233
+Burundi,Africa,2008,3,19,31,31,37
+Burundi,Africa,2009,3,3,0,0,17
+Burundi,Africa,2011,3,4,2,2,4
+Burundi,Africa,2012,1,1,9,9,9
+Burundi,Africa,2012,3,6,5,5,6
+Burundi,Africa,2013,3,7,16,16,16
+Burundi,Africa,2014,1,9,61,61,91
+Burundi,Africa,2015,1,15,185,185,188
+Burundi,Africa,2015,3,27,80,77,102
+Burundi,Africa,2016,1,4,8,8,10
+Burundi,Africa,2016,3,71,85,62,101
+Burundi,Africa,2017,1,2,5,5,8
+Burundi,Africa,2017,3,41,38,37,59
+Burundi,Africa,2018,1,3,7,7,9
+Burundi,Africa,2018,3,57,109,90,114
+Burundi,Africa,2019,1,2,16,15,45
+Burundi,Africa,2019,3,49,59,43,69
+Burundi,Africa,2020,1,14,63,59,119
+Burundi,Africa,2020,3,64,82,58,101
+Burundi,Africa,2021,1,3,24,24,27
+Burundi,Africa,2021,3,47,57,38,64
+Burundi,Africa,2022,1,1,10,10,10
+Burundi,Africa,2022,3,41,38,38,44
+Burundi,Africa,2023,1,4,86,25,92
+Burundi,Africa,2023,3,35,39,36,39
+Burundi,Africa,2024,1,1,19,16,19
+Burundi,Africa,2024,3,49,51,48,64
+Burundi,Africa,2025,3,45,62,53,63
+Cambodia (Kampuchea),Asia,1989,1,43,814,814,2434
+Cambodia (Kampuchea),Asia,1990,1,22,274,268,657
+Cambodia (Kampuchea),Asia,1990,3,3,103,103,127
+Cambodia (Kampuchea),Asia,1991,1,15,220,220,451
+Cambodia (Kampuchea),Asia,1991,3,3,102,102,105
+Cambodia (Kampuchea),Asia,1992,1,6,118,118,118
+Cambodia (Kampuchea),Asia,1992,3,11,75,75,94
+Cambodia (Kampuchea),Asia,1993,1,41,274,274,393
+Cambodia (Kampuchea),Asia,1993,3,41,210,207,404
+Cambodia (Kampuchea),Asia,1994,1,51,464,404,1126
+Cambodia (Kampuchea),Asia,1994,3,22,108,108,173
+Cambodia (Kampuchea),Asia,1995,1,96,694,684,1105
+Cambodia (Kampuchea),Asia,1995,3,4,29,29,29
+Cambodia (Kampuchea),Asia,1996,1,83,788,788,1007
+Cambodia (Kampuchea),Asia,1996,3,6,58,58,59
+Cambodia (Kampuchea),Asia,1997,1,46,415,415,653
+Cambodia (Kampuchea),Asia,1997,3,4,29,29,29
+Cambodia (Kampuchea),Asia,1998,1,30,246,246,385
+Cambodia (Kampuchea),Asia,1998,3,5,28,26,66
+Cambodia (Kampuchea),Asia,1999,3,1,0,0,2
+Cambodia (Kampuchea),Asia,2000,3,4,4,4,4
+Cambodia (Kampuchea),Asia,2003,3,1,1,1,1
+Cambodia (Kampuchea),Asia,2007,3,1,2,2,2
+Cambodia (Kampuchea),Asia,2008,1,1,2,2,2
+Cambodia (Kampuchea),Asia,2009,1,1,2,2,5
+Cambodia (Kampuchea),Asia,2011,1,3,10,10,17
+Cambodia (Kampuchea),Asia,2012,3,2,1,1,3
+Cambodia (Kampuchea),Asia,2025,1,15,175,175,342
+Cameroon,Africa,1990,3,1,6,6,6
+Cameroon,Africa,1991,2,1,50,9,100
+Cameroon,Africa,1992,2,2,25,25,110
+Cameroon,Africa,1992,3,1,0,0,6
+Cameroon,Africa,1993,2,3,47,32,69
+Cameroon,Africa,1993,3,2,0,0,3
+Cameroon,Africa,1994,1,3,13,13,66
+Cameroon,Africa,1994,2,3,34,30,34
+Cameroon,Africa,1994,3,1,55,55,55
+Cameroon,Africa,1996,1,3,56,56,57
+Cameroon,Africa,1998,1,2,1,1,8
+Cameroon,Africa,1998,2,2,51,51,60
+Cameroon,Africa,2000,3,4,2,2,500
+Cameroon,Africa,2001,3,2,0,0,12
+Cameroon,Africa,2004,3,1,0,0,1
+Cameroon,Africa,2005,1,1,0,0,1
+Cameroon,Africa,2005,3,2,0,0,3
+Cameroon,Africa,2008,3,1,0,0,26
+Cameroon,Africa,2009,3,1,0,0,17
+Cameroon,Africa,2013,3,1,1,1,1
+Cameroon,Africa,2014,1,39,969,969,971
+Cameroon,Africa,2014,3,12,78,78,140
+Cameroon,Africa,2015,1,27,924,924,956
+Cameroon,Africa,2015,3,35,339,339,706
+Cameroon,Africa,2016,1,34,181,181,198
+Cameroon,Africa,2016,2,1,4,4,4
+Cameroon,Africa,2016,3,62,306,306,315
+Cameroon,Africa,2017,1,51,121,121,130
+Cameroon,Africa,2017,2,18,62,62,63
+Cameroon,Africa,2017,3,69,227,227,306
+Cameroon,Africa,2018,1,160,800,796,1058
+Cameroon,Africa,2018,2,1,1,1,1
+Cameroon,Africa,2018,3,92,212,212,264
+Cameroon,Africa,2019,1,171,714,702,819
+Cameroon,Africa,2019,2,4,7,7,7
+Cameroon,Africa,2019,3,73,147,145,209
+Cameroon,Africa,2020,1,131,440,416,510
+Cameroon,Africa,2020,2,2,1,1,2
+Cameroon,Africa,2020,3,128,351,332,432
+Cameroon,Africa,2021,1,185,603,586,802
+Cameroon,Africa,2021,2,5,34,20,40
+Cameroon,Africa,2021,3,88,190,182,226
+Cameroon,Africa,2022,1,132,415,352,501
+Cameroon,Africa,2022,2,1,1,1,1
+Cameroon,Africa,2022,3,92,251,204,287
+Cameroon,Africa,2023,1,141,358,325,444
+Cameroon,Africa,2023,2,12,17,16,17
+Cameroon,Africa,2023,3,141,263,232,293
+Cameroon,Africa,2024,1,108,254,235,265
+Cameroon,Africa,2024,2,8,23,22,23
+Cameroon,Africa,2024,3,77,144,130,151
+Cameroon,Africa,2025,1,96,240,224,266
+Cameroon,Africa,2025,2,2,2,2,2
+Cameroon,Africa,2025,3,93,133,115,138
+Canada,Americas,1994,2,3,3,3,3
+Canada,Americas,1995,2,9,24,24,24
+Canada,Americas,1996,2,1,2,2,2
+Canada,Americas,1997,2,1,2,2,2
+Canada,Americas,1998,2,9,27,27,27
+Canada,Americas,1999,2,3,11,11,11
+Canada,Americas,2000,2,8,23,23,23
+Canada,Americas,2001,2,1,1,1,1
+Central African Republic,Africa,1991,3,1,0,0,20
+Central African Republic,Africa,1992,3,1,3,3,3
+Central African Republic,Africa,1993,3,3,4,4,4
+Central African Republic,Africa,1999,3,1,5,5,5
+Central African Republic,Africa,2000,3,1,6,6,6
+Central African Republic,Africa,2001,1,7,195,195,295
+Central African Republic,Africa,2001,3,14,21,21,56
+Central African Republic,Africa,2002,1,9,131,129,184
+Central African Republic,Africa,2002,3,5,21,21,156
+Central African Republic,Africa,2003,1,1,13,8,50
+Central African Republic,Africa,2003,3,4,6,6,6
+Central African Republic,Africa,2004,3,3,23,3,23
+Central African Republic,Africa,2005,3,6,8,8,8
+Central African Republic,Africa,2006,1,7,46,44,168
+Central African Republic,Africa,2006,3,35,144,140,171
+Central African Republic,Africa,2007,1,4,11,11,38
+Central African Republic,Africa,2007,2,1,4,4,4
+Central African Republic,Africa,2007,3,18,128,128,130
+Central African Republic,Africa,2008,3,5,8,8,13
+Central African Republic,Africa,2009,1,19,88,88,136
+Central African Republic,Africa,2009,3,42,156,156,158
+Central African Republic,Africa,2010,1,13,47,47,145
+Central African Republic,Africa,2010,3,30,101,91,106
+Central African Republic,Africa,2011,1,8,48,48,83
+Central African Republic,Africa,2011,2,5,64,64,64
+Central African Republic,Africa,2011,3,10,83,83,83
+Central African Republic,Africa,2012,1,12,59,59,59
+Central African Republic,Africa,2012,3,19,73,73,73
+Central African Republic,Africa,2013,1,29,417,393,529
+Central African Republic,Africa,2013,2,17,289,289,381
+Central African Republic,Africa,2013,3,140,2690,2165,3210
+Central African Republic,Africa,2014,1,35,153,153,165
+Central African Republic,Africa,2014,2,134,1045,991,1222
+Central African Republic,Africa,2014,3,292,2295,2015,2685
+Central African Republic,Africa,2015,1,7,35,35,35
+Central African Republic,Africa,2015,2,38,297,297,321
+Central African Republic,Africa,2015,3,107,432,432,435
+Central African Republic,Africa,2016,2,13,214,214,233
+Central African Republic,Africa,2016,3,57,474,474,482
+Central African Republic,Africa,2017,1,15,73,73,73
+Central African Republic,Africa,2017,2,109,1084,1022,1253
+Central African Republic,Africa,2017,3,98,708,648,864
+Central African Republic,Africa,2018,1,18,103,100,116
+Central African Republic,Africa,2018,2,22,318,310,324
+Central African Republic,Africa,2018,3,49,222,222,239
+Central African Republic,Africa,2019,1,10,68,65,74
+Central African Republic,Africa,2019,2,18,289,289,369
+Central African Republic,Africa,2019,3,37,150,150,167
+Central African Republic,Africa,2020,1,16,78,78,88
+Central African Republic,Africa,2020,2,18,185,185,210
+Central African Republic,Africa,2020,3,22,36,36,52
+Central African Republic,Africa,2021,1,119,906,743,916
+Central African Republic,Africa,2021,3,48,174,171,226
+Central African Republic,Africa,2022,1,77,677,677,803
+Central African Republic,Africa,2022,3,28,96,96,96
+Central African Republic,Africa,2023,1,59,284,277,305
+Central African Republic,Africa,2023,2,10,103,103,103
+Central African Republic,Africa,2023,3,19,39,38,47
+Central African Republic,Africa,2024,1,55,196,178,471
+Central African Republic,Africa,2024,2,9,34,27,34
+Central African Republic,Africa,2024,3,35,268,249,297
+Central African Republic,Africa,2025,1,25,197,193,213
+Central African Republic,Africa,2025,2,7,69,69,78
+Central African Republic,Africa,2025,3,23,96,96,96
+Chad,Africa,1989,1,3,50,50,650
+Chad,Africa,1990,1,15,652,652,7469
+Chad,Africa,1990,3,4,34,34,434
+Chad,Africa,1991,1,4,68,68,68
+Chad,Africa,1991,3,2,27,27,32
+Chad,Africa,1992,1,20,899,899,1553
+Chad,Africa,1992,3,11,291,191,335
+Chad,Africa,1993,1,5,120,120,120
+Chad,Africa,1993,3,10,193,193,247
+Chad,Africa,1994,1,6,167,167,271
+Chad,Africa,1994,3,11,354,230,430
+Chad,Africa,1995,1,1,4,4,4
+Chad,Africa,1995,3,16,49,49,50
+Chad,Africa,1996,3,3,4,4,4
+Chad,Africa,1997,1,2,97,97,97
+Chad,Africa,1997,3,6,37,37,37
+Chad,Africa,1998,1,1,34,34,34
+Chad,Africa,1998,3,8,164,164,167
+Chad,Africa,1999,1,10,394,394,1149
+Chad,Africa,1999,2,1,0,0,80
+Chad,Africa,1999,3,1,0,0,1
+Chad,Africa,2000,1,10,993,993,1045
+Chad,Africa,2000,2,2,72,72,72
+Chad,Africa,2000,3,2,5,5,5
+Chad,Africa,2001,1,4,226,226,326
+Chad,Africa,2001,3,2,4,4,5
+Chad,Africa,2002,1,8,294,294,350
+Chad,Africa,2002,3,1,3,3,3
+Chad,Africa,2003,1,4,37,37,189
+Chad,Africa,2004,1,3,52,52,60
+Chad,Africa,2004,3,7,28,28,28
+Chad,Africa,2005,1,1,100,100,356
+Chad,Africa,2005,3,7,167,167,174
+Chad,Africa,2006,1,20,1250,1250,2623
+Chad,Africa,2006,2,6,214,214,374
+Chad,Africa,2006,3,36,492,492,1058
+Chad,Africa,2007,1,11,100,100,493
+Chad,Africa,2007,2,4,126,126,156
+Chad,Africa,2007,3,4,205,205,406
+Chad,Africa,2008,1,12,991,991,1361
+Chad,Africa,2008,3,3,3,3,5
+Chad,Africa,2009,1,12,135,135,328
+Chad,Africa,2010,1,1,4,4,4
+Chad,Africa,2014,2,2,10,10,10
+Chad,Africa,2014,3,1,6,6,6
+Chad,Africa,2015,1,14,275,274,275
+Chad,Africa,2015,2,1,3,3,3
+Chad,Africa,2015,3,14,119,119,159
+Chad,Africa,2016,1,3,18,18,18
+Chad,Africa,2016,2,1,4,4,4
+Chad,Africa,2016,3,3,4,4,6
+Chad,Africa,2017,1,3,60,59,231
+Chad,Africa,2017,2,2,28,28,34
+Chad,Africa,2017,3,1,3,3,3
+Chad,Africa,2018,1,11,150,150,198
+Chad,Africa,2018,3,1,18,18,18
+Chad,Africa,2019,1,12,146,146,176
+Chad,Africa,2019,2,3,75,74,76
+Chad,Africa,2019,3,9,42,42,55
+Chad,Africa,2020,1,21,196,149,749
+Chad,Africa,2020,2,1,25,25,25
+Chad,Africa,2020,3,4,28,28,28
+Chad,Africa,2021,1,9,486,486,713
+Chad,Africa,2021,2,1,159,159,159
+Chad,Africa,2021,3,3,22,22,22
+Chad,Africa,2022,1,5,45,44,76
+Chad,Africa,2022,2,5,57,57,57
+Chad,Africa,2022,3,2,13,13,13
+Chad,Africa,2023,1,5,61,61,79
+Chad,Africa,2023,2,4,45,45,45
+Chad,Africa,2023,3,2,9,9,9
+Chad,Africa,2024,1,6,70,69,72
+Chad,Africa,2024,2,13,109,97,109
+Chad,Africa,2024,3,5,16,10,17
+Chad,Africa,2025,1,3,19,6,34
+Chad,Africa,2025,2,15,133,132,134
+Chad,Africa,2025,3,3,22,12,22
+China,Asia,1989,3,3,2600,931,3138
+China,Asia,1990,1,3,22,22,50
+China,Asia,1997,3,2,4,4,4
+China,Asia,1999,1,3,0,0,4
+China,Asia,2005,3,2,12,12,23
+China,Asia,2007,1,1,0,0,19
+China,Asia,2008,1,5,36,36,39
+China,Asia,2008,3,11,51,51,151
+China,Asia,2009,1,2,2,2,4
+China,Asia,2009,2,3,187,187,683
+China,Asia,2015,1,1,5,5,5
+China,Asia,2017,1,2,6,6,6
+China,Asia,2023,1,1,1,1,1
+Colombia,Americas,1989,1,37,238,237,944
+Colombia,Americas,1989,3,16,146,146,164
+Colombia,Americas,1990,1,70,501,501,568
+Colombia,Americas,1990,2,5,41,41,46
+Colombia,Americas,1990,3,26,171,159,189
+Colombia,Americas,1991,1,96,731,731,760
+Colombia,Americas,1991,3,33,145,142,149
+Colombia,Americas,1992,1,90,1479,1479,1503
+Colombia,Americas,1992,3,14,22,22,30
+Colombia,Americas,1993,1,32,186,186,196
+Colombia,Americas,1993,2,4,45,45,45
+Colombia,Americas,1993,3,12,73,73,92
+Colombia,Americas,1994,1,59,1132,1132,1343
+Colombia,Americas,1994,3,14,82,82,277
+Colombia,Americas,1995,1,58,823,823,828
+Colombia,Americas,1995,3,20,121,107,127
+Colombia,Americas,1996,1,110,1200,1193,1237
+Colombia,Americas,1996,3,45,211,200,226
+Colombia,Americas,1997,1,125,569,569,685
+Colombia,Americas,1997,2,7,64,64,90
+Colombia,Americas,1997,3,50,266,264,344
+Colombia,Americas,1998,1,83,940,939,1385
+Colombia,Americas,1998,2,13,189,189,395
+Colombia,Americas,1998,3,51,519,519,566
+Colombia,Americas,1999,1,364,1988,1964,2398
+Colombia,Americas,1999,2,23,193,193,274
+Colombia,Americas,1999,3,684,1995,1968,2057
+Colombia,Americas,2000,1,532,1881,1867,2255
+Colombia,Americas,2000,2,54,461,457,648
+Colombia,Americas,2000,3,761,2076,2058,2360
+Colombia,Americas,2001,1,548,1880,1875,1999
+Colombia,Americas,2001,2,66,724,716,807
+Colombia,Americas,2001,3,776,2036,2016,2427
+Colombia,Americas,2002,1,920,3387,3330,3924
+Colombia,Americas,2002,2,84,944,824,1207
+Colombia,Americas,2002,3,924,1708,1659,2035
+Colombia,Americas,2003,1,813,2098,2071,2126
+Colombia,Americas,2003,2,37,293,285,327
+Colombia,Americas,2003,3,1427,2306,2292,2386
+Colombia,Americas,2004,1,645,1358,1325,1404
+Colombia,Americas,2004,2,29,301,298,312
+Colombia,Americas,2004,3,1077,1732,1730,1861
+Colombia,Americas,2005,1,551,1578,1550,1630
+Colombia,Americas,2005,2,18,234,219,252
+Colombia,Americas,2005,3,739,1109,1099,1114
+Colombia,Americas,2006,1,105,509,509,521
+Colombia,Americas,2006,2,1,5,5,5
+Colombia,Americas,2006,3,277,462,462,477
+Colombia,Americas,2007,1,89,334,334,341
+Colombia,Americas,2007,3,269,409,407,424
+Colombia,Americas,2008,1,70,232,223,241
+Colombia,Americas,2008,3,260,406,362,407
+Colombia,Americas,2009,1,82,400,399,444
+Colombia,Americas,2009,3,185,273,187,292
+Colombia,Americas,2010,1,81,419,419,425
+Colombia,Americas,2010,3,7,23,23,23
+Colombia,Americas,2011,1,50,202,202,208
+Colombia,Americas,2011,3,10,25,25,25
+Colombia,Americas,2012,1,31,211,211,310
+Colombia,Americas,2012,2,1,151,151,151
+Colombia,Americas,2012,3,6,16,16,16
+Colombia,Americas,2013,1,22,140,140,183
+Colombia,Americas,2014,1,40,141,141,141
+Colombia,Americas,2014,3,8,16,16,17
+Colombia,Americas,2015,1,28,139,139,145
+Colombia,Americas,2015,3,41,41,27,49
+Colombia,Americas,2016,1,15,35,35,36
+Colombia,Americas,2016,3,86,50,50,104
+Colombia,Americas,2017,1,41,65,58,68
+Colombia,Americas,2017,2,3,8,8,8
+Colombia,Americas,2017,3,174,148,133,235
+Colombia,Americas,2018,1,82,194,193,194
+Colombia,Americas,2018,2,13,28,24,28
+Colombia,Americas,2018,3,179,190,157,236
+Colombia,Americas,2019,1,55,149,149,153
+Colombia,Americas,2019,2,5,18,18,18
+Colombia,Americas,2019,3,55,81,81,84
+Colombia,Americas,2020,1,23,47,47,48
+Colombia,Americas,2020,2,3,3,3,3
+Colombia,Americas,2020,3,121,167,167,226
+Colombia,Americas,2021,1,44,133,133,143
+Colombia,Americas,2021,2,7,13,12,29
+Colombia,Americas,2021,3,121,162,160,181
+Colombia,Americas,2022,1,38,133,133,134
+Colombia,Americas,2022,2,29,75,75,81
+Colombia,Americas,2022,3,106,153,153,173
+Colombia,Americas,2023,1,36,92,91,93
+Colombia,Americas,2023,2,88,140,134,172
+Colombia,Americas,2023,3,298,311,296,391
+Colombia,Americas,2024,1,102,233,227,237
+Colombia,Americas,2024,2,121,247,192,339
+Colombia,Americas,2024,3,256,306,238,352
+Colombia,Americas,2025,1,148,307,288,340
+Colombia,Americas,2025,2,172,333,292,463
+Colombia,Americas,2025,3,255,346,237,390
+Comoros,Africa,1989,1,2,29,29,30
+Comoros,Africa,1997,1,2,56,56,78
+Comoros,Africa,1998,2,3,40,40,60
+Congo,Africa,1992,3,1,2,2,8
+Congo,Africa,1993,1,4,53,53,53
+Congo,Africa,1993,3,6,82,82,82
+Congo,Africa,1994,1,6,14,14,19
+Congo,Africa,1994,3,2,4,4,4
+Congo,Africa,1995,1,1,2,2,2
+Congo,Africa,1996,3,2,1,1,4
+Congo,Africa,1997,1,27,10000,10000,20000
+Congo,Africa,1997,3,30,412,412,1212
+Congo,Africa,1998,1,20,3272,3272,3476
+Congo,Africa,1998,3,34,491,491,1656
+Congo,Africa,1999,1,35,626,626,1516
+Congo,Africa,1999,3,13,322,322,332
+Congo,Africa,2001,1,1,3,3,3
+Congo,Africa,2002,1,15,167,167,171
+Congo,Africa,2002,3,9,67,67,89
+Congo,Africa,2003,1,4,22,22,22
+Congo,Africa,2003,3,2,11,11,11
+Congo,Africa,2005,1,3,11,11,17
+Congo,Africa,2005,3,2,4,4,34
+Congo,Africa,2007,1,1,2,2,15
+Congo,Africa,2008,1,1,1,1,1
+Congo,Africa,2011,1,1,1,1,1
+Congo,Africa,2012,1,2,2,2,2
+Congo,Africa,2015,1,1,0,0,1
+Congo,Africa,2016,1,8,73,73,73
+Congo,Africa,2017,1,3,20,19,35
+Congo,Africa,2019,1,1,0,0,1
+Congo,Africa,2019,3,1,0,0,1
+Congo,Africa,2020,1,1,0,0,5
+Congo,Africa,2022,1,2,3,3,10
+Costa Rica,Americas,2023,2,8,13,0,13
+Costa Rica,Americas,2024,2,50,57,4,58
+Costa Rica,Americas,2025,2,140,142,34,158
+Croatia,Europe,1992,1,33,142,142,156
+Croatia,Europe,1993,1,51,345,345,413
+Croatia,Europe,1993,3,4,28,28,94
+Croatia,Europe,1995,1,60,826,390,2091
+Croatia,Europe,1995,3,9,137,87,274
+Cyprus,Europe,1996,3,1,1,1,1
+DR Congo (Zaire),Africa,1989,3,3,28,28,28
+DR Congo (Zaire),Africa,1990,3,4,147,20,147
+DR Congo (Zaire),Africa,1991,3,7,32,32,162
+DR Congo (Zaire),Africa,1992,3,11,67,50,94
+DR Congo (Zaire),Africa,1993,2,6,3109,409,6109
+DR Congo (Zaire),Africa,1993,3,14,228,160,919
+DR Congo (Zaire),Africa,1994,1,2,3,2,22
+DR Congo (Zaire),Africa,1994,2,1,146,146,4000
+DR Congo (Zaire),Africa,1994,3,13,183,183,406
+DR Congo (Zaire),Africa,1995,2,7,465,465,465
+DR Congo (Zaire),Africa,1995,3,9,61,52,128
+DR Congo (Zaire),Africa,1996,1,19,1372,1232,1920
+DR Congo (Zaire),Africa,1996,2,12,171,171,1378
+DR Congo (Zaire),Africa,1996,3,179,32753,29432,45559
+DR Congo (Zaire),Africa,1997,1,33,4599,4180,4968
+DR Congo (Zaire),Africa,1997,2,7,153,153,153
+DR Congo (Zaire),Africa,1997,3,97,9145,9145,37293
+DR Congo (Zaire),Africa,1998,1,62,3441,3120,5809
+DR Congo (Zaire),Africa,1998,2,7,326,298,638
+DR Congo (Zaire),Africa,1998,3,51,3952,3410,10227
+DR Congo (Zaire),Africa,1999,1,50,3254,2727,3530
+DR Congo (Zaire),Africa,1999,2,28,1766,1715,6927
+DR Congo (Zaire),Africa,1999,3,96,2869,2869,3194
+DR Congo (Zaire),Africa,2000,1,45,1473,1439,2776
+DR Congo (Zaire),Africa,2000,2,26,1839,1746,1857
+DR Congo (Zaire),Africa,2000,3,47,532,495,1015
+DR Congo (Zaire),Africa,2001,1,16,509,494,916
+DR Congo (Zaire),Africa,2001,2,20,608,582,873
+DR Congo (Zaire),Africa,2001,3,30,373,333,533
+DR Congo (Zaire),Africa,2002,1,9,114,80,114
+DR Congo (Zaire),Africa,2002,2,58,2981,2933,3877
+DR Congo (Zaire),Africa,2002,3,75,4868,4607,7377
+DR Congo (Zaire),Africa,2003,2,28,956,887,2247
+DR Congo (Zaire),Africa,2003,3,54,3374,2872,3779
+DR Congo (Zaire),Africa,2004,2,2,47,47,47
+DR Congo (Zaire),Africa,2004,3,29,735,530,1022
+DR Congo (Zaire),Africa,2005,1,1,34,34,34
+DR Congo (Zaire),Africa,2005,3,24,271,249,305
+DR Congo (Zaire),Africa,2006,1,9,177,49,357
+DR Congo (Zaire),Africa,2006,2,2,8,8,15
+DR Congo (Zaire),Africa,2006,3,70,206,206,217
+DR Congo (Zaire),Africa,2007,1,22,633,633,670
+DR Congo (Zaire),Africa,2007,2,3,34,34,38
+DR Congo (Zaire),Africa,2007,3,115,267,254,278
+DR Congo (Zaire),Africa,2008,1,30,770,770,814
+DR Congo (Zaire),Africa,2008,2,7,87,87,196
+DR Congo (Zaire),Africa,2008,3,71,886,886,1179
+DR Congo (Zaire),Africa,2009,1,103,1961,1857,2229
+DR Congo (Zaire),Africa,2009,2,2,10,10,10
+DR Congo (Zaire),Africa,2009,3,451,3342,3234,3898
+DR Congo (Zaire),Africa,2010,1,37,332,328,389
+DR Congo (Zaire),Africa,2010,3,91,841,818,889
+DR Congo (Zaire),Africa,2011,1,65,330,315,342
+DR Congo (Zaire),Africa,2011,2,11,48,48,50
+DR Congo (Zaire),Africa,2011,3,131,224,222,262
+DR Congo (Zaire),Africa,2012,1,59,861,785,998
+DR Congo (Zaire),Africa,2012,2,15,233,233,630
+DR Congo (Zaire),Africa,2012,3,98,768,764,1085
+DR Congo (Zaire),Africa,2013,1,73,1543,1519,1591
+DR Congo (Zaire),Africa,2013,2,15,115,110,597
+DR Congo (Zaire),Africa,2013,3,73,539,530,625
+DR Congo (Zaire),Africa,2014,1,50,1004,951,1200
+DR Congo (Zaire),Africa,2014,2,7,150,150,150
+DR Congo (Zaire),Africa,2014,3,71,469,446,623
+DR Congo (Zaire),Africa,2015,1,43,256,220,294
+DR Congo (Zaire),Africa,2015,2,2,5,5,104
+DR Congo (Zaire),Africa,2015,3,79,476,428,506
+DR Congo (Zaire),Africa,2016,1,76,828,624,2154
+DR Congo (Zaire),Africa,2016,2,26,692,200,1044
+DR Congo (Zaire),Africa,2016,3,111,668,640,708
+DR Congo (Zaire),Africa,2017,1,224,3718,3476,4743
+DR Congo (Zaire),Africa,2017,2,67,763,758,1355
+DR Congo (Zaire),Africa,2017,3,212,1500,1456,2093
+DR Congo (Zaire),Africa,2018,1,138,858,755,884
+DR Congo (Zaire),Africa,2018,2,151,1777,1425,1817
+DR Congo (Zaire),Africa,2018,3,173,512,496,537
+DR Congo (Zaire),Africa,2019,1,129,796,749,903
+DR Congo (Zaire),Africa,2019,2,77,741,737,989
+DR Congo (Zaire),Africa,2019,3,235,992,818,1057
+DR Congo (Zaire),Africa,2020,1,238,1232,1201,1387
+DR Congo (Zaire),Africa,2020,2,120,721,675,784
+DR Congo (Zaire),Africa,2020,3,476,2051,1854,2282
+DR Congo (Zaire),Africa,2021,1,263,1080,1040,1128
+DR Congo (Zaire),Africa,2021,2,58,397,338,399
+DR Congo (Zaire),Africa,2021,3,490,2265,2175,2456
+DR Congo (Zaire),Africa,2022,1,253,1755,1723,2097
+DR Congo (Zaire),Africa,2022,2,101,776,775,827
+DR Congo (Zaire),Africa,2022,3,801,3389,3211,3670
+DR Congo (Zaire),Africa,2023,1,149,729,684,1907
+DR Congo (Zaire),Africa,2023,2,75,886,875,902
+DR Congo (Zaire),Africa,2023,3,616,2768,2554,2980
+DR Congo (Zaire),Africa,2024,1,219,1166,982,2993
+DR Congo (Zaire),Africa,2024,2,71,331,288,358
+DR Congo (Zaire),Africa,2024,3,511,3949,3436,4612
+DR Congo (Zaire),Africa,2025,1,334,4525,4298,21509
+DR Congo (Zaire),Africa,2025,2,237,803,766,3680
+DR Congo (Zaire),Africa,2025,3,460,3844,3241,4470
+Djibouti,Africa,1989,1,1,6,6,59
+Djibouti,Africa,1990,1,1,60,60,60
+Djibouti,Africa,1991,1,7,60,60,240
+Djibouti,Africa,1991,2,1,15,15,15
+Djibouti,Africa,1991,3,1,59,59,210
+Djibouti,Africa,1992,1,10,129,44,757
+Djibouti,Africa,1992,3,1,0,0,10
+Djibouti,Africa,1993,1,8,33,33,107
+Djibouti,Africa,1993,3,4,0,0,312
+Djibouti,Africa,1994,1,3,39,39,46
+Djibouti,Africa,1994,3,2,0,0,7
+Djibouti,Africa,1995,1,1,0,0,4
+Djibouti,Africa,1995,2,2,17,17,61
+Djibouti,Africa,1995,3,1,1,1,1
+Djibouti,Africa,1996,3,2,0,0,2
+Djibouti,Africa,1997,1,1,11,11,12
+Djibouti,Africa,1998,1,2,16,16,19
+Djibouti,Africa,1999,1,8,25,25,57
+Djibouti,Africa,2008,1,2,35,35,44
+Djibouti,Africa,2014,3,1,1,1,1
+Djibouti,Africa,2018,2,1,6,0,6
+Djibouti,Africa,2021,2,1,3,3,3
+Ecuador,Americas,1995,1,4,11,11,41
+Ecuador,Americas,2001,2,1,2,2,2
+Ecuador,Americas,2003,2,1,26,15,31
+Ecuador,Americas,2005,3,1,3,3,3
+Ecuador,Americas,2006,3,1,2,2,2
+Ecuador,Americas,2007,3,1,2,2,2
+Ecuador,Americas,2008,1,2,50,50,50
+Ecuador,Americas,2008,3,1,3,3,3
+Ecuador,Americas,2019,1,1,2,2,2
+Ecuador,Americas,2020,2,1,11,11,11
+Ecuador,Americas,2021,2,8,291,291,291
+Ecuador,Americas,2022,2,10,114,114,122
+Ecuador,Americas,2022,3,1,4,4,4
+Ecuador,Americas,2023,2,454,540,266,762
+Ecuador,Americas,2024,2,245,341,184,447
+Ecuador,Americas,2025,2,252,439,347,571
+Egypt,Middle East,1990,3,2,4,4,4
+Egypt,Middle East,1992,1,3,11,11,11
+Egypt,Middle East,1992,3,2,2,2,2
+Egypt,Middle East,1993,1,38,103,103,119
+Egypt,Middle East,1993,3,5,5,5,5
+Egypt,Middle East,1994,1,58,145,145,157
+Egypt,Middle East,1994,3,18,17,17,39
+Egypt,Middle East,1995,1,76,187,187,195
+Egypt,Middle East,1995,2,1,6,6,7
+Egypt,Middle East,1995,3,41,40,40,60
+Egypt,Middle East,1996,1,46,85,85,99
+Egypt,Middle East,1996,3,29,64,64,68
+Egypt,Middle East,1997,1,24,66,66,69
+Egypt,Middle East,1997,3,10,77,77,93
+Egypt,Middle East,1998,1,9,27,27,29
+Egypt,Middle East,1998,3,1,2,2,2
+Egypt,Middle East,1999,1,2,4,4,5
+Egypt,Middle East,2000,1,3,2,2,15
+Egypt,Middle East,2000,2,1,3,3,3
+Egypt,Middle East,2004,2,1,1,1,1
+Egypt,Middle East,2004,3,2,34,34,34
+Egypt,Middle East,2005,3,4,124,124,124
+Egypt,Middle East,2006,2,2,2,2,2
+Egypt,Middle East,2008,2,2,2,2,2
+Egypt,Middle East,2009,2,2,1,1,3
+Egypt,Middle East,2010,1,1,1,1,1
+Egypt,Middle East,2011,2,4,31,31,31
+Egypt,Middle East,2011,3,6,20,20,21
+Egypt,Middle East,2012,2,2,75,75,75
+Egypt,Middle East,2013,2,58,161,157,178
+Egypt,Middle East,2013,3,11,83,35,88
+Egypt,Middle East,2014,1,31,208,208,208
+Egypt,Middle East,2014,2,15,42,42,42
+Egypt,Middle East,2015,1,59,767,753,947
+Egypt,Middle East,2015,3,3,226,226,226
+Egypt,Middle East,2016,1,34,367,367,371
+Egypt,Middle East,2016,2,1,1,1,1
+Egypt,Middle East,2016,3,5,36,36,38
+Egypt,Middle East,2017,1,93,497,382,674
+Egypt,Middle East,2017,3,18,405,405,408
+Egypt,Middle East,2018,1,81,680,530,682
+Egypt,Middle East,2018,3,5,12,12,13
+Egypt,Middle East,2019,1,113,637,259,652
+Egypt,Middle East,2019,3,7,27,27,30
+Egypt,Middle East,2020,1,112,527,206,538
+Egypt,Middle East,2020,3,12,20,20,20
+Egypt,Middle East,2021,1,57,112,99,204
+Egypt,Middle East,2021,3,7,12,12,12
+Egypt,Middle East,2022,1,65,231,213,232
+Egypt,Middle East,2022,3,3,5,5,5
+Egypt,Middle East,2023,1,1,1,1,1
+Egypt,Middle East,2023,3,3,5,5,5
+Egypt,Middle East,2025,1,1,3,3,3
+El Salvador,Americas,1989,1,58,4924,4924,4952
+El Salvador,Americas,1990,1,46,849,849,999
+El Salvador,Americas,1991,1,10,88,88,93
+El Salvador,Americas,1992,1,1,4,4,4
+El Salvador,Americas,2004,2,2,35,35,35
+El Salvador,Americas,2009,3,3,6,6,6
+El Salvador,Americas,2010,2,3,4,4,4
+El Salvador,Americas,2010,3,5,23,23,23
+El Salvador,Americas,2014,2,2,10,10,10
+El Salvador,Americas,2014,3,2,8,8,8
+El Salvador,Americas,2015,3,1,1,1,1
+El Salvador,Americas,2016,2,1,11,11,11
+El Salvador,Americas,2017,3,3,6,6,6
+El Salvador,Americas,2019,3,2,2,2,2
+El Salvador,Americas,2021,2,2,2,2,24
+El Salvador,Americas,2021,3,4,12,12,12
+El Salvador,Americas,2022,3,68,88,88,88
+Eritrea,Africa,1993,1,1,21,21,21
+Eritrea,Africa,1996,1,2,14,14,14
+Eritrea,Africa,1997,1,9,31,31,117
+Eritrea,Africa,1998,1,3,792,10,10
+Eritrea,Africa,1999,1,13,17203,17203,17417
+Eritrea,Africa,2000,1,6,1793,1793,1913
+Eritrea,Africa,2000,3,4,0,0,75
+Eritrea,Africa,2003,1,9,57,57,57
+Eritrea,Africa,2008,3,1,0,0,14
+Eritrea,Africa,2016,1,1,25,25,200
+Eritrea,Africa,2022,1,4,4,0,503
+Ethiopia,Africa,1989,1,59,24358,24358,24500
+Ethiopia,Africa,1989,2,1,16,16,16
+Ethiopia,Africa,1989,3,12,1011,1011,1411
+Ethiopia,Africa,1990,1,101,49698,49698,52661
+Ethiopia,Africa,1990,3,9,158,158,158
+Ethiopia,Africa,1991,1,28,12225,12222,13905
+Ethiopia,Africa,1991,2,8,178,178,214
+Ethiopia,Africa,1991,3,8,37,37,37
+Ethiopia,Africa,1992,1,7,174,174,534
+Ethiopia,Africa,1992,2,9,852,852,852
+Ethiopia,Africa,1993,1,5,36,36,39
+Ethiopia,Africa,1993,2,7,71,71,71
+Ethiopia,Africa,1993,3,1,26,26,26
+Ethiopia,Africa,1994,1,5,76,76,93
+Ethiopia,Africa,1995,1,8,43,19,429
+Ethiopia,Africa,1995,2,1,1000,1000,1000
+Ethiopia,Africa,1996,1,4,52,52,183
+Ethiopia,Africa,1996,2,1,13,13,13
+Ethiopia,Africa,1997,1,2,6,6,6
+Ethiopia,Africa,1997,2,2,6,6,6
+Ethiopia,Africa,1998,1,16,258,239,2085
+Ethiopia,Africa,1998,2,3,766,206,766
+Ethiopia,Africa,1998,3,2,3,3,3
+Ethiopia,Africa,1999,1,38,30729,30418,33536
+Ethiopia,Africa,1999,2,3,57,57,67
+Ethiopia,Africa,1999,3,1,0,0,17
+Ethiopia,Africa,2000,1,46,48257,48232,49550
+Ethiopia,Africa,2000,2,24,409,409,422
+Ethiopia,Africa,2000,3,7,0,0,128
+Ethiopia,Africa,2001,1,32,40,25,983
+Ethiopia,Africa,2001,2,19,348,348,348
+Ethiopia,Africa,2001,3,1,0,0,41
+Ethiopia,Africa,2002,1,89,50,50,2071
+Ethiopia,Africa,2002,2,26,724,724,902
+Ethiopia,Africa,2002,3,9,35,35,85
+Ethiopia,Africa,2003,1,40,50,50,336
+Ethiopia,Africa,2003,2,17,532,532,602
+Ethiopia,Africa,2003,3,12,511,511,511
+Ethiopia,Africa,2004,1,84,50,25,677
+Ethiopia,Africa,2004,2,15,181,181,343
+Ethiopia,Africa,2004,3,27,244,244,1252
+Ethiopia,Africa,2005,1,55,83,58,770
+Ethiopia,Africa,2005,2,17,183,183,183
+Ethiopia,Africa,2005,3,18,24,23,70
+Ethiopia,Africa,2006,1,76,50,0,1020
+Ethiopia,Africa,2006,2,15,360,360,410
+Ethiopia,Africa,2006,3,11,20,20,20
+Ethiopia,Africa,2007,1,90,177,152,1098
+Ethiopia,Africa,2007,2,14,88,88,88
+Ethiopia,Africa,2007,3,41,235,235,323
+Ethiopia,Africa,2008,1,55,50,50,591
+Ethiopia,Africa,2008,2,27,260,260,260
+Ethiopia,Africa,2008,3,1,1,1,1
+Ethiopia,Africa,2009,1,69,515,515,1092
+Ethiopia,Africa,2009,2,18,75,75,75
+Ethiopia,Africa,2010,1,96,151,148,1962
+Ethiopia,Africa,2010,2,1,1,1,1
+Ethiopia,Africa,2010,3,1,0,0,73
+Ethiopia,Africa,2011,1,90,51,26,554
+Ethiopia,Africa,2011,2,2,15,15,15
+Ethiopia,Africa,2012,1,76,50,50,568
+Ethiopia,Africa,2012,2,4,253,247,429
+Ethiopia,Africa,2012,3,10,88,88,153
+Ethiopia,Africa,2013,1,53,77,77,1003
+Ethiopia,Africa,2013,3,1,11,3,14
+Ethiopia,Africa,2014,1,20,30,30,246
+Ethiopia,Africa,2014,2,1,100,100,100
+Ethiopia,Africa,2014,3,6,9,9,34
+Ethiopia,Africa,2015,1,41,49,24,247
+Ethiopia,Africa,2015,3,56,258,258,258
+Ethiopia,Africa,2016,1,46,50,5,342
+Ethiopia,Africa,2016,2,5,178,178,280
+Ethiopia,Africa,2016,3,97,301,301,307
+Ethiopia,Africa,2017,1,1,0,0,10
+Ethiopia,Africa,2017,2,21,315,297,348
+Ethiopia,Africa,2017,3,19,173,173,188
+Ethiopia,Africa,2018,1,4,18,14,33
+Ethiopia,Africa,2018,2,27,509,435,640
+Ethiopia,Africa,2018,3,32,186,178,249
+Ethiopia,Africa,2019,1,15,67,67,80
+Ethiopia,Africa,2019,2,27,213,213,405
+Ethiopia,Africa,2019,3,21,145,144,154
+Ethiopia,Africa,2020,1,73,20916,20902,21597
+Ethiopia,Africa,2020,2,40,583,582,693
+Ethiopia,Africa,2020,3,151,2931,2545,4505
+Ethiopia,Africa,2021,1,449,124553,123986,128170
+Ethiopia,Africa,2021,2,4,157,157,200
+Ethiopia,Africa,2021,3,277,4806,4157,6127
+Ethiopia,Africa,2022,1,699,163210,163017,169934
+Ethiopia,Africa,2022,2,4,21,21,25
+Ethiopia,Africa,2022,3,176,1794,1681,3233
+Ethiopia,Africa,2023,1,334,1725,1661,6911
+Ethiopia,Africa,2023,2,25,189,189,197
+Ethiopia,Africa,2023,3,222,469,468,787
+Ethiopia,Africa,2024,1,491,2886,2857,10393
+Ethiopia,Africa,2024,2,17,208,205,219
+Ethiopia,Africa,2024,3,374,1065,599,1333
+Ethiopia,Africa,2025,1,846,4331,2715,16721
+Ethiopia,Africa,2025,2,32,303,301,304
+Ethiopia,Africa,2025,3,403,824,303,899
+France,Europe,1992,1,1,0,0,1
+France,Europe,1995,3,1,8,8,8
+France,Europe,1996,1,1,0,0,2
+France,Europe,2007,1,1,2,2,2
+France,Europe,2012,3,1,4,4,4
+France,Europe,2015,1,1,3,3,3
+France,Europe,2015,3,1,130,130,130
+France,Europe,2016,3,2,87,87,87
+France,Europe,2017,1,1,2,2,2
+France,Europe,2018,1,4,4,4,5
+France,Europe,2018,3,4,9,8,9
+France,Europe,2023,2,41,47,47,47
+France,Europe,2023,3,1,1,1,1
+France,Europe,2024,2,3,3,3,3
+Gambia,Africa,1996,3,1,0,0,3
+Gambia,Africa,2004,3,1,1,1,1
+Gambia,Africa,2005,3,2,8,8,9
+Gambia,Africa,2012,3,1,1,1,9
+Gambia,Africa,2024,3,1,1,1,1
+Georgia,Europe,1991,1,6,52,52,170
+Georgia,Europe,1992,1,96,775,775,1412
+Georgia,Europe,1993,1,108,1763,1763,2715
+Georgia,Europe,1993,3,5,74,74,120
+Georgia,Europe,1995,3,3,52,52,58
+Georgia,Europe,1997,2,5,26,26,36
+Georgia,Europe,1998,2,3,38,38,38
+Georgia,Europe,2002,1,2,0,0,17
+Georgia,Europe,2004,1,13,27,27,73
+Georgia,Europe,2008,1,12,621,621,859
+Georgia,Europe,2010,1,4,3,3,7
+Georgia,Europe,2011,1,1,0,0,3
+Georgia,Europe,2023,3,1,1,1,1
+Germany,Europe,1989,1,2,3,3,3
+Germany,Europe,1990,1,1,1,1,1
+Germany,Europe,1992,1,1,4,4,4
+Germany,Europe,2016,3,1,12,12,12
+Germany,Europe,2024,3,1,3,3,3
+Ghana,Africa,1991,2,2,30,30,52
+Ghana,Africa,1992,2,2,63,63,80
+Ghana,Africa,1993,2,1,2,2,2
+Ghana,Africa,1994,2,9,2004,1004,10024
+Ghana,Africa,1995,2,8,155,155,172
+Ghana,Africa,2000,2,1,30,7,68
+Ghana,Africa,2001,2,1,50,50,50
+Ghana,Africa,2002,2,1,36,25,40
+Ghana,Africa,2008,2,10,55,54,57
+Ghana,Africa,2009,2,2,8,8,13
+Ghana,Africa,2010,2,1,1,0,1
+Ghana,Africa,2022,2,5,16,16,19
+Ghana,Africa,2023,2,9,15,9,24
+Ghana,Africa,2024,2,5,30,30,36
+Ghana,Africa,2025,2,22,98,65,104
+Guatemala,Americas,1989,1,49,82,82,300
+Guatemala,Americas,1989,3,29,409,46,409
+Guatemala,Americas,1990,1,57,83,83,114
+Guatemala,Americas,1990,3,53,598,75,598
+Guatemala,Americas,1991,1,46,72,72,85
+Guatemala,Americas,1991,3,28,354,46,354
+Guatemala,Americas,1992,1,43,67,67,95
+Guatemala,Americas,1992,3,21,326,53,326
+Guatemala,Americas,1993,1,36,58,58,86
+Guatemala,Americas,1993,3,15,160,28,293
+Guatemala,Americas,1994,1,18,37,37,39
+Guatemala,Americas,1994,3,20,250,24,250
+Guatemala,Americas,1995,1,17,27,21,27
+Guatemala,Americas,1995,3,10,95,21,95
+Guatemala,Americas,1996,1,5,13,13,13
+Guatemala,Americas,1996,3,6,7,7,8
+Guatemala,Americas,1997,3,1,2,2,2
+Guatemala,Americas,1998,3,1,1,1,1
+Guatemala,Americas,2000,3,1,0,0,2
+Guatemala,Americas,2001,2,1,5,5,5
+Guatemala,Americas,2002,3,2,2,2,3
+Guatemala,Americas,2003,3,1,20,20,21
+Guatemala,Americas,2004,3,2,1,1,35
+Guatemala,Americas,2005,2,4,56,56,56
+Guatemala,Americas,2005,3,1,2,2,2
+Guatemala,Americas,2007,3,2,6,6,6
+Guatemala,Americas,2008,2,5,41,41,42
+Guatemala,Americas,2009,2,1,1,1,1
+Guatemala,Americas,2010,3,1,7,7,7
+Guatemala,Americas,2011,3,4,36,36,38
+Guatemala,Americas,2014,3,1,2,2,2
+Guatemala,Americas,2015,2,4,24,7,24
+Guatemala,Americas,2016,2,1,5,5,5
+Guatemala,Americas,2016,3,1,2,2,2
+Guatemala,Americas,2017,3,1,7,7,7
+Guatemala,Americas,2018,3,2,4,4,4
+Guatemala,Americas,2019,3,1,1,1,1
+Guatemala,Americas,2021,3,1,1,1,1
+Guatemala,Americas,2022,2,2,12,12,12
+Guatemala,Americas,2022,3,6,7,6,7
+Guatemala,Americas,2023,2,2,14,8,14
+Guatemala,Americas,2023,3,2,9,9,9
+Guatemala,Americas,2024,2,9,10,8,11
+Guatemala,Americas,2024,3,25,32,32,40
+Guatemala,Americas,2025,2,12,24,24,25
+Guatemala,Americas,2025,3,10,14,14,16
+Guinea,Africa,1994,3,1,0,0,30
+Guinea,Africa,1996,3,1,27,27,27
+Guinea,Africa,1998,3,3,12,12,12
+Guinea,Africa,1999,3,2,13,13,13
+Guinea,Africa,2000,1,20,217,182,522
+Guinea,Africa,2000,2,1,31,31,34
+Guinea,Africa,2000,3,5,8,8,8
+Guinea,Africa,2001,1,4,430,430,730
+Guinea,Africa,2005,3,1,3,0,3
+Guinea,Africa,2006,3,6,15,15,39
+Guinea,Africa,2007,3,21,45,42,56
+Guinea,Africa,2009,3,3,160,159,160
+Guinea,Africa,2010,3,1,1,1,1
+Guinea,Africa,2011,2,1,25,25,36
+Guinea,Africa,2012,3,4,9,9,9
+Guinea,Africa,2013,2,3,98,98,98
+Guinea,Africa,2015,3,1,3,3,3
+Guinea,Africa,2019,3,1,1,1,1
+Guinea,Africa,2020,2,3,49,49,49
+Guinea,Africa,2021,2,1,1,1,1
+Guinea-Bissau,Africa,1992,1,1,2,2,2
+Guinea-Bissau,Africa,1998,1,16,505,501,702
+Guinea-Bissau,Africa,1999,1,3,199,154,225
+Guinea-Bissau,Africa,2000,1,2,0,0,5
+Guyana,Americas,2008,3,3,29,29,30
+Haiti,Americas,1989,1,4,48,21,57
+Haiti,Americas,1990,3,4,14,14,15
+Haiti,Americas,1991,1,1,160,55,359
+Haiti,Americas,1991,2,1,40,37,50
+Haiti,Americas,1991,3,6,70,70,296
+Haiti,Americas,1993,3,3,37,37,137
+Haiti,Americas,1994,3,4,44,44,463
+Haiti,Americas,1995,3,1,1,1,1
+Haiti,Americas,1999,3,2,11,11,12
+Haiti,Americas,2004,1,19,207,130,516
+Haiti,Americas,2004,3,3,24,24,31
+Haiti,Americas,2005,3,7,40,40,74
+Haiti,Americas,2017,3,1,8,8,8
+Haiti,Americas,2018,3,1,71,71,71
+Haiti,Americas,2019,3,1,1,1,1
+Haiti,Americas,2020,3,49,169,168,169
+Haiti,Americas,2021,2,8,52,52,67
+Haiti,Americas,2021,3,18,88,88,108
+Haiti,Americas,2022,2,9,131,131,131
+Haiti,Americas,2022,3,56,105,105,106
+Haiti,Americas,2023,2,3,76,74,80
+Haiti,Americas,2023,3,47,380,378,383
+Haiti,Americas,2024,1,52,217,185,230
+Haiti,Americas,2024,2,4,163,163,163
+Haiti,Americas,2024,3,67,953,903,978
+Haiti,Americas,2025,1,82,1211,1113,1336
+Haiti,Americas,2025,3,106,1237,1198,1251
+Honduras,Americas,1999,2,1,9,9,9
+Honduras,Americas,2000,2,1,6,6,6
+Honduras,Americas,2002,2,1,1,1,1
+Honduras,Americas,2003,2,4,17,17,17
+Honduras,Americas,2003,3,4,24,24,24
+Honduras,Americas,2004,2,2,2,2,2
+Honduras,Americas,2004,3,3,29,29,32
+Honduras,Americas,2009,3,1,1,1,1
+Honduras,Americas,2010,2,5,44,44,50
+Honduras,Americas,2012,2,4,18,18,18
+Honduras,Americas,2012,3,1,1,1,1
+Honduras,Americas,2013,2,2,6,6,6
+Honduras,Americas,2014,2,3,21,21,21
+Honduras,Americas,2014,3,1,2,2,2
+Honduras,Americas,2015,2,12,68,0,68
+Honduras,Americas,2015,3,3,11,11,11
+Honduras,Americas,2016,2,2,10,10,10
+Honduras,Americas,2016,3,2,3,3,3
+Honduras,Americas,2017,3,1,1,1,1
+Honduras,Americas,2018,2,1,1,0,1
+Honduras,Americas,2018,3,3,3,3,3
+Honduras,Americas,2019,2,2,36,36,36
+Honduras,Americas,2019,3,6,12,12,12
+Honduras,Americas,2020,2,1,1,1,1
+Honduras,Americas,2021,2,1,5,5,5
+Honduras,Americas,2021,3,4,6,3,6
+Honduras,Americas,2022,2,1,1,0,1
+Honduras,Americas,2022,3,4,7,6,7
+Honduras,Americas,2023,2,26,102,47,105
+Honduras,Americas,2023,3,7,24,23,27
+Honduras,Americas,2024,2,13,6,2,21
+Honduras,Americas,2024,3,17,24,16,28
+Honduras,Americas,2025,2,1,4,4,4
+India,Asia,1989,1,53,1030,1018,1061
+India,Asia,1989,2,11,562,562,593
+India,Asia,1989,3,55,260,258,1473
+India,Asia,1990,1,124,2400,2352,2672
+India,Asia,1990,2,67,1878,1878,2215
+India,Asia,1990,3,142,523,514,760
+India,Asia,1991,1,126,3155,3155,3538
+India,Asia,1991,2,11,105,105,171
+India,Asia,1991,3,84,464,464,653
+India,Asia,1992,1,149,3108,3102,3424
+India,Asia,1992,2,16,470,459,1061
+India,Asia,1992,3,75,585,580,669
+India,Asia,1993,1,229,1555,1539,1923
+India,Asia,1993,2,14,428,415,1215
+India,Asia,1993,3,88,343,343,1226
+India,Asia,1994,1,223,1201,1196,1501
+India,Asia,1994,2,8,59,54,59
+India,Asia,1994,3,13,175,175,200
+India,Asia,1995,1,189,872,860,1128
+India,Asia,1995,2,10,96,96,96
+India,Asia,1995,3,27,111,111,174
+India,Asia,1996,1,126,869,867,1619
+India,Asia,1996,2,10,185,185,216
+India,Asia,1996,3,41,279,279,317
+India,Asia,1997,1,195,964,938,1000
+India,Asia,1997,2,15,206,206,369
+India,Asia,1997,3,67,278,278,413
+India,Asia,1998,1,245,929,925,1095
+India,Asia,1998,2,25,161,158,252
+India,Asia,1998,3,116,533,511,610
+India,Asia,1999,1,375,2073,2027,2683
+India,Asia,1999,2,5,30,30,30
+India,Asia,1999,3,164,460,412,691
+India,Asia,2000,1,1216,2989,2926,3110
+India,Asia,2000,2,27,112,112,115
+India,Asia,2000,3,292,1003,955,1020
+India,Asia,2001,1,278,1381,1290,4165
+India,Asia,2001,2,8,67,61,67
+India,Asia,2001,3,269,483,456,966
+India,Asia,2002,1,835,1933,1932,1962
+India,Asia,2002,2,26,64,61,65
+India,Asia,2002,3,222,1034,995,1283
+India,Asia,2003,1,671,1783,1759,1960
+India,Asia,2003,2,28,73,73,79
+India,Asia,2003,3,220,586,532,709
+India,Asia,2004,1,725,1698,1520,1702
+India,Asia,2004,2,4,7,7,98
+India,Asia,2004,3,268,813,461,876
+India,Asia,2005,1,646,1462,1457,1591
+India,Asia,2005,2,13,36,29,37
+India,Asia,2005,3,251,517,486,597
+India,Asia,2006,1,651,1446,1378,1540
+India,Asia,2006,2,54,90,89,103
+India,Asia,2006,3,227,619,617,704
+India,Asia,2007,1,494,1162,1147,1235
+India,Asia,2007,2,45,88,88,94
+India,Asia,2007,3,188,525,428,570
+India,Asia,2008,1,460,1136,1104,1235
+India,Asia,2008,2,46,87,87,108
+India,Asia,2008,3,174,640,575,656
+India,Asia,2009,1,551,1162,1100,1361
+India,Asia,2009,2,29,76,70,80
+India,Asia,2009,3,263,383,353,455
+India,Asia,2010,1,469,1074,1051,1277
+India,Asia,2010,2,3,3,3,3
+India,Asia,2010,3,308,556,491,599
+India,Asia,2011,1,229,512,512,568
+India,Asia,2011,2,3,38,38,38
+India,Asia,2011,3,176,248,248,255
+India,Asia,2012,1,240,443,430,479
+India,Asia,2012,2,69,140,128,140
+India,Asia,2012,3,119,218,213,231
+India,Asia,2013,1,208,439,419,466
+India,Asia,2013,2,28,79,77,81
+India,Asia,2013,3,110,184,143,200
+India,Asia,2014,1,275,503,452,637
+India,Asia,2014,2,2,3,3,4
+India,Asia,2014,3,123,228,90,280
+India,Asia,2015,1,242,540,475,635
+India,Asia,2015,3,79,82,79,97
+India,Asia,2016,1,325,646,622,750
+India,Asia,2016,3,94,116,116,127
+India,Asia,2017,1,290,667,666,672
+India,Asia,2017,2,7,11,11,11
+India,Asia,2017,3,103,169,169,178
+India,Asia,2018,1,367,835,826,889
+India,Asia,2018,2,2,4,3,4
+India,Asia,2018,3,112,113,113,135
+India,Asia,2019,1,248,605,604,618
+India,Asia,2019,3,106,129,117,144
+India,Asia,2020,1,268,599,598,628
+India,Asia,2020,2,41,50,50,51
+India,Asia,2020,3,81,106,105,106
+India,Asia,2021,1,223,459,450,476
+India,Asia,2021,3,54,62,60,63
+India,Asia,2022,1,195,315,315,317
+India,Asia,2022,2,6,6,6,6
+India,Asia,2022,3,65,72,69,72
+India,Asia,2023,1,130,223,214,278
+India,Asia,2023,2,31,110,104,136
+India,Asia,2023,3,56,73,70,73
+India,Asia,2024,1,159,439,432,476
+India,Asia,2024,2,17,29,28,33
+India,Asia,2024,3,58,84,77,86
+India,Asia,2025,1,170,540,532,556
+India,Asia,2025,3,39,83,79,87
+Indonesia,Asia,1989,1,5,7,7,7
+Indonesia,Asia,1990,1,31,74,63,129
+Indonesia,Asia,1990,3,14,121,81,121
+Indonesia,Asia,1991,1,19,61,60,136
+Indonesia,Asia,1991,3,21,371,187,589
+Indonesia,Asia,1992,1,10,47,47,47
+Indonesia,Asia,1992,3,4,6,6,6
+Indonesia,Asia,1993,1,4,18,18,18
+Indonesia,Asia,1993,3,4,9,9,9
+Indonesia,Asia,1994,1,4,7,4,15
+Indonesia,Asia,1994,3,5,5,4,6
+Indonesia,Asia,1995,1,11,31,31,41
+Indonesia,Asia,1995,3,10,32,32,40
+Indonesia,Asia,1996,1,8,19,19,39
+Indonesia,Asia,1996,3,10,17,17,26
+Indonesia,Asia,1997,1,15,56,55,84
+Indonesia,Asia,1997,2,13,361,361,374
+Indonesia,Asia,1997,3,11,30,29,34
+Indonesia,Asia,1998,1,15,56,42,79
+Indonesia,Asia,1998,3,14,75,28,125
+Indonesia,Asia,1999,1,76,264,212,440
+Indonesia,Asia,1999,2,60,1292,825,1718
+Indonesia,Asia,1999,3,203,859,859,1412
+Indonesia,Asia,2000,1,108,287,243,333
+Indonesia,Asia,2000,2,32,493,468,493
+Indonesia,Asia,2000,3,17,137,137,150
+Indonesia,Asia,2001,1,48,278,254,326
+Indonesia,Asia,2001,2,31,551,535,718
+Indonesia,Asia,2001,3,28,55,54,94
+Indonesia,Asia,2002,1,207,466,429,571
+Indonesia,Asia,2002,2,11,26,22,26
+Indonesia,Asia,2002,3,47,270,243,296
+Indonesia,Asia,2003,1,191,868,839,1365
+Indonesia,Asia,2003,3,36,201,198,464
+Indonesia,Asia,2004,1,288,935,932,1075
+Indonesia,Asia,2004,2,12,49,40,56
+Indonesia,Asia,2004,3,59,98,97,107
+Indonesia,Asia,2005,1,26,213,213,215
+Indonesia,Asia,2005,3,7,29,29,31
+Indonesia,Asia,2006,1,2,10,10,10
+Indonesia,Asia,2006,3,1,3,3,3
+Indonesia,Asia,2007,3,1,2,2,2
+Indonesia,Asia,2008,1,2,5,5,5
+Indonesia,Asia,2008,3,1,1,0,1
+Indonesia,Asia,2011,2,3,7,7,7
+Indonesia,Asia,2011,3,1,2,2,2
+Indonesia,Asia,2012,3,1,1,1,1
+Indonesia,Asia,2013,1,6,20,20,20
+Indonesia,Asia,2014,1,4,12,12,12
+Indonesia,Asia,2015,3,3,4,4,6
+Indonesia,Asia,2017,1,2,2,2,2
+Indonesia,Asia,2017,3,1,0,0,4
+Indonesia,Asia,2018,1,7,28,25,45
+Indonesia,Asia,2018,3,4,9,9,9
+Indonesia,Asia,2019,1,18,34,21,42
+Indonesia,Asia,2019,3,4,7,7,7
+Indonesia,Asia,2020,1,17,31,20,33
+Indonesia,Asia,2020,3,7,4,3,9
+Indonesia,Asia,2021,1,33,52,25,60
+Indonesia,Asia,2021,3,10,17,17,17
+Indonesia,Asia,2022,1,20,46,38,47
+Indonesia,Asia,2022,3,13,18,15,18
+Indonesia,Asia,2023,1,26,59,39,75
+Indonesia,Asia,2023,3,13,35,35,35
+Indonesia,Asia,2024,1,41,57,39,63
+Indonesia,Asia,2024,3,22,23,23,27
+Indonesia,Asia,2025,1,50,104,74,132
+Indonesia,Asia,2025,3,27,33,26,33
+Iran,Middle East,1990,1,14,31,31,335
+Iran,Middle East,1991,1,3,44,44,51
+Iran,Middle East,1992,1,2,4,4,4
+Iran,Middle East,1993,1,17,153,153,225
+Iran,Middle East,1994,1,2,16,16,16
+Iran,Middle East,1995,1,3,17,17,28
+Iran,Middle East,1996,1,4,34,34,46
+Iran,Middle East,1997,1,13,37,37,40
+Iran,Middle East,1998,1,5,13,13,17
+Iran,Middle East,1999,1,6,19,19,19
+Iran,Middle East,2000,1,18,40,40,71
+Iran,Middle East,2000,3,3,1,1,12
+Iran,Middle East,2001,1,15,113,113,134
+Iran,Middle East,2002,1,2,3,3,3
+Iran,Middle East,2003,1,1,2,2,2
+Iran,Middle East,2004,1,1,1,1,1
+Iran,Middle East,2005,1,10,31,31,40
+Iran,Middle East,2005,3,7,25,25,25
+Iran,Middle East,2006,1,24,57,52,123
+Iran,Middle East,2006,3,1,9,9,9
+Iran,Middle East,2007,1,24,91,66,194
+Iran,Middle East,2008,1,19,117,117,253
+Iran,Middle East,2008,3,1,1,1,2
+Iran,Middle East,2009,1,13,133,121,148
+Iran,Middle East,2009,3,19,75,56,81
+Iran,Middle East,2010,1,11,96,96,99
+Iran,Middle East,2010,3,1,5,5,5
+Iran,Middle East,2011,1,14,220,213,224
+Iran,Middle East,2012,1,5,17,17,17
+Iran,Middle East,2013,1,4,11,11,19
+Iran,Middle East,2014,1,2,5,5,5
+Iran,Middle East,2015,1,8,25,24,67
+Iran,Middle East,2016,1,25,69,69,208
+Iran,Middle East,2017,1,12,58,58,82
+Iran,Middle East,2018,1,17,91,80,141
+Iran,Middle East,2018,3,1,1,1,1
+Iran,Middle East,2019,1,14,61,57,77
+Iran,Middle East,2019,3,75,252,119,380
+Iran,Middle East,2020,1,19,219,209,227
+Iran,Middle East,2020,3,7,27,2,53
+Iran,Middle East,2021,1,16,56,28,56
+Iran,Middle East,2021,3,18,26,12,38
+Iran,Middle East,2022,1,3,40,40,62
+Iran,Middle East,2022,3,155,211,203,321
+Iran,Middle East,2023,1,10,40,40,40
+Iran,Middle East,2023,3,3,3,3,3
+Iran,Middle East,2024,1,32,128,128,131
+Iran,Middle East,2024,3,2,95,95,95
+Iran,Middle East,2025,1,62,1249,1113,1264
+Iran,Middle East,2025,3,14,19,10,19
+Iraq,Middle East,1989,1,2,50,50,50
+Iraq,Middle East,1990,1,2,94,94,94
+Iraq,Middle East,1990,3,3,23,23,2105
+Iraq,Middle East,1991,1,84,22760,22760,29332
+Iraq,Middle East,1991,3,19,1743,1743,2211
+Iraq,Middle East,1992,1,38,347,347,838
+Iraq,Middle East,1992,2,7,345,345,345
+Iraq,Middle East,1992,3,12,158,158,252
+Iraq,Middle East,1993,1,33,115,115,245
+Iraq,Middle East,1993,2,8,125,125,167
+Iraq,Middle East,1993,3,4,133,103,173
+Iraq,Middle East,1994,1,20,249,249,251
+Iraq,Middle East,1994,2,17,708,708,1006
+Iraq,Middle East,1994,3,8,53,53,70
+Iraq,Middle East,1995,1,53,779,779,1144
+Iraq,Middle East,1995,2,31,668,668,1024
+Iraq,Middle East,1995,3,7,109,109,237
+Iraq,Middle East,1996,1,55,609,609,634
+Iraq,Middle East,1996,2,10,130,130,265
+Iraq,Middle East,1996,3,12,120,109,333
+Iraq,Middle East,1997,1,59,1336,1336,2446
+Iraq,Middle East,1997,2,22,328,328,372
+Iraq,Middle East,1997,3,1,0,0,1
+Iraq,Middle East,1998,1,15,51,51,139
+Iraq,Middle East,1998,2,1,3,3,3
+Iraq,Middle East,1998,3,2,43,43,43
+Iraq,Middle East,1999,1,11,274,274,281
+Iraq,Middle East,1999,3,10,37,37,659
+Iraq,Middle East,2000,1,3,54,54,60
+Iraq,Middle East,2000,2,6,132,132,145
+Iraq,Middle East,2000,3,4,38,38,47
+Iraq,Middle East,2001,1,30,69,69,78
+Iraq,Middle East,2001,2,1,20,20,43
+Iraq,Middle East,2002,1,23,53,53,68
+Iraq,Middle East,2002,2,4,85,85,160
+Iraq,Middle East,2003,1,109,7943,7943,13831
+Iraq,Middle East,2003,2,7,66,62,316
+Iraq,Middle East,2003,3,2,26,4,26
+Iraq,Middle East,2004,1,301,4132,4119,6180
+Iraq,Middle East,2004,2,11,126,117,165
+Iraq,Middle East,2004,3,48,135,135,150
+Iraq,Middle East,2005,1,427,2631,2561,3588
+Iraq,Middle East,2005,2,1,1,1,1
+Iraq,Middle East,2005,3,90,903,897,1024
+Iraq,Middle East,2006,1,465,3956,3225,4156
+Iraq,Middle East,2006,2,1,2,2,2
+Iraq,Middle East,2006,3,85,668,573,851
+Iraq,Middle East,2007,1,355,2241,2069,2521
+Iraq,Middle East,2007,2,9,148,148,148
+Iraq,Middle East,2007,3,103,2124,1566,2281
+Iraq,Middle East,2008,1,339,2265,2218,3063
+Iraq,Middle East,2008,3,78,526,510,542
+Iraq,Middle East,2009,1,228,1064,938,1099
+Iraq,Middle East,2009,3,137,671,553,699
+Iraq,Middle East,2010,1,252,1120,941,1171
+Iraq,Middle East,2010,3,116,738,602,773
+Iraq,Middle East,2011,1,160,1043,916,1313
+Iraq,Middle East,2011,3,32,322,300,341
+Iraq,Middle East,2012,1,148,638,560,671
+Iraq,Middle East,2012,3,110,769,714,772
+Iraq,Middle East,2013,1,333,1885,1736,1941
+Iraq,Middle East,2013,2,3,13,13,14
+Iraq,Middle East,2013,3,172,2130,2046,2192
+Iraq,Middle East,2014,1,657,13168,12484,14404
+Iraq,Middle East,2014,2,6,64,64,64
+Iraq,Middle East,2014,3,133,3205,2875,3463
+Iraq,Middle East,2015,1,567,10138,10095,11541
+Iraq,Middle East,2015,2,1,26,26,26
+Iraq,Middle East,2015,3,119,1139,1087,1195
+Iraq,Middle East,2016,1,566,9630,9412,10067
+Iraq,Middle East,2016,3,163,2403,2353,2646
+Iraq,Middle East,2017,1,557,10248,9999,12390
+Iraq,Middle East,2017,3,61,1189,1189,1239
+Iraq,Middle East,2018,1,231,1294,1276,1338
+Iraq,Middle East,2018,3,43,174,174,188
+Iraq,Middle East,2019,1,270,824,823,885
+Iraq,Middle East,2019,3,31,173,126,230
+Iraq,Middle East,2020,1,256,905,867,950
+Iraq,Middle East,2020,3,26,56,40,63
+Iraq,Middle East,2021,1,318,874,796,1069
+Iraq,Middle East,2021,3,55,153,129,193
+Iraq,Middle East,2022,1,376,1025,1016,1054
+Iraq,Middle East,2022,3,4,14,14,14
+Iraq,Middle East,2023,1,245,483,483,599
+Iraq,Middle East,2023,3,4,29,29,29
+Iraq,Middle East,2024,1,284,431,424,592
+Iraq,Middle East,2024,3,3,9,9,9
+Iraq,Middle East,2025,1,86,132,128,175
+Iraq,Middle East,2025,3,5,5,5,5
+Israel,Middle East,1989,1,7,13,13,13
+Israel,Middle East,1989,3,51,80,80,84
+Israel,Middle East,1990,1,15,20,20,24
+Israel,Middle East,1990,3,22,23,23,27
+Israel,Middle East,1991,1,17,27,27,29
+Israel,Middle East,1991,2,2,2,2,2
+Israel,Middle East,1991,3,18,18,18,18
+Israel,Middle East,1992,1,41,59,58,62
+Israel,Middle East,1992,2,2,2,2,2
+Israel,Middle East,1992,3,12,11,11,13
+Israel,Middle East,1993,1,48,73,73,74
+Israel,Middle East,1993,3,13,15,15,16
+Israel,Middle East,1994,1,31,59,56,60
+Israel,Middle East,1994,3,21,57,57,59
+Israel,Middle East,1995,1,17,57,57,59
+Israel,Middle East,1995,3,7,21,21,21
+Israel,Middle East,1996,1,19,75,73,78
+Israel,Middle East,1996,3,6,57,57,72
+Israel,Middle East,1997,1,2,1,1,3
+Israel,Middle East,1997,3,3,24,24,24
+Israel,Middle East,1998,1,3,5,5,5
+Israel,Middle East,1998,3,1,1,1,1
+Israel,Middle East,1999,1,1,2,2,2
+Israel,Middle East,1999,3,1,0,0,2
+Israel,Middle East,2000,1,55,102,99,105
+Israel,Middle East,2000,3,5,7,7,9
+Israel,Middle East,2001,1,139,253,247,275
+Israel,Middle East,2001,3,40,103,100,126
+Israel,Middle East,2002,1,286,627,620,683
+Israel,Middle East,2002,2,1,2,2,2
+Israel,Middle East,2002,3,90,263,263,292
+Israel,Middle East,2003,1,111,314,314,333
+Israel,Middle East,2003,3,41,154,154,162
+Israel,Middle East,2004,1,196,431,410,487
+Israel,Middle East,2004,3,73,91,90,146
+Israel,Middle East,2005,1,70,146,131,159
+Israel,Middle East,2005,3,47,68,67,82
+Israel,Middle East,2006,1,216,477,444,547
+Israel,Middle East,2006,2,22,36,36,46
+Israel,Middle East,2006,3,33,44,44,59
+Israel,Middle East,2007,1,145,286,285,316
+Israel,Middle East,2007,2,75,235,233,254
+Israel,Middle East,2007,3,19,17,17,26
+Israel,Middle East,2008,1,143,708,619,757
+Israel,Middle East,2008,2,3,18,16,18
+Israel,Middle East,2008,3,10,12,12,12
+Israel,Middle East,2009,1,146,709,611,880
+Israel,Middle East,2009,2,1,28,28,28
+Israel,Middle East,2009,3,6,14,14,14
+Israel,Middle East,2010,1,38,65,65,70
+Israel,Middle East,2010,3,4,10,10,10
+Israel,Middle East,2011,1,50,101,101,101
+Israel,Middle East,2011,3,1,1,1,1
+Israel,Middle East,2012,1,143,252,252,261
+Israel,Middle East,2012,3,1,1,1,1
+Israel,Middle East,2013,1,10,12,12,12
+Israel,Middle East,2014,1,915,2409,2397,2412
+Israel,Middle East,2014,3,5,3,3,8
+Israel,Middle East,2015,1,9,10,10,15
+Israel,Middle East,2015,3,4,7,7,7
+Israel,Middle East,2016,1,6,7,7,8
+Israel,Middle East,2016,3,6,5,5,7
+Israel,Middle East,2017,1,7,24,24,24
+Israel,Middle East,2017,3,2,2,2,2
+Israel,Middle East,2018,1,40,67,67,78
+Israel,Middle East,2018,3,12,11,10,12
+Israel,Middle East,2019,1,40,80,80,88
+Israel,Middle East,2019,3,4,3,3,5
+Israel,Middle East,2020,1,4,7,7,7
+Israel,Middle East,2020,3,3,3,3,3
+Israel,Middle East,2021,1,99,273,273,273
+Israel,Middle East,2021,3,8,8,8,8
+Israel,Middle East,2022,1,44,97,94,97
+Israel,Middle East,2022,3,3,3,3,3
+Israel,Middle East,2023,1,1385,26816,26699,26922
+Israel,Middle East,2023,3,43,719,717,729
+Israel,Middle East,2024,1,3115,21571,21488,21851
+Israel,Middle East,2024,3,30,51,51,52
+Israel,Middle East,2025,1,3129,14472,13858,15151
+Israel,Middle East,2025,3,61,91,89,93
+Italy,Europe,1993,1,1,0,0,1
+Ivory Coast,Africa,1990,1,1,8,8,8
+Ivory Coast,Africa,1990,3,1,1,0,1
+Ivory Coast,Africa,1991,3,1,0,0,3
+Ivory Coast,Africa,1993,3,1,1,1,1
+Ivory Coast,Africa,1994,3,1,4,4,4
+Ivory Coast,Africa,1995,2,1,32,32,200
+Ivory Coast,Africa,1995,3,1,5,5,5
+Ivory Coast,Africa,1996,2,1,16,16,16
+Ivory Coast,Africa,1996,3,3,19,19,24
+Ivory Coast,Africa,1998,3,1,0,0,1
+Ivory Coast,Africa,1999,3,2,0,0,2
+Ivory Coast,Africa,2000,2,2,31,31,31
+Ivory Coast,Africa,2000,3,4,101,101,121
+Ivory Coast,Africa,2001,2,2,2,2,2
+Ivory Coast,Africa,2002,1,27,677,581,677
+Ivory Coast,Africa,2002,2,5,48,20,48
+Ivory Coast,Africa,2002,3,16,338,331,389
+Ivory Coast,Africa,2003,1,19,140,140,520
+Ivory Coast,Africa,2003,2,6,165,165,176
+Ivory Coast,Africa,2003,3,15,188,188,240
+Ivory Coast,Africa,2004,1,5,47,47,48
+Ivory Coast,Africa,2004,2,8,197,196,217
+Ivory Coast,Africa,2004,3,15,60,57,115
+Ivory Coast,Africa,2005,2,14,144,137,237
+Ivory Coast,Africa,2005,3,7,9,9,22
+Ivory Coast,Africa,2006,2,3,2,2,6
+Ivory Coast,Africa,2006,3,4,9,9,9
+Ivory Coast,Africa,2007,3,3,3,3,3
+Ivory Coast,Africa,2008,3,4,4,4,4
+Ivory Coast,Africa,2009,3,1,1,1,1
+Ivory Coast,Africa,2010,1,2,6,6,6
+Ivory Coast,Africa,2010,2,2,25,25,25
+Ivory Coast,Africa,2010,3,17,49,45,148
+Ivory Coast,Africa,2011,1,13,98,90,179
+Ivory Coast,Africa,2011,2,4,59,57,62
+Ivory Coast,Africa,2011,3,141,1099,1004,1262
+Ivory Coast,Africa,2012,2,1,2,1,2
+Ivory Coast,Africa,2012,3,4,19,19,19
+Ivory Coast,Africa,2013,3,2,4,4,6
+Ivory Coast,Africa,2016,2,1,33,33,33
+Ivory Coast,Africa,2016,3,1,16,16,16
+Ivory Coast,Africa,2020,3,1,3,3,3
+Jamaica,Americas,1989,2,1,1,0,1
+Jamaica,Americas,1994,2,1,5,5,5
+Jamaica,Americas,2001,2,20,116,116,126
+Jamaica,Americas,2002,2,7,22,22,22
+Jamaica,Americas,2024,2,5,51,5,51
+Jordan,Middle East,1992,3,1,1,1,1
+Jordan,Middle East,2005,3,1,59,59,59
+Jordan,Middle East,2015,1,1,1,1,1
+Jordan,Middle East,2016,1,4,34,34,34
+Jordan,Middle East,2016,2,1,3,3,3
+Jordan,Middle East,2024,1,1,3,3,3
+Kenya,Africa,1989,2,2,60,60,132
+Kenya,Africa,1989,3,1,3,3,3
+Kenya,Africa,1990,3,1,7,2,7
+Kenya,Africa,1991,2,2,17,17,17
+Kenya,Africa,1992,2,22,156,156,204
+Kenya,Africa,1992,3,4,3,3,4
+Kenya,Africa,1993,2,17,286,255,286
+Kenya,Africa,1993,3,1,1,1,1
+Kenya,Africa,1994,2,11,28,28,46
+Kenya,Africa,1994,3,2,6,6,6
+Kenya,Africa,1995,2,3,56,56,57
+Kenya,Africa,1995,3,1,4,4,4
+Kenya,Africa,1996,2,7,167,167,192
+Kenya,Africa,1996,3,2,3,3,3
+Kenya,Africa,1997,2,9,202,202,207
+Kenya,Africa,1997,3,2,10,10,10
+Kenya,Africa,1998,2,15,322,322,459
+Kenya,Africa,1999,1,2,18,18,20
+Kenya,Africa,1999,2,6,211,150,211
+Kenya,Africa,2000,2,15,253,253,253
+Kenya,Africa,2000,3,3,8,8,8
+Kenya,Africa,2001,1,1,10,10,10
+Kenya,Africa,2001,2,15,181,181,207
+Kenya,Africa,2001,3,2,1,1,8
+Kenya,Africa,2002,2,4,32,32,32
+Kenya,Africa,2002,3,1,13,13,13
+Kenya,Africa,2003,2,2,7,7,7
+Kenya,Africa,2004,2,4,20,20,20
+Kenya,Africa,2005,2,23,208,205,286
+Kenya,Africa,2005,3,6,7,7,32
+Kenya,Africa,2006,2,18,195,194,200
+Kenya,Africa,2006,3,4,24,24,25
+Kenya,Africa,2007,1,1,1,1,1
+Kenya,Africa,2007,2,7,65,65,65
+Kenya,Africa,2007,3,44,134,134,196
+Kenya,Africa,2008,2,63,483,483,551
+Kenya,Africa,2008,3,54,300,275,342
+Kenya,Africa,2009,2,16,130,122,133
+Kenya,Africa,2009,3,9,40,40,83
+Kenya,Africa,2010,2,28,87,87,88
+Kenya,Africa,2011,1,2,2,2,2
+Kenya,Africa,2011,2,20,133,125,156
+Kenya,Africa,2011,3,4,9,7,11
+Kenya,Africa,2012,1,19,29,29,42
+Kenya,Africa,2012,2,30,247,243,270
+Kenya,Africa,2012,3,22,33,33,71
+Kenya,Africa,2013,1,5,29,25,36
+Kenya,Africa,2013,2,40,175,167,353
+Kenya,Africa,2013,3,4,63,61,70
+Kenya,Africa,2014,1,11,42,33,68
+Kenya,Africa,2014,2,57,156,153,242
+Kenya,Africa,2014,3,17,146,145,189
+Kenya,Africa,2015,1,21,48,46,138
+Kenya,Africa,2015,2,17,167,167,221
+Kenya,Africa,2015,3,4,174,174,174
+Kenya,Africa,2016,1,22,49,49,71
+Kenya,Africa,2016,2,15,45,45,72
+Kenya,Africa,2016,3,11,36,32,44
+Kenya,Africa,2017,1,33,85,83,110
+Kenya,Africa,2017,2,24,69,69,78
+Kenya,Africa,2017,3,50,74,74,81
+Kenya,Africa,2018,1,24,69,59,147
+Kenya,Africa,2018,2,27,58,55,61
+Kenya,Africa,2018,3,18,37,37,37
+Kenya,Africa,2019,1,21,61,60,94
+Kenya,Africa,2019,2,22,97,68,101
+Kenya,Africa,2019,3,8,30,27,35
+Kenya,Africa,2020,1,37,94,94,142
+Kenya,Africa,2020,2,8,27,26,28
+Kenya,Africa,2020,3,20,30,30,30
+Kenya,Africa,2021,1,38,75,75,177
+Kenya,Africa,2021,2,11,49,49,51
+Kenya,Africa,2021,3,5,11,11,11
+Kenya,Africa,2022,1,24,72,71,149
+Kenya,Africa,2022,2,1,5,5,5
+Kenya,Africa,2022,3,6,24,24,24
+Kenya,Africa,2023,1,44,202,197,218
+Kenya,Africa,2023,3,13,22,22,41
+Kenya,Africa,2024,1,17,66,50,67
+Kenya,Africa,2024,2,7,35,35,37
+Kenya,Africa,2024,3,6,11,11,11
+Kenya,Africa,2025,1,23,44,43,94
+Kenya,Africa,2025,2,4,26,24,29
+Kenya,Africa,2025,3,4,10,10,10
+Kingdom of eSwatini (Swaziland),Africa,1989,3,2,2,2,2
+Kingdom of eSwatini (Swaziland),Africa,2019,3,3,1,1,5
+Kingdom of eSwatini (Swaziland),Africa,2020,3,2,2,1,2
+Kingdom of eSwatini (Swaziland),Africa,2021,3,11,48,22,83
+Kingdom of eSwatini (Swaziland),Africa,2022,3,2,2,1,2
+Kingdom of eSwatini (Swaziland),Africa,2023,3,2,3,3,3
+Kingdom of eSwatini (Swaziland),Africa,2025,3,1,1,0,1
+Kuwait,Middle East,1990,1,11,1058,1058,1058
+Kuwait,Middle East,1990,3,8,271,271,572
+Kuwait,Middle East,1991,1,14,446,403,667
+Kuwait,Middle East,1991,3,5,14,14,259
+Kuwait,Middle East,1996,3,1,1,1,1
+Kuwait,Middle East,2015,3,1,26,26,26
+Kyrgyzstan,Asia,1999,1,2,14,14,15
+Kyrgyzstan,Asia,2000,1,17,174,144,175
+Kyrgyzstan,Asia,2006,1,3,6,6,9
+Kyrgyzstan,Asia,2010,2,25,44,44,468
+Kyrgyzstan,Asia,2015,1,1,1,1,1
+Kyrgyzstan,Asia,2021,1,3,40,40,40
+Kyrgyzstan,Asia,2022,1,27,63,59,65
+Kyrgyzstan,Asia,2022,3,5,5,5,5
+Laos,Asia,1989,1,1,30,30,30
+Laos,Asia,1990,1,5,249,45,249
+Laos,Asia,1990,3,1,6,6,6
+Laos,Asia,1993,3,1,3,3,3
+Laos,Asia,1997,3,1,2,2,2
+Laos,Asia,1999,3,1,2,2,2
+Laos,Asia,2000,1,1,5,5,5
+Laos,Asia,2000,3,1,2,2,2
+Laos,Asia,2002,3,2,4,4,4
+Laos,Asia,2003,3,3,5,5,5
+Laos,Asia,2004,3,3,4,4,4
+Laos,Asia,2006,3,4,73,70,73
+Lebanon,Middle East,1989,1,159,780,671,985
+Lebanon,Middle East,1989,2,51,317,307,359
+Lebanon,Middle East,1990,1,18,765,462,891
+Lebanon,Middle East,1990,2,71,1138,1039,1414
+Lebanon,Middle East,1991,1,17,45,45,48
+Lebanon,Middle East,1991,2,12,23,23,27
+Lebanon,Middle East,1992,1,34,102,102,107
+Lebanon,Middle East,1992,2,20,30,30,36
+Lebanon,Middle East,1993,1,59,137,137,202
+Lebanon,Middle East,1993,2,19,26,19,28
+Lebanon,Middle East,1993,3,2,2,2,2
+Lebanon,Middle East,1994,1,37,95,84,133
+Lebanon,Middle East,1994,2,21,48,48,49
+Lebanon,Middle East,1994,3,1,1,1,1
+Lebanon,Middle East,1995,1,46,90,87,104
+Lebanon,Middle East,1995,2,26,36,36,43
+Lebanon,Middle East,1996,1,40,95,95,102
+Lebanon,Middle East,1996,2,16,19,19,19
+Lebanon,Middle East,1996,3,3,102,102,108
+Lebanon,Middle East,1997,1,49,89,89,97
+Lebanon,Middle East,1997,2,13,16,16,19
+Lebanon,Middle East,1997,3,1,0,0,8
+Lebanon,Middle East,1998,1,34,54,54,56
+Lebanon,Middle East,1998,2,16,31,31,33
+Lebanon,Middle East,1998,3,1,0,0,6
+Lebanon,Middle East,1999,1,25,43,43,44
+Lebanon,Middle East,1999,2,16,31,29,31
+Lebanon,Middle East,2000,1,14,29,25,29
+Lebanon,Middle East,2000,2,18,29,28,29
+Lebanon,Middle East,2000,3,1,1,1,1
+Lebanon,Middle East,2001,1,4,7,7,7
+Lebanon,Middle East,2002,1,1,0,0,1
+Lebanon,Middle East,2003,1,1,1,1,1
+Lebanon,Middle East,2005,1,3,3,3,3
+Lebanon,Middle East,2006,1,244,1189,1175,1351
+Lebanon,Middle East,2006,3,2,5,1,5
+Lebanon,Middle East,2008,2,5,38,23,64
+Lebanon,Middle East,2011,3,2,4,4,4
+Lebanon,Middle East,2012,2,5,52,52,55
+Lebanon,Middle East,2012,3,1,1,1,1
+Lebanon,Middle East,2013,1,2,2,2,2
+Lebanon,Middle East,2013,2,25,130,125,147
+Lebanon,Middle East,2013,3,1,47,47,47
+Lebanon,Middle East,2014,1,14,140,140,142
+Lebanon,Middle East,2014,2,27,91,91,102
+Lebanon,Middle East,2015,1,12,79,45,138
+Lebanon,Middle East,2015,2,7,121,86,162
+Lebanon,Middle East,2016,1,7,17,17,18
+Lebanon,Middle East,2016,2,5,34,34,35
+Lebanon,Middle East,2016,3,1,5,5,9
+Lebanon,Middle East,2017,1,15,74,73,100
+Lebanon,Middle East,2017,2,5,223,223,223
+Lebanon,Middle East,2018,1,1,2,2,2
+Lebanon,Middle East,2020,1,4,20,20,20
+Lebanon,Middle East,2023,1,39,123,123,124
+Lebanon,Middle East,2024,1,1114,4339,3985,5160
+Lebanon,Middle East,2025,1,211,347,347,349
+Lesotho,Africa,1998,1,5,78,78,78
+Liberia,Africa,1989,1,4,27,27,27
+Liberia,Africa,1989,3,2,18,18,18
+Liberia,Africa,1990,1,41,339,339,423
+Liberia,Africa,1990,2,5,45,45,102
+Liberia,Africa,1990,3,92,3345,3345,3754
+Liberia,Africa,1991,2,3,306,306,306
+Liberia,Africa,1991,3,16,272,272,275
+Liberia,Africa,1992,2,12,55,55,1555
+Liberia,Africa,1992,3,14,398,398,554
+Liberia,Africa,1993,1,1,5,5,5
+Liberia,Africa,1993,2,7,108,108,108
+Liberia,Africa,1993,3,39,2560,2560,2784
+Liberia,Africa,1994,2,13,489,488,609
+Liberia,Africa,1994,3,79,3678,3678,4556
+Liberia,Africa,1995,2,4,23,23,23
+Liberia,Africa,1995,3,48,2267,2267,2306
+Liberia,Africa,1996,2,16,2000,347,3000
+Liberia,Africa,1996,3,15,1077,1077,1082
+Liberia,Africa,1997,3,3,13,13,13
+Liberia,Africa,1998,3,1,13,13,13
+Liberia,Africa,1999,3,3,70,70,70
+Liberia,Africa,2000,1,3,57,57,57
+Liberia,Africa,2000,3,2,44,44,44
+Liberia,Africa,2001,1,13,341,341,351
+Liberia,Africa,2001,3,15,140,140,140
+Liberia,Africa,2002,1,24,492,391,517
+Liberia,Africa,2002,3,19,1767,1767,1767
+Liberia,Africa,2003,1,34,1787,1787,1887
+Liberia,Africa,2003,3,19,1494,1494,1494
+Liberia,Africa,2019,3,1,1,1,1
+Liberia,Africa,2020,3,2,2,2,2
+Liberia,Africa,2024,3,1,1,1,1
+Libya,Africa,2008,2,1,6,6,6
+Libya,Africa,2011,1,228,3762,3722,6285
+Libya,Africa,2011,3,7,152,152,168
+Libya,Africa,2012,1,1,1,1,1
+Libya,Africa,2012,2,18,377,377,405
+Libya,Africa,2013,1,15,31,17,61
+Libya,Africa,2013,2,3,5,5,5
+Libya,Africa,2014,1,26,286,286,288
+Libya,Africa,2014,2,83,1169,1160,1251
+Libya,Africa,2015,1,28,275,273,312
+Libya,Africa,2015,2,111,1201,1129,1251
+Libya,Africa,2015,3,22,118,115,125
+Libya,Africa,2016,1,111,1742,1671,2784
+Libya,Africa,2016,2,67,591,554,726
+Libya,Africa,2016,3,6,16,16,16
+Libya,Africa,2017,1,18,404,403,458
+Libya,Africa,2017,2,61,691,602,818
+Libya,Africa,2017,3,1,1,1,1
+Libya,Africa,2018,1,7,44,44,45
+Libya,Africa,2018,2,113,620,588,770
+Libya,Africa,2018,3,3,6,6,6
+Libya,Africa,2019,1,164,1631,1424,1707
+Libya,Africa,2019,2,19,152,85,161
+Libya,Africa,2019,3,3,3,2,3
+Libya,Africa,2020,1,127,668,564,784
+Libya,Africa,2020,2,2,17,10,17
+Libya,Africa,2020,3,2,5,5,5
+Libya,Africa,2021,1,6,10,10,13
+Libya,Africa,2021,2,1,2,2,2
+Libya,Africa,2022,1,3,2,2,6
+Libya,Africa,2022,2,4,11,11,11
+Libya,Africa,2023,1,1,2,2,2
+Libya,Africa,2024,1,1,2,2,3
+Madagascar (Malagasy),Africa,2002,2,32,79,79,79
+Madagascar (Malagasy),Africa,2009,2,6,82,55,119
+Madagascar (Malagasy),Africa,2009,3,1,31,28,50
+Madagascar (Malagasy),Africa,2012,3,3,15,15,15
+Madagascar (Malagasy),Africa,2017,3,1,1,1,1
+Madagascar (Malagasy),Africa,2019,3,3,3,3,14
+Madagascar (Malagasy),Africa,2020,3,1,23,3,23
+Malaysia,Asia,2013,1,13,70,68,87
+Malaysia,Asia,2013,3,1,0,0,1
+Malaysia,Asia,2017,1,1,1,1,1
+Mali,Africa,1990,1,7,457,457,467
+Mali,Africa,1990,3,8,125,125,262
+Mali,Africa,1991,1,7,71,15,150
+Mali,Africa,1991,3,4,176,176,204
+Mali,Africa,1992,1,3,9,9,9
+Mali,Africa,1992,3,5,77,77,119
+Mali,Africa,1993,3,1,0,0,3
+Mali,Africa,1994,1,10,106,106,106
+Mali,Africa,1994,2,1,30,30,30
+Mali,Africa,1994,3,30,593,593,1454
+Mali,Africa,1995,1,3,9,9,15
+Mali,Africa,1995,3,1,2,2,2
+Mali,Africa,1997,2,1,22,22,22
+Mali,Africa,1999,2,4,59,59,77
+Mali,Africa,2002,2,1,5,5,5
+Mali,Africa,2004,2,2,20,20,20
+Mali,Africa,2005,1,1,12,12,14
+Mali,Africa,2007,1,8,39,39,39
+Mali,Africa,2008,1,9,112,112,127
+Mali,Africa,2008,3,1,1,1,1
+Mali,Africa,2009,1,8,126,93,132
+Mali,Africa,2009,3,1,1,1,1
+Mali,Africa,2010,1,2,28,26,40
+Mali,Africa,2011,1,3,22,22,22
+Mali,Africa,2011,3,1,1,1,1
+Mali,Africa,2012,1,22,218,209,579
+Mali,Africa,2012,2,13,118,118,133
+Mali,Africa,2012,3,8,23,23,23
+Mali,Africa,2013,1,73,823,823,1016
+Mali,Africa,2013,2,2,28,28,28
+Mali,Africa,2013,3,8,30,30,30
+Mali,Africa,2014,1,21,193,193,235
+Mali,Africa,2014,2,7,95,95,158
+Mali,Africa,2014,3,2,3,1,3
+Mali,Africa,2015,1,47,185,182,253
+Mali,Africa,2015,2,6,69,61,91
+Mali,Africa,2015,3,2,2,2,2
+Mali,Africa,2016,1,38,100,100,126
+Mali,Africa,2016,2,11,68,67,114
+Mali,Africa,2016,3,4,30,30,51
+Mali,Africa,2017,1,95,383,374,486
+Mali,Africa,2017,2,17,176,165,336
+Mali,Africa,2017,3,15,53,53,68
+Mali,Africa,2018,1,103,521,489,590
+Mali,Africa,2018,2,45,209,202,270
+Mali,Africa,2018,3,88,551,488,641
+Mali,Africa,2019,1,116,603,595,761
+Mali,Africa,2019,2,27,169,164,254
+Mali,Africa,2019,3,56,455,423,512
+Mali,Africa,2020,1,128,583,556,756
+Mali,Africa,2020,2,36,448,431,455
+Mali,Africa,2020,3,70,512,445,525
+Mali,Africa,2021,1,131,726,688,789
+Mali,Africa,2021,2,48,345,342,475
+Mali,Africa,2021,3,36,216,202,274
+Mali,Africa,2022,1,232,1440,1422,1682
+Mali,Africa,2022,2,72,755,750,1095
+Mali,Africa,2022,3,105,1461,1368,1685
+Mali,Africa,2023,1,184,1238,1225,1588
+Mali,Africa,2023,2,35,375,369,490
+Mali,Africa,2023,3,101,505,493,819
+Mali,Africa,2024,1,224,1008,984,1317
+Mali,Africa,2024,2,39,274,274,299
+Mali,Africa,2024,3,184,619,525,1028
+Mali,Africa,2025,1,337,1357,1312,1835
+Mali,Africa,2025,2,30,168,163,192
+Mali,Africa,2025,3,139,632,587,723
+Malta,Europe,1995,1,1,0,0,1
+Malta,Europe,2025,3,1,0,0,2
+Mauritania,Africa,1989,2,5,102,102,502
+Mauritania,Africa,1989,3,10,26,24,31
+Mauritania,Africa,1990,3,6,29,29,229
+Mauritania,Africa,1992,3,1,0,0,1
+Mauritania,Africa,2007,3,1,4,4,4
+Mauritania,Africa,2008,1,1,12,12,12
+Mauritania,Africa,2009,3,1,1,1,1
+Mauritania,Africa,2010,1,1,1,1,1
+Mauritania,Africa,2011,1,5,12,8,32
+Mauritania,Africa,2011,3,1,1,1,1
+Mauritania,Africa,2012,3,1,1,1,1
+Mauritania,Africa,2019,3,1,1,1,1
+Mauritania,Africa,2020,3,1,0,0,1
+Mauritania,Africa,2023,1,2,6,6,6
+Mauritania,Africa,2024,1,1,3,3,3
+Mexico,Americas,1989,3,2,3,3,3
+Mexico,Americas,1990,3,3,4,4,8
+Mexico,Americas,1992,2,2,15,15,15
+Mexico,Americas,1992,3,1,1,1,1
+Mexico,Americas,1993,2,3,34,34,34
+Mexico,Americas,1994,1,10,145,145,445
+Mexico,Americas,1994,2,1,5,5,5
+Mexico,Americas,1994,3,1,3,3,3
+Mexico,Americas,1995,1,2,4,4,4
+Mexico,Americas,1995,2,1,1,1,1
+Mexico,Americas,1995,3,2,17,17,40
+Mexico,Americas,1996,1,15,43,43,76
+Mexico,Americas,1997,1,4,10,10,10
+Mexico,Americas,1997,3,2,48,48,48
+Mexico,Americas,1998,1,4,6,6,6
+Mexico,Americas,1998,3,1,1,1,1
+Mexico,Americas,2002,2,2,27,27,27
+Mexico,Americas,2002,3,1,0,0,1
+Mexico,Americas,2003,3,1,3,3,3
+Mexico,Americas,2004,2,30,219,219,219
+Mexico,Americas,2004,3,1,1,1,1
+Mexico,Americas,2005,2,12,204,204,621
+Mexico,Americas,2006,2,39,669,669,979
+Mexico,Americas,2006,3,1,1,1,1
+Mexico,Americas,2007,2,1407,1971,1964,2368
+Mexico,Americas,2007,3,3,7,7,7
+Mexico,Americas,2008,2,391,3779,3772,3978
+Mexico,Americas,2008,3,2,14,14,14
+Mexico,Americas,2009,2,607,5634,5530,5666
+Mexico,Americas,2009,3,9,8,8,15
+Mexico,Americas,2010,2,3209,6199,6180,6628
+Mexico,Americas,2010,3,14,98,98,98
+Mexico,Americas,2011,2,362,4544,4454,4975
+Mexico,Americas,2011,3,11,377,345,628
+Mexico,Americas,2012,2,246,5902,5823,6102
+Mexico,Americas,2012,3,20,58,57,66
+Mexico,Americas,2013,2,186,4456,4351,4488
+Mexico,Americas,2013,3,7,24,24,26
+Mexico,Americas,2014,2,171,3319,3319,3997
+Mexico,Americas,2014,3,12,38,38,42
+Mexico,Americas,2015,2,251,4511,3798,4590
+Mexico,Americas,2015,3,7,16,16,30
+Mexico,Americas,2016,2,185,4304,4304,5226
+Mexico,Americas,2016,3,2,2,2,2
+Mexico,Americas,2017,2,341,9713,9712,9840
+Mexico,Americas,2017,3,7,9,7,10
+Mexico,Americas,2018,2,701,11224,10911,13080
+Mexico,Americas,2018,3,13,23,23,25
+Mexico,Americas,2019,2,1017,10481,10450,12130
+Mexico,Americas,2019,3,8,7,7,8
+Mexico,Americas,2020,2,2024,13423,3942,14038
+Mexico,Americas,2020,3,10,11,11,11
+Mexico,Americas,2021,2,3725,15067,5507,16624
+Mexico,Americas,2021,3,23,56,56,56
+Mexico,Americas,2022,2,2127,12468,3256,13585
+Mexico,Americas,2022,3,52,86,85,86
+Mexico,Americas,2023,2,2726,10851,3733,11676
+Mexico,Americas,2023,3,22,48,48,50
+Mexico,Americas,2024,2,2620,10918,3095,11069
+Mexico,Americas,2024,3,67,118,94,133
+Mexico,Americas,2025,2,2938,7827,2679,8007
+Mexico,Americas,2025,3,50,77,41,81
+Moldova,Europe,1992,1,77,585,316,632
+Morocco,Africa,1989,1,6,207,207,378
+Morocco,Africa,1991,1,2,19,19,21
+Morocco,Africa,2003,3,2,34,34,34
+Morocco,Africa,2011,3,1,17,17,17
+Morocco,Africa,2020,1,1,2,2,2
+Morocco,Africa,2021,1,7,6,6,34
+Morocco,Africa,2022,1,4,14,14,14
+Morocco,Africa,2023,1,2,5,5,5
+Morocco,Africa,2024,1,2,7,7,7
+Morocco,Africa,2025,1,2,7,7,7
+Mozambique,Africa,1989,1,126,1610,1570,4211
+Mozambique,Africa,1989,3,34,516,511,525
+Mozambique,Africa,1990,1,24,1577,327,1577
+Mozambique,Africa,1990,3,20,182,182,248
+Mozambique,Africa,1991,1,17,1326,365,2359
+Mozambique,Africa,1991,2,4,88,88,119
+Mozambique,Africa,1991,3,37,547,547,579
+Mozambique,Africa,1992,1,11,309,309,445
+Mozambique,Africa,1992,3,23,212,212,328
+Mozambique,Africa,1993,3,2,2,2,2
+Mozambique,Africa,1994,3,2,2,2,2
+Mozambique,Africa,1995,3,1,1,1,1
+Mozambique,Africa,2004,1,1,1,1,1
+Mozambique,Africa,2005,1,1,12,12,12
+Mozambique,Africa,2005,3,1,1,1,1
+Mozambique,Africa,2010,3,1,7,7,7
+Mozambique,Africa,2012,1,1,2,2,2
+Mozambique,Africa,2013,1,15,42,29,112
+Mozambique,Africa,2013,3,3,3,3,7
+Mozambique,Africa,2014,1,12,30,22,35
+Mozambique,Africa,2014,3,1,3,3,3
+Mozambique,Africa,2016,1,25,55,46,64
+Mozambique,Africa,2016,3,6,13,12,13
+Mozambique,Africa,2017,3,3,3,3,7
+Mozambique,Africa,2018,1,15,51,45,53
+Mozambique,Africa,2018,3,33,120,119,126
+Mozambique,Africa,2019,1,45,291,261,317
+Mozambique,Africa,2019,3,79,306,279,321
+Mozambique,Africa,2020,1,87,939,645,1261
+Mozambique,Africa,2020,3,126,688,567,805
+Mozambique,Africa,2021,1,136,867,496,1179
+Mozambique,Africa,2021,3,99,1051,950,1097
+Mozambique,Africa,2022,1,109,378,212,592
+Mozambique,Africa,2022,2,6,36,16,36
+Mozambique,Africa,2022,3,153,314,238,414
+Mozambique,Africa,2023,1,57,176,85,263
+Mozambique,Africa,2023,2,3,30,25,30
+Mozambique,Africa,2023,3,42,67,43,114
+Mozambique,Africa,2024,1,37,151,108,321
+Mozambique,Africa,2024,2,11,45,33,49
+Mozambique,Africa,2024,3,137,326,268,400
+Mozambique,Africa,2025,1,54,296,198,349
+Mozambique,Africa,2025,2,4,25,19,28
+Mozambique,Africa,2025,3,126,289,229,392
+Myanmar (Burma),Asia,1989,1,33,1516,750,2125
+Myanmar (Burma),Asia,1989,3,4,18,18,18
+Myanmar (Burma),Asia,1990,1,19,536,536,560
+Myanmar (Burma),Asia,1990,2,4,234,102,266
+Myanmar (Burma),Asia,1990,3,9,26,26,31
+Myanmar (Burma),Asia,1991,1,21,777,722,897
+Myanmar (Burma),Asia,1991,2,2,355,355,355
+Myanmar (Burma),Asia,1991,3,9,243,243,247
+Myanmar (Burma),Asia,1992,1,31,1617,1582,1729
+Myanmar (Burma),Asia,1992,3,14,132,108,213
+Myanmar (Burma),Asia,1993,1,8,141,141,241
+Myanmar (Burma),Asia,1993,3,4,4,4,4
+Myanmar (Burma),Asia,1994,1,39,700,690,1158
+Myanmar (Burma),Asia,1994,2,2,8,8,8
+Myanmar (Burma),Asia,1994,3,42,86,85,86
+Myanmar (Burma),Asia,1995,1,23,324,274,680
+Myanmar (Burma),Asia,1995,2,5,1046,1046,1546
+Myanmar (Burma),Asia,1995,3,61,126,123,133
+Myanmar (Burma),Asia,1996,1,24,232,232,248
+Myanmar (Burma),Asia,1996,2,6,65,65,92
+Myanmar (Burma),Asia,1996,3,49,294,294,299
+Myanmar (Burma),Asia,1997,1,11,330,330,335
+Myanmar (Burma),Asia,1997,3,77,458,458,522
+Myanmar (Burma),Asia,1998,1,8,65,44,65
+Myanmar (Burma),Asia,1998,2,7,86,86,96
+Myanmar (Burma),Asia,1998,3,110,430,430,436
+Myanmar (Burma),Asia,1999,1,9,52,52,55
+Myanmar (Burma),Asia,1999,2,1,7,7,7
+Myanmar (Burma),Asia,1999,3,119,310,305,310
+Myanmar (Burma),Asia,2000,1,16,215,213,215
+Myanmar (Burma),Asia,2000,2,1,70,70,250
+Myanmar (Burma),Asia,2000,3,156,463,463,473
+Myanmar (Burma),Asia,2001,1,24,227,227,227
+Myanmar (Burma),Asia,2001,2,7,53,38,60
+Myanmar (Burma),Asia,2001,3,62,107,107,119
+Myanmar (Burma),Asia,2002,1,42,293,290,370
+Myanmar (Burma),Asia,2002,3,58,250,239,282
+Myanmar (Burma),Asia,2003,1,9,52,52,59
+Myanmar (Burma),Asia,2003,2,1,9,9,9
+Myanmar (Burma),Asia,2003,3,55,211,211,218
+Myanmar (Burma),Asia,2004,1,18,63,61,66
+Myanmar (Burma),Asia,2004,3,66,114,114,116
+Myanmar (Burma),Asia,2005,1,18,141,122,146
+Myanmar (Burma),Asia,2005,2,6,110,102,140
+Myanmar (Burma),Asia,2005,3,57,198,191,205
+Myanmar (Burma),Asia,2006,1,29,258,223,265
+Myanmar (Burma),Asia,2006,2,1,2,2,2
+Myanmar (Burma),Asia,2006,3,83,192,189,208
+Myanmar (Burma),Asia,2007,1,31,366,366,379
+Myanmar (Burma),Asia,2007,2,13,45,45,45
+Myanmar (Burma),Asia,2007,3,133,293,221,401
+Myanmar (Burma),Asia,2008,1,14,46,46,49
+Myanmar (Burma),Asia,2008,2,1,1,1,1
+Myanmar (Burma),Asia,2008,3,50,55,54,69
+Myanmar (Burma),Asia,2009,1,21,205,173,417
+Myanmar (Burma),Asia,2009,3,14,20,18,20
+Myanmar (Burma),Asia,2010,1,33,160,144,164
+Myanmar (Burma),Asia,2010,3,17,25,25,25
+Myanmar (Burma),Asia,2011,1,207,720,702,2220
+Myanmar (Burma),Asia,2011,3,58,91,91,95
+Myanmar (Burma),Asia,2012,1,50,732,706,2228
+Myanmar (Burma),Asia,2012,2,10,134,124,160
+Myanmar (Burma),Asia,2012,3,17,105,88,121
+Myanmar (Burma),Asia,2013,1,62,281,270,302
+Myanmar (Burma),Asia,2013,2,8,50,50,101
+Myanmar (Burma),Asia,2013,3,16,27,26,37
+Myanmar (Burma),Asia,2014,1,29,211,151,422
+Myanmar (Burma),Asia,2014,2,2,2,2,2
+Myanmar (Burma),Asia,2014,3,4,43,13,67
+Myanmar (Burma),Asia,2015,1,179,675,673,3227
+Myanmar (Burma),Asia,2015,3,19,30,30,33
+Myanmar (Burma),Asia,2016,1,41,126,123,352
+Myanmar (Burma),Asia,2016,3,16,57,39,57
+Myanmar (Burma),Asia,2017,1,40,531,531,566
+Myanmar (Burma),Asia,2017,3,48,1864,1739,1989
+Myanmar (Burma),Asia,2018,1,67,118,88,249
+Myanmar (Burma),Asia,2018,3,4,4,4,4
+Myanmar (Burma),Asia,2019,1,136,563,435,1140
+Myanmar (Burma),Asia,2019,3,12,24,16,37
+Myanmar (Burma),Asia,2020,1,70,197,185,274
+Myanmar (Burma),Asia,2020,3,7,10,10,10
+Myanmar (Burma),Asia,2021,1,539,1073,946,5496
+Myanmar (Burma),Asia,2021,3,318,708,708,739
+Myanmar (Burma),Asia,2022,1,1262,2054,1876,10659
+Myanmar (Burma),Asia,2022,2,1,5,5,5
+Myanmar (Burma),Asia,2022,3,286,702,702,751
+Myanmar (Burma),Asia,2023,1,1808,2464,2357,9612
+Myanmar (Burma),Asia,2023,3,282,609,609,614
+Myanmar (Burma),Asia,2024,1,931,2352,2307,4564
+Myanmar (Burma),Asia,2024,3,165,544,493,645
+Myanmar (Burma),Asia,2025,1,619,2109,2075,3110
+Myanmar (Burma),Asia,2025,3,91,208,205,212
+Namibia,Africa,1994,3,1,0,0,3
+Namibia,Africa,1996,3,1,2,2,2
+Namibia,Africa,1999,1,1,1,1,1
+Namibia,Africa,2000,1,7,54,54,58
+Namibia,Africa,2000,3,8,6,6,21
+Namibia,Africa,2002,3,1,0,0,5
+Nepal,Asia,1990,3,9,14,12,17
+Nepal,Asia,1991,3,1,2,2,2
+Nepal,Asia,1992,3,1,0,0,1
+Nepal,Asia,1993,3,3,3,3,6
+Nepal,Asia,1994,3,1,0,0,2
+Nepal,Asia,1995,3,1,0,0,2
+Nepal,Asia,1996,1,32,44,44,46
+Nepal,Asia,1996,3,21,33,33,35
+Nepal,Asia,1997,1,31,40,40,40
+Nepal,Asia,1997,3,6,8,8,8
+Nepal,Asia,1998,1,164,250,118,302
+Nepal,Asia,1998,3,54,107,107,111
+Nepal,Asia,1999,1,135,156,147,306
+Nepal,Asia,1999,3,109,139,139,156
+Nepal,Asia,2000,1,111,268,259,295
+Nepal,Asia,2000,3,75,97,92,109
+Nepal,Asia,2001,1,115,429,380,479
+Nepal,Asia,2001,3,114,140,140,154
+Nepal,Asia,2002,1,1256,3946,2773,4105
+Nepal,Asia,2002,3,275,486,486,498
+Nepal,Asia,2003,1,529,1341,1275,1405
+Nepal,Asia,2003,3,356,391,391,473
+Nepal,Asia,2004,1,836,1880,1848,2040
+Nepal,Asia,2004,3,524,576,576,677
+Nepal,Asia,2005,1,374,1104,1100,1169
+Nepal,Asia,2005,3,275,295,295,354
+Nepal,Asia,2006,1,116,457,452,477
+Nepal,Asia,2006,3,99,109,107,126
+Nepal,Asia,2007,2,4,30,30,33
+Nepal,Asia,2007,3,16,1,1,32
+Nepal,Asia,2008,3,9,0,0,17
+Nepal,Asia,2009,1,2,9,7,9
+Nepal,Asia,2022,3,1,1,1,1
+Nepal,Asia,2025,3,1,1,1,1
+Netherlands,Europe,1990,1,1,2,2,2
+Netherlands,Europe,2015,1,1,0,0,1
+Nicaragua,Americas,1989,1,21,526,526,533
+Nicaragua,Americas,1990,1,6,39,39,43
+Niger,Africa,1989,3,1,170,170,170
+Niger,Africa,1990,3,2,200,63,603
+Niger,Africa,1991,1,8,40,40,150
+Niger,Africa,1991,3,1,0,0,3
+Niger,Africa,1992,1,11,29,29,29
+Niger,Africa,1993,1,1,6,6,20
+Niger,Africa,1994,1,9,50,50,90
+Niger,Africa,1994,3,2,0,0,7
+Niger,Africa,1995,1,5,36,34,36
+Niger,Africa,1995,3,2,31,31,31
+Niger,Africa,1996,1,3,14,14,54
+Niger,Africa,1997,1,7,69,69,102
+Niger,Africa,1997,2,1,12,12,12
+Niger,Africa,1998,3,2,147,147,148
+Niger,Africa,2004,1,1,4,4,4
+Niger,Africa,2007,1,15,81,81,97
+Niger,Africa,2007,3,7,17,17,37
+Niger,Africa,2008,1,10,47,47,104
+Niger,Africa,2008,2,1,12,12,12
+Niger,Africa,2008,3,2,9,9,9
+Niger,Africa,2012,1,1,1,1,1
+Niger,Africa,2013,1,6,31,31,31
+Niger,Africa,2014,2,2,5,5,5
+Niger,Africa,2015,1,26,368,328,535
+Niger,Africa,2015,2,1,6,6,6
+Niger,Africa,2015,3,16,159,159,161
+Niger,Africa,2016,1,13,274,274,281
+Niger,Africa,2016,3,5,25,25,25
+Niger,Africa,2017,1,12,234,234,241
+Niger,Africa,2017,3,4,14,14,14
+Niger,Africa,2018,1,13,76,73,115
+Niger,Africa,2018,2,4,29,29,51
+Niger,Africa,2018,3,8,76,73,87
+Niger,Africa,2019,1,33,300,297,339
+Niger,Africa,2019,3,39,154,151,164
+Niger,Africa,2020,1,32,537,513,578
+Niger,Africa,2020,3,36,283,280,354
+Niger,Africa,2021,1,39,459,317,549
+Niger,Africa,2021,2,4,105,104,115
+Niger,Africa,2021,3,35,566,506,581
+Niger,Africa,2022,1,53,516,394,569
+Niger,Africa,2022,2,4,52,52,52
+Niger,Africa,2022,3,16,96,92,111
+Niger,Africa,2023,1,60,337,281,715
+Niger,Africa,2023,2,4,21,21,21
+Niger,Africa,2023,3,33,155,145,174
+Niger,Africa,2024,1,58,952,829,1366
+Niger,Africa,2024,2,1,40,40,40
+Niger,Africa,2024,3,29,243,212,257
+Niger,Africa,2025,1,88,724,696,862
+Niger,Africa,2025,3,49,393,386,415
+Nigeria,Africa,1990,2,1,9,9,9
+Nigeria,Africa,1990,3,1,80,80,80
+Nigeria,Africa,1991,2,4,380,330,1600
+Nigeria,Africa,1992,2,11,942,711,3315
+Nigeria,Africa,1992,3,1,1,1,1
+Nigeria,Africa,1993,2,6,1182,1182,1187
+Nigeria,Africa,1993,3,2,3,3,3
+Nigeria,Africa,1994,2,2,34,24,34
+Nigeria,Africa,1994,3,14,56,56,112
+Nigeria,Africa,1995,3,1,1,1,1
+Nigeria,Africa,1996,2,2,82,42,82
+Nigeria,Africa,1996,3,3,5,5,5
+Nigeria,Africa,1997,2,18,591,591,605
+Nigeria,Africa,1997,3,2,4,4,6
+Nigeria,Africa,1998,2,18,315,315,372
+Nigeria,Africa,1998,3,13,42,42,66
+Nigeria,Africa,1999,2,23,1014,691,1139
+Nigeria,Africa,1999,3,16,2505,2505,2647
+Nigeria,Africa,2000,2,21,2062,1557,5828
+Nigeria,Africa,2000,3,9,42,35,49
+Nigeria,Africa,2001,2,16,2051,2047,4060
+Nigeria,Africa,2001,3,25,386,386,613
+Nigeria,Africa,2002,2,21,517,432,815
+Nigeria,Africa,2002,3,24,112,112,112
+Nigeria,Africa,2003,1,1,1,1,1
+Nigeria,Africa,2003,2,46,353,353,419
+Nigeria,Africa,2003,3,16,95,95,121
+Nigeria,Africa,2004,1,13,151,151,228
+Nigeria,Africa,2004,2,68,1947,1567,2169
+Nigeria,Africa,2004,3,6,38,38,90
+Nigeria,Africa,2005,2,14,221,171,228
+Nigeria,Africa,2005,3,8,12,12,28
+Nigeria,Africa,2006,2,22,221,216,358
+Nigeria,Africa,2006,3,1,10,10,10
+Nigeria,Africa,2007,2,18,152,152,154
+Nigeria,Africa,2007,3,4,5,5,5
+Nigeria,Africa,2008,2,18,286,286,290
+Nigeria,Africa,2008,3,13,146,146,150
+Nigeria,Africa,2009,1,16,405,402,841
+Nigeria,Africa,2009,2,17,114,113,160
+Nigeria,Africa,2009,3,8,14,14,17
+Nigeria,Africa,2010,1,16,18,16,31
+Nigeria,Africa,2010,2,63,869,798,1516
+Nigeria,Africa,2010,3,13,93,88,104
+Nigeria,Africa,2011,1,73,325,267,547
+Nigeria,Africa,2011,2,106,1385,1359,1936
+Nigeria,Africa,2011,3,75,121,116,287
+Nigeria,Africa,2012,1,183,811,811,1155
+Nigeria,Africa,2012,2,95,544,544,575
+Nigeria,Africa,2012,3,131,667,488,729
+Nigeria,Africa,2013,1,121,1629,1474,2081
+Nigeria,Africa,2013,2,114,918,918,1042
+Nigeria,Africa,2013,3,99,844,818,1049
+Nigeria,Africa,2014,1,149,3819,3764,4245
+Nigeria,Africa,2014,2,140,1423,1408,2050
+Nigeria,Africa,2014,3,265,5104,5003,6384
+Nigeria,Africa,2015,1,173,4637,4634,5993
+Nigeria,Africa,2015,2,97,822,767,908
+Nigeria,Africa,2015,3,235,3662,3540,4115
+Nigeria,Africa,2016,1,237,2491,2491,2568
+Nigeria,Africa,2016,2,130,826,814,1200
+Nigeria,Africa,2016,3,69,634,630,684
+Nigeria,Africa,2017,1,261,1879,1877,2380
+Nigeria,Africa,2017,2,128,974,943,1313
+Nigeria,Africa,2017,3,120,741,741,804
+Nigeria,Africa,2018,1,198,1173,1017,1615
+Nigeria,Africa,2018,2,252,1535,1381,1889
+Nigeria,Africa,2018,3,86,536,522,687
+Nigeria,Africa,2019,1,250,1326,1162,1966
+Nigeria,Africa,2019,2,200,766,684,1105
+Nigeria,Africa,2019,3,87,389,377,528
+Nigeria,Africa,2020,1,391,2001,1700,2973
+Nigeria,Africa,2020,2,173,634,616,825
+Nigeria,Africa,2020,3,79,485,392,601
+Nigeria,Africa,2021,1,310,2002,1776,3016
+Nigeria,Africa,2021,2,162,1023,863,1501
+Nigeria,Africa,2021,3,60,209,159,336
+Nigeria,Africa,2022,1,240,1536,1130,2473
+Nigeria,Africa,2022,2,178,1041,908,1240
+Nigeria,Africa,2022,3,67,393,272,472
+Nigeria,Africa,2023,1,351,2084,1588,2513
+Nigeria,Africa,2023,2,197,1651,1567,2367
+Nigeria,Africa,2023,3,104,415,379,465
+Nigeria,Africa,2024,1,284,1483,1265,1712
+Nigeria,Africa,2024,2,157,1310,916,1352
+Nigeria,Africa,2024,3,61,408,273,512
+Nigeria,Africa,2025,1,324,1864,1640,2094
+Nigeria,Africa,2025,2,276,1531,1337,1687
+Nigeria,Africa,2025,3,132,763,571,993
+North Macedonia,Europe,1999,3,1,6,6,6
+North Macedonia,Europe,2000,1,1,3,3,3
+North Macedonia,Europe,2001,1,53,72,72,230
+Pakistan,Asia,1989,2,20,114,112,114
+Pakistan,Asia,1990,1,3,73,73,73
+Pakistan,Asia,1990,2,40,313,313,313
+Pakistan,Asia,1990,3,1,0,0,3
+Pakistan,Asia,1991,1,6,27,27,27
+Pakistan,Asia,1991,2,4,35,35,35
+Pakistan,Asia,1991,3,2,2,2,2
+Pakistan,Asia,1992,2,5,72,72,72
+Pakistan,Asia,1992,3,1,7,7,12
+Pakistan,Asia,1993,1,2,3,3,5
+Pakistan,Asia,1993,2,5,45,45,45
+Pakistan,Asia,1994,1,16,74,74,74
+Pakistan,Asia,1994,2,22,95,95,95
+Pakistan,Asia,1994,3,2,3,3,3
+Pakistan,Asia,1995,1,14,85,85,112
+Pakistan,Asia,1995,2,9,42,42,45
+Pakistan,Asia,1996,1,18,47,47,47
+Pakistan,Asia,1996,2,2,5,5,5
+Pakistan,Asia,1996,3,1,12,12,18
+Pakistan,Asia,1997,1,16,48,48,48
+Pakistan,Asia,1997,2,8,73,73,73
+Pakistan,Asia,1997,3,5,2,2,53
+Pakistan,Asia,1998,1,24,58,58,71
+Pakistan,Asia,1998,2,13,38,38,66
+Pakistan,Asia,1998,3,2,25,25,25
+Pakistan,Asia,1999,1,10,32,32,32
+Pakistan,Asia,1999,3,3,27,27,28
+Pakistan,Asia,2000,1,27,59,59,59
+Pakistan,Asia,2000,3,1,1,1,1
+Pakistan,Asia,2001,1,8,36,36,52
+Pakistan,Asia,2001,3,2,7,7,7
+Pakistan,Asia,2002,1,66,148,148,153
+Pakistan,Asia,2002,3,7,26,26,36
+Pakistan,Asia,2003,1,76,176,176,226
+Pakistan,Asia,2003,3,3,66,66,68
+Pakistan,Asia,2004,1,58,359,359,898
+Pakistan,Asia,2004,3,6,84,84,88
+Pakistan,Asia,2005,1,39,152,131,322
+Pakistan,Asia,2005,3,10,18,18,43
+Pakistan,Asia,2006,1,42,419,419,552
+Pakistan,Asia,2006,3,4,8,8,16
+Pakistan,Asia,2007,1,138,772,746,1207
+Pakistan,Asia,2007,2,37,540,540,699
+Pakistan,Asia,2007,3,40,70,70,104
+Pakistan,Asia,2008,1,532,3542,3498,4379
+Pakistan,Asia,2008,2,71,757,757,988
+Pakistan,Asia,2008,3,68,332,332,349
+Pakistan,Asia,2009,1,793,6916,5310,7562
+Pakistan,Asia,2009,2,38,348,348,368
+Pakistan,Asia,2009,3,61,256,256,278
+Pakistan,Asia,2010,1,844,6100,5789,7583
+Pakistan,Asia,2010,2,31,405,388,462
+Pakistan,Asia,2010,3,87,746,691,842
+Pakistan,Asia,2011,1,514,2874,2837,3585
+Pakistan,Asia,2011,2,63,317,317,342
+Pakistan,Asia,2011,3,38,285,285,317
+Pakistan,Asia,2012,1,547,3062,3062,3492
+Pakistan,Asia,2012,2,54,236,236,247
+Pakistan,Asia,2012,3,50,285,285,285
+Pakistan,Asia,2013,1,273,1865,1865,2000
+Pakistan,Asia,2013,2,12,224,224,224
+Pakistan,Asia,2013,3,76,825,825,834
+Pakistan,Asia,2014,1,379,3173,3171,3362
+Pakistan,Asia,2014,2,28,163,163,165
+Pakistan,Asia,2014,3,26,303,303,316
+Pakistan,Asia,2015,1,258,2164,2164,2241
+Pakistan,Asia,2015,2,7,47,47,47
+Pakistan,Asia,2015,3,20,243,241,252
+Pakistan,Asia,2016,1,142,811,811,813
+Pakistan,Asia,2016,3,16,289,289,292
+Pakistan,Asia,2017,1,141,713,713,725
+Pakistan,Asia,2017,2,1,3,3,3
+Pakistan,Asia,2017,3,21,244,244,267
+Pakistan,Asia,2018,1,76,253,253,269
+Pakistan,Asia,2018,3,17,230,230,238
+Pakistan,Asia,2019,1,93,267,267,282
+Pakistan,Asia,2019,2,1,0,0,4
+Pakistan,Asia,2019,3,6,29,29,35
+Pakistan,Asia,2020,1,137,396,343,402
+Pakistan,Asia,2020,3,10,15,7,26
+Pakistan,Asia,2021,1,177,425,403,456
+Pakistan,Asia,2021,2,1,1,1,1
+Pakistan,Asia,2021,3,16,32,32,41
+Pakistan,Asia,2022,1,268,640,594,776
+Pakistan,Asia,2022,3,19,88,88,96
+Pakistan,Asia,2023,1,339,1056,957,1161
+Pakistan,Asia,2023,2,9,29,6,31
+Pakistan,Asia,2023,3,39,98,98,120
+Pakistan,Asia,2024,1,575,1568,1550,2011
+Pakistan,Asia,2024,2,12,233,226,247
+Pakistan,Asia,2024,3,146,168,99,269
+Pakistan,Asia,2025,1,946,3096,2974,4675
+Pakistan,Asia,2025,2,2,10,10,10
+Pakistan,Asia,2025,3,179,225,106,333
+Panama,Americas,1989,1,3,920,769,2234
+Panama,Americas,2009,3,1,1,1,1
+Papua New Guinea,Asia,1989,1,4,12,12,12
+Papua New Guinea,Asia,1989,3,2,2,1,2
+Papua New Guinea,Asia,1990,1,13,55,55,65
+Papua New Guinea,Asia,1990,3,2,6,6,6
+Papua New Guinea,Asia,1991,1,2,18,18,18
+Papua New Guinea,Asia,1991,3,1,11,11,11
+Papua New Guinea,Asia,1992,1,9,34,34,54
+Papua New Guinea,Asia,1992,3,7,27,27,28
+Papua New Guinea,Asia,1993,1,12,34,34,62
+Papua New Guinea,Asia,1993,3,2,6,6,19
+Papua New Guinea,Asia,1994,1,6,26,26,26
+Papua New Guinea,Asia,1995,1,9,29,29,31
+Papua New Guinea,Asia,1995,3,2,4,4,4
+Papua New Guinea,Asia,1996,1,19,78,78,80
+Papua New Guinea,Asia,1996,3,7,28,20,31
+Papua New Guinea,Asia,1997,1,4,12,12,12
+Papua New Guinea,Asia,1998,2,2,40,40,40
+Papua New Guinea,Asia,1999,2,2,60,60,60
+Papua New Guinea,Asia,2000,2,2,13,13,13
+Papua New Guinea,Asia,2001,2,5,61,61,81
+Papua New Guinea,Asia,2001,3,1,4,4,4
+Papua New Guinea,Asia,2002,2,3,7,7,10
+Papua New Guinea,Asia,2012,2,4,57,57,57
+Papua New Guinea,Asia,2019,2,3,30,28,32
+Papua New Guinea,Asia,2021,2,5,56,44,56
+Papua New Guinea,Asia,2022,2,14,104,73,105
+Papua New Guinea,Asia,2022,3,2,5,5,5
+Papua New Guinea,Asia,2023,2,4,66,61,77
+Papua New Guinea,Asia,2023,3,1,1,1,1
+Papua New Guinea,Asia,2024,2,2,104,95,122
+Papua New Guinea,Asia,2024,3,6,31,30,68
+Papua New Guinea,Asia,2025,2,4,31,31,31
+Paraguay,Americas,1989,1,1,150,17,300
+Paraguay,Americas,2016,2,1,1,1,1
+Paraguay,Americas,2018,3,1,1,1,1
+Paraguay,Americas,2020,3,1,1,1,1
+Paraguay,Americas,2021,3,1,4,4,4
+Peru,Americas,1989,1,132,1827,1810,1838
+Peru,Americas,1989,2,2,11,11,11
+Peru,Americas,1989,3,38,107,107,157
+Peru,Americas,1990,1,95,1099,1099,1099
+Peru,Americas,1990,2,2,6,6,6
+Peru,Americas,1990,3,43,123,123,183
+Peru,Americas,1991,1,83,1138,1138,1139
+Peru,Americas,1991,2,1,50,50,50
+Peru,Americas,1991,3,38,162,162,898
+Peru,Americas,1992,1,94,1042,1042,1044
+Peru,Americas,1992,3,34,153,153,1016
+Peru,Americas,1993,1,52,672,672,677
+Peru,Americas,1993,3,20,107,107,389
+Peru,Americas,1994,1,24,273,273,273
+Peru,Americas,1994,3,11,96,96,251
+Peru,Americas,1995,1,38,266,259,440
+Peru,Americas,1995,3,3,8,8,21
+Peru,Americas,1996,1,18,96,96,96
+Peru,Americas,1996,3,7,9,9,121
+Peru,Americas,1997,1,16,110,110,116
+Peru,Americas,1997,3,3,6,6,6
+Peru,Americas,1998,1,5,25,25,25
+Peru,Americas,1998,3,4,8,8,8
+Peru,Americas,1999,1,13,75,75,75
+Peru,Americas,1999,3,3,14,14,15
+Peru,Americas,2000,1,4,5,5,5
+Peru,Americas,2001,1,3,21,21,21
+Peru,Americas,2002,1,3,12,12,12
+Peru,Americas,2002,3,3,1,1,9
+Peru,Americas,2003,1,4,13,13,13
+Peru,Americas,2004,1,2,3,3,4
+Peru,Americas,2005,3,1,0,0,6
+Peru,Americas,2006,1,2,8,8,8
+Peru,Americas,2006,3,1,3,3,3
+Peru,Americas,2007,1,9,32,32,32
+Peru,Americas,2008,1,13,40,40,40
+Peru,Americas,2009,1,10,50,50,80
+Peru,Americas,2009,3,3,4,4,4
+Peru,Americas,2010,1,12,28,28,28
+Peru,Americas,2010,3,1,1,1,1
+Peru,Americas,2011,1,9,12,12,14
+Peru,Americas,2011,3,2,3,3,3
+Peru,Americas,2013,1,1,3,3,3
+Peru,Americas,2014,1,4,6,6,6
+Peru,Americas,2014,3,4,8,8,8
+Peru,Americas,2015,1,4,9,9,9
+Peru,Americas,2016,1,1,10,10,10
+Peru,Americas,2016,3,1,1,1,1
+Peru,Americas,2017,1,2,7,7,7
+Peru,Americas,2019,3,1,2,2,2
+Peru,Americas,2020,1,1,5,5,5
+Peru,Americas,2020,3,2,6,6,6
+Peru,Americas,2021,1,3,20,20,20
+Peru,Americas,2022,1,2,13,13,13
+Peru,Americas,2022,3,1,1,1,1
+Peru,Americas,2023,1,2,12,12,12
+Philippines,Asia,1989,1,109,937,916,1000
+Philippines,Asia,1989,3,27,47,47,93
+Philippines,Asia,1990,1,101,1316,1312,1334
+Philippines,Asia,1990,3,27,46,46,87
+Philippines,Asia,1991,1,96,1515,1515,1934
+Philippines,Asia,1991,3,17,34,34,41
+Philippines,Asia,1992,1,51,430,430,454
+Philippines,Asia,1992,3,8,15,15,15
+Philippines,Asia,1993,1,31,253,253,292
+Philippines,Asia,1993,2,6,43,43,58
+Philippines,Asia,1993,3,8,22,22,41
+Philippines,Asia,1994,1,30,276,276,297
+Philippines,Asia,1994,2,2,7,7,7
+Philippines,Asia,1994,3,8,25,25,28
+Philippines,Asia,1995,1,13,152,152,163
+Philippines,Asia,1995,3,5,36,36,62
+Philippines,Asia,1996,1,23,191,191,195
+Philippines,Asia,1996,3,3,8,8,8
+Philippines,Asia,1997,1,33,302,262,380
+Philippines,Asia,1997,3,7,20,15,21
+Philippines,Asia,1998,1,18,99,99,99
+Philippines,Asia,1998,2,1,30,30,30
+Philippines,Asia,1998,3,4,9,9,15
+Philippines,Asia,1999,1,44,205,172,248
+Philippines,Asia,1999,2,1,6,6,6
+Philippines,Asia,1999,3,3,8,8,8
+Philippines,Asia,2000,1,137,1571,1549,1703
+Philippines,Asia,2000,3,34,190,183,209
+Philippines,Asia,2001,1,120,1008,723,1225
+Philippines,Asia,2001,3,24,45,45,73
+Philippines,Asia,2002,1,183,684,684,746
+Philippines,Asia,2002,2,1,1,1,1
+Philippines,Asia,2002,3,27,78,78,102
+Philippines,Asia,2003,1,125,1051,922,1272
+Philippines,Asia,2003,3,27,83,67,160
+Philippines,Asia,2004,1,125,339,330,443
+Philippines,Asia,2004,3,11,132,132,133
+Philippines,Asia,2005,1,114,470,455,530
+Philippines,Asia,2005,3,10,17,17,19
+Philippines,Asia,2006,1,113,376,376,1163
+Philippines,Asia,2006,2,5,35,35,35
+Philippines,Asia,2006,3,13,23,23,26
+Philippines,Asia,2007,1,89,439,439,1403
+Philippines,Asia,2007,3,14,44,44,50
+Philippines,Asia,2008,1,162,504,504,847
+Philippines,Asia,2008,3,20,62,62,159
+Philippines,Asia,2009,1,130,911,895,965
+Philippines,Asia,2009,2,3,44,44,44
+Philippines,Asia,2009,3,22,93,92,107
+Philippines,Asia,2010,1,96,334,334,440
+Philippines,Asia,2010,3,23,38,38,76
+Philippines,Asia,2011,1,125,350,350,381
+Philippines,Asia,2011,2,7,31,31,31
+Philippines,Asia,2011,3,17,33,33,37
+Philippines,Asia,2012,1,100,296,289,332
+Philippines,Asia,2012,2,2,6,6,6
+Philippines,Asia,2012,3,7,9,9,9
+Philippines,Asia,2013,1,131,516,516,622
+Philippines,Asia,2013,3,8,21,21,21
+Philippines,Asia,2014,1,142,472,465,490
+Philippines,Asia,2014,3,7,12,12,14
+Philippines,Asia,2015,1,164,572,562,738
+Philippines,Asia,2015,2,4,17,14,32
+Philippines,Asia,2015,3,35,39,39,42
+Philippines,Asia,2016,1,127,559,465,636
+Philippines,Asia,2016,3,41,57,57,75
+Philippines,Asia,2017,1,235,1627,1600,1745
+Philippines,Asia,2017,3,32,86,86,94
+Philippines,Asia,2018,1,113,420,345,430
+Philippines,Asia,2018,3,10,16,15,18
+Philippines,Asia,2019,1,110,313,300,356
+Philippines,Asia,2019,3,20,51,51,55
+Philippines,Asia,2020,1,139,349,348,351
+Philippines,Asia,2020,3,19,27,27,27
+Philippines,Asia,2021,1,126,292,292,292
+Philippines,Asia,2021,3,17,18,18,27
+Philippines,Asia,2022,1,123,241,238,241
+Philippines,Asia,2022,3,5,7,7,7
+Philippines,Asia,2023,1,99,245,244,266
+Philippines,Asia,2023,3,18,24,23,29
+Philippines,Asia,2024,1,73,196,185,196
+Philippines,Asia,2024,3,10,10,10,10
+Philippines,Asia,2025,1,57,164,158,164
+Philippines,Asia,2025,3,19,33,32,33
+Poland,Europe,2022,1,1,2,2,2
+Qatar,Middle East,2004,1,1,0,0,3
+Qatar,Middle East,2025,1,1,6,6,6
+Romania,Europe,1989,1,10,249,249,499
+Romania,Europe,1989,3,6,199,199,779
+Russia (Soviet Union),Europe,1989,2,2,139,0,139
+Russia (Soviet Union),Europe,1989,3,4,21,20,35
+Russia (Soviet Union),Europe,1990,1,16,192,78,402
+Russia (Soviet Union),Europe,1990,2,12,201,198,361
+Russia (Soviet Union),Europe,1991,1,31,220,220,501
+Russia (Soviet Union),Europe,1991,2,18,87,87,93
+Russia (Soviet Union),Europe,1991,3,7,33,33,54
+Russia (Soviet Union),Europe,1992,3,1,1,1,1
+Russia (Soviet Union),Europe,1993,1,12,145,145,147
+Russia (Soviet Union),Europe,1994,1,22,229,229,338
+Russia (Soviet Union),Europe,1994,2,7,244,244,370
+Russia (Soviet Union),Europe,1994,3,2,12,12,12
+Russia (Soviet Union),Europe,1995,1,191,1754,1754,3896
+Russia (Soviet Union),Europe,1995,3,14,156,156,2615
+Russia (Soviet Union),Europe,1996,1,141,2721,2704,4027
+Russia (Soviet Union),Europe,1996,3,6,43,43,79
+Russia (Soviet Union),Europe,1997,1,4,11,11,13
+Russia (Soviet Union),Europe,1997,3,1,2,2,2
+Russia (Soviet Union),Europe,1998,1,2,7,7,7
+Russia (Soviet Union),Europe,1998,3,1,0,0,4
+Russia (Soviet Union),Europe,1999,1,50,5854,5819,12208
+Russia (Soviet Union),Europe,1999,3,18,343,343,507
+Russia (Soviet Union),Europe,2000,1,130,2907,2907,5329
+Russia (Soviet Union),Europe,2000,3,46,1426,1399,1987
+Russia (Soviet Union),Europe,2001,1,116,791,790,1032
+Russia (Soviet Union),Europe,2001,3,43,201,201,417
+Russia (Soviet Union),Europe,2002,1,346,1289,1131,3179
+Russia (Soviet Union),Europe,2002,3,42,219,192,398
+Russia (Soviet Union),Europe,2003,1,69,480,476,626
+Russia (Soviet Union),Europe,2003,3,4,68,32,70
+Russia (Soviet Union),Europe,2004,1,239,1151,1134,1304
+Russia (Soviet Union),Europe,2004,3,14,167,164,181
+Russia (Soviet Union),Europe,2005,1,243,682,650,735
+Russia (Soviet Union),Europe,2005,3,4,6,6,7
+Russia (Soviet Union),Europe,2006,1,151,259,259,357
+Russia (Soviet Union),Europe,2006,3,1,1,0,1
+Russia (Soviet Union),Europe,2007,1,135,176,176,273
+Russia (Soviet Union),Europe,2007,3,10,6,6,18
+Russia (Soviet Union),Europe,2008,1,188,404,279,453
+Russia (Soviet Union),Europe,2008,3,4,6,6,7
+Russia (Soviet Union),Europe,2009,1,314,697,553,780
+Russia (Soviet Union),Europe,2009,3,1,1,1,1
+Russia (Soviet Union),Europe,2010,1,236,418,409,634
+Russia (Soviet Union),Europe,2010,3,9,63,63,65
+Russia (Soviet Union),Europe,2011,1,231,356,355,515
+Russia (Soviet Union),Europe,2011,3,10,40,39,46
+Russia (Soviet Union),Europe,2012,1,215,516,514,723
+Russia (Soviet Union),Europe,2012,3,8,9,9,14
+Russia (Soviet Union),Europe,2013,1,172,321,286,535
+Russia (Soviet Union),Europe,2013,3,7,44,44,47
+Russia (Soviet Union),Europe,2014,1,72,174,174,302
+Russia (Soviet Union),Europe,2014,3,4,2,2,4
+Russia (Soviet Union),Europe,2015,1,30,84,77,89
+Russia (Soviet Union),Europe,2015,3,1,2,2,2
+Russia (Soviet Union),Europe,2016,1,28,77,71,95
+Russia (Soviet Union),Europe,2016,3,1,1,1,1
+Russia (Soviet Union),Europe,2017,1,28,53,53,81
+Russia (Soviet Union),Europe,2018,1,19,32,32,32
+Russia (Soviet Union),Europe,2018,3,2,6,6,6
+Russia (Soviet Union),Europe,2019,1,12,26,26,27
+Russia (Soviet Union),Europe,2020,1,17,32,26,33
+Russia (Soviet Union),Europe,2020,3,1,1,0,1
+Russia (Soviet Union),Europe,2021,1,2,2,2,2
+Russia (Soviet Union),Europe,2022,1,32,67,62,67
+Russia (Soviet Union),Europe,2023,1,87,204,157,291
+Russia (Soviet Union),Europe,2024,1,732,10444,8413,7720
+Russia (Soviet Union),Europe,2024,3,2,146,146,146
+Russia (Soviet Union),Europe,2025,1,536,4431,3611,3593
+Russia (Soviet Union),Europe,2025,3,1,2,0,2
+Rwanda,Africa,1990,1,28,1126,1098,2338
+Rwanda,Africa,1990,3,9,1521,1521,2025
+Rwanda,Africa,1991,1,31,153,150,1977
+Rwanda,Africa,1991,3,7,949,949,1449
+Rwanda,Africa,1992,1,17,87,87,1390
+Rwanda,Africa,1992,3,15,560,560,587
+Rwanda,Africa,1993,1,8,353,353,403
+Rwanda,Africa,1993,3,34,624,624,4131
+Rwanda,Africa,1994,1,57,1882,1781,2026
+Rwanda,Africa,1994,3,2062,770581,345833,1610637
+Rwanda,Africa,1995,3,17,4232,2176,8981
+Rwanda,Africa,1996,1,23,124,94,355
+Rwanda,Africa,1996,2,1,11,11,11
+Rwanda,Africa,1996,3,17,741,726,832
+Rwanda,Africa,1997,1,36,985,585,1365
+Rwanda,Africa,1997,2,4,81,81,81
+Rwanda,Africa,1997,3,91,6135,6092,7831
+Rwanda,Africa,1998,1,33,1095,1095,1900
+Rwanda,Africa,1998,3,34,679,677,735
+Rwanda,Africa,1999,3,1,29,29,31
+Rwanda,Africa,2001,1,23,2054,359,2054
+Rwanda,Africa,2004,1,1,16,16,20
+Rwanda,Africa,2009,3,1,2,1,2
+Rwanda,Africa,2011,3,1,0,0,2
+Rwanda,Africa,2012,1,4,13,9,14
+Rwanda,Africa,2013,1,2,1,1,2
+Rwanda,Africa,2013,3,1,3,3,3
+Rwanda,Africa,2016,3,26,27,26,27
+Rwanda,Africa,2017,3,9,10,10,10
+Rwanda,Africa,2018,1,2,9,9,10
+Rwanda,Africa,2018,3,2,9,9,9
+Rwanda,Africa,2019,1,1,19,19,19
+Rwanda,Africa,2021,1,2,7,7,7
+Rwanda,Africa,2022,1,2,6,6,6
+Rwanda,Africa,2022,3,1,2,2,2
+Rwanda,Africa,2024,1,1,1,1,1
+Rwanda,Africa,2024,3,1,0,0,5
+Rwanda,Africa,2025,1,2,6,6,16
+Saudi Arabia,Middle East,1991,1,4,91,91,91
+Saudi Arabia,Middle East,2003,3,2,26,26,43
+Saudi Arabia,Middle East,2004,1,32,58,58,110
+Saudi Arabia,Middle East,2004,3,9,33,33,35
+Saudi Arabia,Middle East,2005,1,17,31,30,53
+Saudi Arabia,Middle East,2006,1,3,11,11,18
+Saudi Arabia,Middle East,2007,1,1,2,2,2
+Saudi Arabia,Middle East,2007,3,1,0,0,4
+Saudi Arabia,Middle East,2015,1,35,81,81,119
+Saudi Arabia,Middle East,2015,3,5,32,32,32
+Saudi Arabia,Middle East,2016,1,31,120,120,146
+Saudi Arabia,Middle East,2016,3,2,5,5,5
+Saudi Arabia,Middle East,2017,1,7,45,45,53
+Saudi Arabia,Middle East,2018,1,8,11,9,20
+Saudi Arabia,Middle East,2019,1,6,5,2,52
+Saudi Arabia,Middle East,2019,3,1,1,1,1
+Saudi Arabia,Middle East,2020,1,1,0,0,1
+Saudi Arabia,Middle East,2021,1,3,6,2,6
+Saudi Arabia,Middle East,2023,1,3,9,9,9
+Saudi Arabia,Middle East,2025,1,1,5,5,5
+Senegal,Africa,1989,2,10,119,119,135
+Senegal,Africa,1989,3,1,2,2,2
+Senegal,Africa,1990,1,5,58,58,58
+Senegal,Africa,1990,3,9,26,26,27
+Senegal,Africa,1991,3,7,16,16,17
+Senegal,Africa,1992,1,2,76,76,76
+Senegal,Africa,1992,3,14,59,59,75
+Senegal,Africa,1993,1,10,233,233,243
+Senegal,Africa,1993,3,20,52,52,62
+Senegal,Africa,1995,1,22,299,299,303
+Senegal,Africa,1995,3,17,30,30,47
+Senegal,Africa,1996,1,1,3,3,3
+Senegal,Africa,1996,3,1,2,2,2
+Senegal,Africa,1997,1,21,319,319,319
+Senegal,Africa,1997,3,11,47,47,51
+Senegal,Africa,1998,1,14,242,242,252
+Senegal,Africa,1998,2,2,7,7,7
+Senegal,Africa,1998,3,15,94,94,94
+Senegal,Africa,1999,1,4,23,23,23
+Senegal,Africa,1999,3,5,8,8,8
+Senegal,Africa,2000,1,16,47,47,47
+Senegal,Africa,2000,3,7,9,9,13
+Senegal,Africa,2001,1,3,10,10,10
+Senegal,Africa,2001,3,1,14,14,14
+Senegal,Africa,2002,1,6,13,13,13
+Senegal,Africa,2002,3,7,25,25,26
+Senegal,Africa,2003,1,5,39,38,39
+Senegal,Africa,2004,1,1,3,3,3
+Senegal,Africa,2005,1,1,1,1,1
+Senegal,Africa,2005,3,1,45,40,50
+Senegal,Africa,2006,1,2,2,2,2
+Senegal,Africa,2006,2,2,124,124,124
+Senegal,Africa,2008,1,3,11,11,14
+Senegal,Africa,2009,1,4,4,4,4
+Senegal,Africa,2009,3,6,9,9,9
+Senegal,Africa,2010,1,6,16,16,16
+Senegal,Africa,2010,3,3,3,3,3
+Senegal,Africa,2011,1,11,25,25,43
+Senegal,Africa,2011,3,3,12,12,12
+Senegal,Africa,2012,1,7,15,15,15
+Senegal,Africa,2012,3,2,4,4,4
+Senegal,Africa,2013,1,4,8,8,8
+Senegal,Africa,2018,3,2,15,15,15
+Senegal,Africa,2020,1,1,0,0,2
+Senegal,Africa,2021,1,2,0,0,7
+Serbia (Yugoslavia),Europe,1991,1,191,3022,2949,4465
+Serbia (Yugoslavia),Europe,1991,2,58,272,244,277
+Serbia (Yugoslavia),Europe,1991,3,1,1,1,2
+Serbia (Yugoslavia),Europe,1992,1,67,207,207,317
+Serbia (Yugoslavia),Europe,1992,2,305,1631,1567,1639
+Serbia (Yugoslavia),Europe,1992,3,15,30,30,53
+Serbia (Yugoslavia),Europe,1995,3,2,0,0,2
+Serbia (Yugoslavia),Europe,1996,1,3,2,2,4
+Serbia (Yugoslavia),Europe,1997,1,3,7,4,8
+Serbia (Yugoslavia),Europe,1997,3,2,2,2,2
+Serbia (Yugoslavia),Europe,1998,1,154,1235,651,2288
+Serbia (Yugoslavia),Europe,1998,3,67,211,211,484
+Serbia (Yugoslavia),Europe,1999,1,301,1378,1323,3045
+Serbia (Yugoslavia),Europe,1999,3,34,775,775,2831
+Serbia (Yugoslavia),Europe,2001,1,1,0,0,3
+Sierra Leone,Africa,1991,1,48,552,551,1263
+Sierra Leone,Africa,1991,2,2,9,9,9
+Sierra Leone,Africa,1991,3,78,664,664,692
+Sierra Leone,Africa,1992,1,24,218,218,342
+Sierra Leone,Africa,1992,2,1,1,1,1
+Sierra Leone,Africa,1992,3,39,312,312,342
+Sierra Leone,Africa,1993,1,46,410,410,1083
+Sierra Leone,Africa,1993,2,2,2,2,2
+Sierra Leone,Africa,1993,3,20,230,230,237
+Sierra Leone,Africa,1994,1,48,628,628,779
+Sierra Leone,Africa,1994,2,3,25,25,25
+Sierra Leone,Africa,1994,3,113,1444,1444,2021
+Sierra Leone,Africa,1995,1,77,1472,1472,2052
+Sierra Leone,Africa,1995,2,2,40,40,40
+Sierra Leone,Africa,1995,3,118,1682,1682,2597
+Sierra Leone,Africa,1996,1,29,570,570,735
+Sierra Leone,Africa,1996,2,2,4,4,4
+Sierra Leone,Africa,1996,3,69,369,369,610
+Sierra Leone,Africa,1997,1,68,748,747,1552
+Sierra Leone,Africa,1997,3,69,485,485,837
+Sierra Leone,Africa,1998,1,160,3287,3285,4197
+Sierra Leone,Africa,1998,3,200,1868,1868,1923
+Sierra Leone,Africa,1999,1,86,3153,3153,5650
+Sierra Leone,Africa,1999,3,113,1340,1340,4236
+Sierra Leone,Africa,2000,1,31,382,382,642
+Sierra Leone,Africa,2000,3,28,474,474,474
+Sierra Leone,Africa,2001,1,16,50,50,130
+Sierra Leone,Africa,2001,3,3,23,23,50
+Sierra Leone,Africa,2002,3,1,1,1,1
+Sierra Leone,Africa,2021,3,1,1,0,1
+Solomon Islands,Asia,1992,1,1,2,2,2
+Somalia,Africa,1989,1,29,373,373,4445
+Somalia,Africa,1989,3,4,688,688,5234
+Somalia,Africa,1990,1,48,2650,1581,2902
+Somalia,Africa,1990,2,2,50,50,150
+Somalia,Africa,1990,3,2,0,0,27
+Somalia,Africa,1991,1,15,8005,7230,9005
+Somalia,Africa,1991,3,5,450,400,491
+Somalia,Africa,1992,1,10,1154,1154,9823
+Somalia,Africa,1992,2,7,3485,3485,3485
+Somalia,Africa,1992,3,1,90,90,90
+Somalia,Africa,1993,1,3,25,18,25
+Somalia,Africa,1993,2,17,458,458,529
+Somalia,Africa,1994,1,21,237,237,614
+Somalia,Africa,1994,2,16,389,387,438
+Somalia,Africa,1995,1,24,104,97,108
+Somalia,Africa,1995,2,44,339,339,788
+Somalia,Africa,1995,3,1,1,1,1
+Somalia,Africa,1996,1,35,440,439,631
+Somalia,Africa,1996,2,57,509,508,876
+Somalia,Africa,1997,2,27,277,277,399
+Somalia,Africa,1998,2,18,330,304,377
+Somalia,Africa,1999,1,2,0,0,12
+Somalia,Africa,1999,2,36,505,492,631
+Somalia,Africa,1999,3,4,37,37,41
+Somalia,Africa,2000,2,26,183,160,214
+Somalia,Africa,2000,3,1,2,2,2
+Somalia,Africa,2001,1,12,228,223,268
+Somalia,Africa,2001,2,17,250,233,330
+Somalia,Africa,2001,3,2,5,5,6
+Somalia,Africa,2002,1,10,114,113,207
+Somalia,Africa,2002,2,51,524,498,751
+Somalia,Africa,2003,2,48,401,384,587
+Somalia,Africa,2003,3,1,4,4,4
+Somalia,Africa,2004,1,1,0,0,15
+Somalia,Africa,2004,2,51,670,666,941
+Somalia,Africa,2005,2,26,340,319,410
+Somalia,Africa,2006,1,32,547,463,1293
+Somalia,Africa,2006,2,46,656,600,762
+Somalia,Africa,2006,3,1,1,1,1
+Somalia,Africa,2007,1,281,1575,1557,2085
+Somalia,Africa,2007,2,6,20,20,25
+Somalia,Africa,2007,3,7,25,24,26
+Somalia,Africa,2008,1,228,1521,1463,2112
+Somalia,Africa,2008,2,23,145,132,194
+Somalia,Africa,2008,3,37,85,76,128
+Somalia,Africa,2009,1,178,1490,1283,1774
+Somalia,Africa,2009,2,54,681,613,813
+Somalia,Africa,2009,3,23,33,30,42
+Somalia,Africa,2010,1,238,2150,1915,2381
+Somalia,Africa,2010,2,64,554,526,643
+Somalia,Africa,2010,3,11,18,16,24
+Somalia,Africa,2011,1,225,1937,1558,2260
+Somalia,Africa,2011,2,11,109,86,122
+Somalia,Africa,2011,3,35,72,64,99
+Somalia,Africa,2012,1,365,2624,2446,2910
+Somalia,Africa,2012,2,17,257,249,303
+Somalia,Africa,2012,3,64,108,93,112
+Somalia,Africa,2013,1,304,913,737,1733
+Somalia,Africa,2013,3,79,132,89,155
+Somalia,Africa,2014,1,343,1111,872,2233
+Somalia,Africa,2014,2,1,9,9,9
+Somalia,Africa,2014,3,62,127,73,147
+Somalia,Africa,2015,1,286,1201,922,2482
+Somalia,Africa,2015,2,1,2,2,10
+Somalia,Africa,2015,3,32,51,42,56
+Somalia,Africa,2016,1,335,1943,1217,3149
+Somalia,Africa,2016,2,4,41,41,80
+Somalia,Africa,2016,3,38,89,80,95
+Somalia,Africa,2017,1,230,1918,1778,2601
+Somalia,Africa,2017,2,3,49,49,49
+Somalia,Africa,2017,3,52,104,94,111
+Somalia,Africa,2018,1,424,2213,1928,3157
+Somalia,Africa,2018,2,13,160,157,247
+Somalia,Africa,2018,3,72,134,97,140
+Somalia,Africa,2019,1,352,1946,1696,2437
+Somalia,Africa,2019,2,27,172,136,190
+Somalia,Africa,2019,3,47,101,91,107
+Somalia,Africa,2020,1,343,1945,1903,2242
+Somalia,Africa,2020,2,14,82,82,119
+Somalia,Africa,2020,3,37,93,67,95
+Somalia,Africa,2021,1,358,2174,2165,2755
+Somalia,Africa,2021,2,1,3,3,3
+Somalia,Africa,2021,3,31,92,90,92
+Somalia,Africa,2022,1,317,3040,3012,3441
+Somalia,Africa,2022,2,3,4,4,56
+Somalia,Africa,2022,3,18,71,67,71
+Somalia,Africa,2023,1,216,3862,3849,4856
+Somalia,Africa,2023,2,17,312,312,474
+Somalia,Africa,2023,3,14,42,36,47
+Somalia,Africa,2024,1,140,2187,2172,2307
+Somalia,Africa,2024,2,9,162,162,168
+Somalia,Africa,2024,3,23,88,86,88
+Somalia,Africa,2025,1,296,3095,3035,3673
+Somalia,Africa,2025,2,64,774,771,844
+Somalia,Africa,2025,3,6,3,2,18
+South Africa,Africa,1989,1,57,361,360,363
+South Africa,Africa,1989,2,185,227,227,388
+South Africa,Africa,1989,3,37,57,57,88
+South Africa,Africa,1990,2,399,1243,1243,1832
+South Africa,Africa,1990,3,163,216,216,240
+South Africa,Africa,1991,2,385,659,656,1025
+South Africa,Africa,1991,3,63,78,78,95
+South Africa,Africa,1992,2,481,665,665,837
+South Africa,Africa,1992,3,93,96,96,117
+South Africa,Africa,1993,2,417,669,669,955
+South Africa,Africa,1993,3,159,226,226,255
+South Africa,Africa,1994,2,232,457,457,586
+South Africa,Africa,1994,3,31,75,75,79
+South Africa,Africa,1995,2,39,143,143,175
+South Africa,Africa,1996,2,37,156,155,287
+South Africa,Africa,1997,2,20,30,30,68
+South Africa,Africa,1998,2,23,44,44,141
+South Africa,Africa,1999,2,11,19,19,28
+South Africa,Africa,2000,2,1,0,0,1
+South Africa,Africa,2002,3,3,2,2,8
+South Africa,Africa,2004,2,4,0,0,18
+South Africa,Africa,2010,3,1,1,1,1
+South Africa,Africa,2015,3,1,0,0,1
+South Africa,Africa,2016,2,2,3,1,3
+South Africa,Africa,2016,3,1,0,0,1
+South Africa,Africa,2018,2,2,11,11,11
+South Africa,Africa,2018,3,1,1,0,1
+South Africa,Africa,2019,2,4,7,7,7
+South Africa,Africa,2019,3,2,1,0,3
+South Africa,Africa,2020,2,12,24,24,86
+South Africa,Africa,2020,3,7,7,5,8
+South Africa,Africa,2021,2,12,123,123,161
+South Africa,Africa,2022,2,4,4,1,5
+South Africa,Africa,2023,2,3,3,0,3
+South Africa,Africa,2023,3,2,2,1,2
+South Africa,Africa,2024,3,3,3,2,3
+South Africa,Africa,2025,2,11,17,17,17
+South Sudan,Africa,2011,1,13,220,220,330
+South Sudan,Africa,2011,2,18,974,974,978
+South Sudan,Africa,2012,1,17,266,266,377
+South Sudan,Africa,2012,2,25,528,528,549
+South Sudan,Africa,2012,3,17,70,56,98
+South Sudan,Africa,2013,1,39,927,927,2362
+South Sudan,Africa,2013,2,10,215,215,595
+South Sudan,Africa,2013,3,50,685,685,878
+South Sudan,Africa,2014,1,64,1674,726,3034
+South Sudan,Africa,2014,2,3,30,30,30
+South Sudan,Africa,2014,3,58,787,787,887
+South Sudan,Africa,2015,1,34,493,492,529
+South Sudan,Africa,2015,2,8,291,291,293
+South Sudan,Africa,2015,3,57,353,344,554
+South Sudan,Africa,2016,1,29,735,734,1155
+South Sudan,Africa,2016,2,9,333,332,333
+South Sudan,Africa,2016,3,31,235,235,270
+South Sudan,Africa,2017,1,52,484,478,683
+South Sudan,Africa,2017,2,13,533,528,552
+South Sudan,Africa,2017,3,51,254,248,324
+South Sudan,Africa,2018,1,82,543,514,744
+South Sudan,Africa,2018,2,24,492,470,511
+South Sudan,Africa,2018,3,51,194,188,215
+South Sudan,Africa,2019,1,23,115,107,196
+South Sudan,Africa,2019,2,27,409,388,835
+South Sudan,Africa,2019,3,18,118,47,140
+South Sudan,Africa,2020,1,17,64,55,141
+South Sudan,Africa,2020,2,29,656,656,911
+South Sudan,Africa,2020,3,17,28,28,46
+South Sudan,Africa,2021,1,14,188,188,209
+South Sudan,Africa,2021,2,35,657,446,675
+South Sudan,Africa,2021,3,6,46,46,46
+South Sudan,Africa,2022,1,4,23,23,30
+South Sudan,Africa,2022,2,20,625,611,877
+South Sudan,Africa,2022,3,12,93,93,94
+South Sudan,Africa,2023,1,2,2,2,16
+South Sudan,Africa,2023,2,5,184,184,196
+South Sudan,Africa,2023,3,3,38,1,44
+South Sudan,Africa,2024,1,4,25,25,25
+South Sudan,Africa,2024,2,10,633,598,638
+South Sudan,Africa,2024,3,1,39,0,39
+South Sudan,Africa,2025,1,31,282,277,446
+South Sudan,Africa,2025,2,13,361,326,361
+South Sudan,Africa,2025,3,8,18,18,18
+Spain,Europe,1989,1,12,17,17,17
+Spain,Europe,1990,1,10,19,19,19
+Spain,Europe,1991,1,23,45,45,45
+Spain,Europe,1992,1,15,23,23,23
+Spain,Europe,1993,1,6,12,12,12
+Spain,Europe,1994,1,9,11,11,11
+Spain,Europe,1995,1,10,13,12,16
+Spain,Europe,1996,1,4,4,4,4
+Spain,Europe,1997,1,11,12,12,12
+Spain,Europe,1998,1,6,7,7,7
+Spain,Europe,2000,1,15,20,20,20
+Spain,Europe,2001,1,12,13,13,13
+Spain,Europe,2002,1,4,5,5,5
+Spain,Europe,2003,1,2,3,3,3
+Spain,Europe,2004,3,1,191,191,191
+Spain,Europe,2008,1,2,2,2,2
+Spain,Europe,2009,1,2,3,3,3
+Spain,Europe,2017,3,3,16,16,16
+Spain,Europe,2023,2,1,2,2,2
+Sri Lanka,Asia,1989,1,113,533,533,662
+Sri Lanka,Asia,1989,2,9,301,301,325
+Sri Lanka,Asia,1989,3,70,454,437,1150
+Sri Lanka,Asia,1990,1,197,3630,3622,4669
+Sri Lanka,Asia,1990,2,3,56,56,56
+Sri Lanka,Asia,1990,3,44,1154,1129,1408
+Sri Lanka,Asia,1991,1,299,6432,6432,6787
+Sri Lanka,Asia,1991,3,17,214,214,314
+Sri Lanka,Asia,1992,1,166,4091,4091,4247
+Sri Lanka,Asia,1992,3,14,353,350,356
+Sri Lanka,Asia,1993,1,107,2075,2075,2347
+Sri Lanka,Asia,1993,3,4,9,9,16
+Sri Lanka,Asia,1994,1,65,657,657,746
+Sri Lanka,Asia,1994,2,10,29,29,29
+Sri Lanka,Asia,1994,3,5,26,26,81
+Sri Lanka,Asia,1995,1,238,4755,4748,5062
+Sri Lanka,Asia,1995,3,14,216,216,236
+Sri Lanka,Asia,1996,1,109,3868,3868,4252
+Sri Lanka,Asia,1996,3,11,229,229,229
+Sri Lanka,Asia,1997,1,129,2880,2880,3959
+Sri Lanka,Asia,1997,3,6,22,22,40
+Sri Lanka,Asia,1998,1,172,3762,3762,4419
+Sri Lanka,Asia,1998,3,7,68,68,89
+Sri Lanka,Asia,1999,1,174,1882,1882,2616
+Sri Lanka,Asia,1999,2,3,4,4,4
+Sri Lanka,Asia,1999,3,7,62,62,82
+Sri Lanka,Asia,2000,1,166,2525,2525,4155
+Sri Lanka,Asia,2000,3,11,44,44,54
+Sri Lanka,Asia,2001,1,129,1144,1144,1145
+Sri Lanka,Asia,2001,3,7,18,18,28
+Sri Lanka,Asia,2002,1,3,6,6,6
+Sri Lanka,Asia,2002,2,1,9,9,9
+Sri Lanka,Asia,2002,3,1,2,2,2
+Sri Lanka,Asia,2003,1,9,29,17,46
+Sri Lanka,Asia,2003,2,1,3,3,3
+Sri Lanka,Asia,2003,3,13,1,1,20
+Sri Lanka,Asia,2004,1,12,17,3,18
+Sri Lanka,Asia,2004,2,19,60,60,80
+Sri Lanka,Asia,2004,3,5,7,3,7
+Sri Lanka,Asia,2005,1,40,88,88,90
+Sri Lanka,Asia,2005,2,26,32,32,60
+Sri Lanka,Asia,2005,3,17,10,10,24
+Sri Lanka,Asia,2006,1,196,1970,1970,2845
+Sri Lanka,Asia,2006,2,13,97,97,136
+Sri Lanka,Asia,2006,3,20,106,106,137
+Sri Lanka,Asia,2007,1,456,2494,2391,3070
+Sri Lanka,Asia,2007,2,3,11,11,11
+Sri Lanka,Asia,2007,3,29,59,59,152
+Sri Lanka,Asia,2008,1,992,8262,8262,9917
+Sri Lanka,Asia,2008,2,2,6,6,6
+Sri Lanka,Asia,2008,3,22,185,185,198
+Sri Lanka,Asia,2009,1,356,10165,10136,13702
+Sri Lanka,Asia,2009,2,2,5,5,5
+Sri Lanka,Asia,2009,3,29,248,248,261
+Sri Lanka,Asia,2011,3,2,2,2,2
+Sri Lanka,Asia,2013,3,1,5,5,6
+Sri Lanka,Asia,2017,3,1,1,1,1
+Sri Lanka,Asia,2019,3,4,255,255,256
+Sudan,Africa,1989,1,26,4515,4515,6185
+Sudan,Africa,1989,2,5,2018,2018,2418
+Sudan,Africa,1989,3,2,1000,1000,1150
+Sudan,Africa,1990,1,55,5030,5030,5793
+Sudan,Africa,1990,2,1,35,35,35
+Sudan,Africa,1990,3,7,270,270,407
+Sudan,Africa,1991,1,19,1313,1313,4313
+Sudan,Africa,1991,2,2,1002,1002,1002
+Sudan,Africa,1991,3,9,2251,2251,2351
+Sudan,Africa,1992,1,12,1083,1083,4083
+Sudan,Africa,1992,2,5,1241,1241,1301
+Sudan,Africa,1992,3,40,1990,1790,3330
+Sudan,Africa,1993,1,14,942,942,942
+Sudan,Africa,1993,2,21,4010,4010,5009
+Sudan,Africa,1993,3,43,1090,1090,1224
+Sudan,Africa,1994,1,8,337,337,337
+Sudan,Africa,1994,2,2,167,167,167
+Sudan,Africa,1994,3,9,473,473,553
+Sudan,Africa,1995,1,17,1036,1036,1918
+Sudan,Africa,1995,2,3,100,100,100
+Sudan,Africa,1995,3,23,358,358,495
+Sudan,Africa,1996,1,21,2289,2289,2291
+Sudan,Africa,1996,2,12,385,385,425
+Sudan,Africa,1996,3,21,61,61,113
+Sudan,Africa,1997,1,61,3859,3859,7378
+Sudan,Africa,1997,2,12,645,645,645
+Sudan,Africa,1997,3,17,368,226,1925
+Sudan,Africa,1998,1,99,4891,4891,5572
+Sudan,Africa,1998,2,10,407,407,409
+Sudan,Africa,1998,3,17,660,460,1453
+Sudan,Africa,1999,1,42,1408,1408,1597
+Sudan,Africa,1999,2,12,544,544,546
+Sudan,Africa,1999,3,10,115,115,1108
+Sudan,Africa,2000,1,55,2841,2841,3610
+Sudan,Africa,2000,2,4,401,401,401
+Sudan,Africa,2000,3,12,295,295,519
+Sudan,Africa,2001,1,60,3457,3457,3707
+Sudan,Africa,2001,2,1,70,70,70
+Sudan,Africa,2001,3,13,192,192,286
+Sudan,Africa,2002,1,34,2312,2312,4349
+Sudan,Africa,2002,2,3,173,147,173
+Sudan,Africa,2002,3,17,722,722,777
+Sudan,Africa,2003,1,24,2008,1908,2865
+Sudan,Africa,2003,2,1,186,186,186
+Sudan,Africa,2003,3,78,2816,2816,25141
+Sudan,Africa,2004,1,65,3671,3670,4988
+Sudan,Africa,2004,2,8,212,212,212
+Sudan,Africa,2004,3,151,5829,5665,30873
+Sudan,Africa,2005,1,17,246,246,276
+Sudan,Africa,2005,2,11,500,459,509
+Sudan,Africa,2005,3,59,759,659,1239
+Sudan,Africa,2006,1,41,1030,1030,2750
+Sudan,Africa,2006,2,10,417,417,477
+Sudan,Africa,2006,3,58,740,736,918
+Sudan,Africa,2007,1,18,242,226,247
+Sudan,Africa,2007,2,23,754,754,849
+Sudan,Africa,2007,3,30,184,184,241
+Sudan,Africa,2008,1,47,620,620,1510
+Sudan,Africa,2008,2,6,289,289,304
+Sudan,Africa,2008,3,45,332,332,719
+Sudan,Africa,2009,1,34,373,373,395
+Sudan,Africa,2009,2,40,2127,2127,2187
+Sudan,Africa,2009,3,51,189,189,207
+Sudan,Africa,2010,1,48,1056,1056,1975
+Sudan,Africa,2010,2,22,652,652,799
+Sudan,Africa,2010,3,24,82,82,119
+Sudan,Africa,2011,1,101,1404,1380,2224
+Sudan,Africa,2011,2,28,983,983,1022
+Sudan,Africa,2011,3,36,180,180,368
+Sudan,Africa,2012,1,100,1411,1361,2662
+Sudan,Africa,2012,2,2,64,64,122
+Sudan,Africa,2012,3,13,50,50,70
+Sudan,Africa,2013,1,93,597,531,3788
+Sudan,Africa,2013,2,40,1335,1134,2290
+Sudan,Africa,2013,3,8,27,27,37
+Sudan,Africa,2014,1,82,849,808,3379
+Sudan,Africa,2014,2,37,969,920,1101
+Sudan,Africa,2014,3,41,94,94,174
+Sudan,Africa,2015,1,110,1264,1264,2372
+Sudan,Africa,2015,2,39,923,831,923
+Sudan,Africa,2015,3,216,371,371,590
+Sudan,Africa,2016,1,127,1316,1310,2328
+Sudan,Africa,2016,2,22,232,232,232
+Sudan,Africa,2016,3,101,449,447,501
+Sudan,Africa,2017,1,19,166,154,366
+Sudan,Africa,2017,2,24,316,306,320
+Sudan,Africa,2017,3,20,66,66,78
+Sudan,Africa,2018,1,49,254,202,511
+Sudan,Africa,2018,2,21,103,98,104
+Sudan,Africa,2018,3,31,75,75,84
+Sudan,Africa,2019,1,9,23,23,32
+Sudan,Africa,2019,2,10,193,193,209
+Sudan,Africa,2019,3,73,219,213,264
+Sudan,Africa,2020,1,5,48,48,51
+Sudan,Africa,2020,2,35,518,518,539
+Sudan,Africa,2020,3,30,61,61,67
+Sudan,Africa,2021,1,5,31,31,72
+Sudan,Africa,2021,2,29,726,699,777
+Sudan,Africa,2021,3,43,105,105,105
+Sudan,Africa,2022,1,12,54,47,455
+Sudan,Africa,2022,2,41,1279,1278,1280
+Sudan,Africa,2022,3,57,74,74,74
+Sudan,Africa,2023,1,281,11760,11737,17241
+Sudan,Africa,2023,2,29,692,604,726
+Sudan,Africa,2023,3,74,2318,2307,3763
+Sudan,Africa,2024,1,468,4680,4356,4969
+Sudan,Africa,2024,2,9,107,107,109
+Sudan,Africa,2024,3,228,2316,1627,2387
+Sudan,Africa,2025,1,510,12269,11718,12661
+Sudan,Africa,2025,2,3,130,130,130
+Sudan,Africa,2025,3,205,62775,9042,78046
+Sweden,Europe,2017,3,1,5,5,5
+Syria,Middle East,2001,1,1,1,1,1
+Syria,Middle East,2004,1,1,1,1,1
+Syria,Middle East,2004,3,2,7,7,7
+Syria,Middle East,2008,1,1,1,1,1
+Syria,Middle East,2011,1,244,1206,1124,1454
+Syria,Middle East,2011,2,1,30,30,30
+Syria,Middle East,2011,3,709,3111,2987,3490
+Syria,Middle East,2012,1,11113,50485,48754,55532
+Syria,Middle East,2012,2,12,110,104,143
+Syria,Middle East,2012,3,700,3104,2642,3766
+Syria,Middle East,2013,1,17855,72013,68598,76816
+Syria,Middle East,2013,2,256,1227,1128,1487
+Syria,Middle East,2013,3,538,3260,2960,3390
+Syria,Middle East,2014,1,14253,66090,64234,69163
+Syria,Middle East,2014,2,1880,10413,9948,11084
+Syria,Middle East,2014,3,568,2206,1894,2608
+Syria,Middle East,2015,1,9767,51105,49165,52950
+Syria,Middle East,2015,2,1095,6509,6374,6920
+Syria,Middle East,2015,3,521,2002,1767,2154
+Syria,Middle East,2016,1,7619,44940,43470,46439
+Syria,Middle East,2016,2,1575,7939,7633,8739
+Syria,Middle East,2016,3,281,1014,923,1044
+Syria,Middle East,2017,1,5595,25055,24133,27086
+Syria,Middle East,2017,2,2257,12496,11306,14947
+Syria,Middle East,2017,3,228,981,977,1048
+Syria,Middle East,2018,1,2251,13248,12796,13918
+Syria,Middle East,2018,2,1205,7689,6628,8491
+Syria,Middle East,2018,3,106,798,798,819
+Syria,Middle East,2019,1,1612,7571,7398,8037
+Syria,Middle East,2019,2,691,3485,3209,3985
+Syria,Middle East,2019,3,88,175,124,225
+Syria,Middle East,2020,1,798,4876,4431,5395
+Syria,Middle East,2020,2,283,716,653,817
+Syria,Middle East,2020,3,64,102,95,117
+Syria,Middle East,2021,1,572,1544,1527,1758
+Syria,Middle East,2021,2,183,318,307,381
+Syria,Middle East,2021,3,73,91,91,94
+Syria,Middle East,2022,1,559,973,970,1175
+Syria,Middle East,2022,2,179,612,612,809
+Syria,Middle East,2022,3,62,92,92,93
+Syria,Middle East,2023,1,754,1677,1677,1818
+Syria,Middle East,2023,2,213,471,470,503
+Syria,Middle East,2023,3,42,56,56,59
+Syria,Middle East,2024,1,789,2736,2688,2769
+Syria,Middle East,2024,2,262,716,716,734
+Syria,Middle East,2024,3,59,169,169,184
+Syria,Middle East,2025,1,92,735,734,757
+Syria,Middle East,2025,2,126,729,728,739
+Syria,Middle East,2025,3,154,1985,1679,2257
+Tajikistan,Asia,1992,1,28,3355,3352,5118
+Tajikistan,Asia,1992,2,6,408,408,544
+Tajikistan,Asia,1992,3,4,96,96,96
+Tajikistan,Asia,1993,1,34,1045,1045,1216
+Tajikistan,Asia,1994,1,29,356,356,645
+Tajikistan,Asia,1994,3,2,10,10,10
+Tajikistan,Asia,1995,1,46,368,362,524
+Tajikistan,Asia,1996,1,63,2790,2790,2869
+Tajikistan,Asia,1996,3,3,7,7,7
+Tajikistan,Asia,1997,1,10,97,97,97
+Tajikistan,Asia,1998,1,19,600,600,617
+Tajikistan,Asia,1999,1,3,4,4,4
+Tajikistan,Asia,2000,1,2,46,46,46
+Tajikistan,Asia,2005,1,1,1,1,1
+Tajikistan,Asia,2006,1,4,8,8,10
+Tajikistan,Asia,2009,1,7,17,17,18
+Tajikistan,Asia,2010,1,21,98,93,244
+Tajikistan,Asia,2011,1,5,28,21,30
+Tajikistan,Asia,2013,1,2,3,3,3
+Tajikistan,Asia,2014,1,2,3,3,3
+Tajikistan,Asia,2018,1,2,52,52,63
+Tajikistan,Asia,2018,3,1,4,4,4
+Tajikistan,Asia,2019,1,3,53,28,79
+Tajikistan,Asia,2021,1,5,16,16,16
+Tajikistan,Asia,2022,1,26,87,75,94
+Tanzania,Africa,1992,3,1,1,1,1
+Tanzania,Africa,1996,2,1,10,10,10
+Tanzania,Africa,1997,3,1,3,3,3
+Tanzania,Africa,1999,3,1,0,0,4
+Tanzania,Africa,2001,3,7,37,37,71
+Tanzania,Africa,2007,3,1,3,3,3
+Tanzania,Africa,2012,3,1,1,1,1
+Tanzania,Africa,2014,3,1,10,0,10
+Tanzania,Africa,2017,3,1,1,1,1
+Tanzania,Africa,2018,3,1,1,1,1
+Tanzania,Africa,2019,3,3,8,7,8
+Tanzania,Africa,2020,1,2,25,22,26
+Tanzania,Africa,2020,3,15,19,17,38
+Tanzania,Africa,2021,1,4,14,9,15
+Tanzania,Africa,2021,3,4,12,9,12
+Tanzania,Africa,2022,1,1,2,2,2
+Tanzania,Africa,2022,3,2,2,2,2
+Tanzania,Africa,2024,3,5,6,5,6
+Tanzania,Africa,2025,3,57,1009,408,2692
+Thailand,Asia,1989,1,1,4,4,4
+Thailand,Asia,1989,3,2,2,2,6
+Thailand,Asia,1990,1,3,19,19,30
+Thailand,Asia,1990,3,1,1,1,1
+Thailand,Asia,1991,2,1,2,2,2
+Thailand,Asia,1992,3,1,0,0,3
+Thailand,Asia,1993,3,2,1,1,7
+Thailand,Asia,1994,1,1,1,1,1
+Thailand,Asia,1995,1,5,7,7,31
+Thailand,Asia,1995,2,1,3,3,3
+Thailand,Asia,1995,3,1,2,2,2
+Thailand,Asia,1996,2,1,1,1,1
+Thailand,Asia,1997,1,1,1,1,1
+Thailand,Asia,1997,3,2,6,6,6
+Thailand,Asia,1998,1,4,12,12,12
+Thailand,Asia,1999,3,1,1,1,1
+Thailand,Asia,2000,1,1,8,8,8
+Thailand,Asia,2001,1,3,25,25,25
+Thailand,Asia,2002,1,1,23,23,23
+Thailand,Asia,2003,1,16,26,26,27
+Thailand,Asia,2004,1,66,164,162,170
+Thailand,Asia,2004,3,60,146,146,147
+Thailand,Asia,2005,1,175,208,205,215
+Thailand,Asia,2005,3,259,286,285,299
+Thailand,Asia,2006,1,160,212,212,217
+Thailand,Asia,2006,3,285,329,329,329
+Thailand,Asia,2007,1,124,198,198,207
+Thailand,Asia,2007,3,243,320,320,323
+Thailand,Asia,2008,1,93,148,148,151
+Thailand,Asia,2008,3,131,180,180,180
+Thailand,Asia,2009,1,78,138,135,138
+Thailand,Asia,2009,3,91,120,118,131
+Thailand,Asia,2010,1,60,83,81,86
+Thailand,Asia,2010,3,97,138,138,139
+Thailand,Asia,2011,1,102,162,162,168
+Thailand,Asia,2011,3,75,115,115,134
+Thailand,Asia,2012,1,78,131,131,132
+Thailand,Asia,2012,3,63,113,111,134
+Thailand,Asia,2013,1,96,189,188,192
+Thailand,Asia,2013,3,40,60,60,60
+Thailand,Asia,2014,1,40,68,62,72
+Thailand,Asia,2014,3,31,32,25,41
+Thailand,Asia,2015,1,34,57,56,57
+Thailand,Asia,2015,3,21,27,22,33
+Thailand,Asia,2016,1,34,50,49,50
+Thailand,Asia,2016,3,15,19,18,19
+Thailand,Asia,2017,1,23,43,43,43
+Thailand,Asia,2017,3,4,7,7,8
+Thailand,Asia,2018,1,24,36,27,36
+Thailand,Asia,2018,3,16,25,25,28
+Thailand,Asia,2019,1,24,55,54,55
+Thailand,Asia,2019,3,3,5,5,5
+Thailand,Asia,2020,1,32,46,37,47
+Thailand,Asia,2020,3,1,1,1,1
+Thailand,Asia,2021,1,27,38,30,38
+Thailand,Asia,2021,3,1,3,3,3
+Thailand,Asia,2022,1,21,29,23,29
+Thailand,Asia,2022,3,5,7,1,8
+Thailand,Asia,2023,1,22,30,19,30
+Thailand,Asia,2023,3,3,1,0,3
+Thailand,Asia,2024,1,26,34,28,36
+Thailand,Asia,2024,3,5,5,4,6
+Thailand,Asia,2025,1,65,113,93,137
+Thailand,Asia,2025,3,7,9,8,9
+Togo,Africa,1991,2,1,31,31,31
+Togo,Africa,1991,3,3,32,30,32
+Togo,Africa,1992,3,2,5,5,5
+Togo,Africa,1993,3,3,48,19,58
+Togo,Africa,1998,3,4,9,9,9
+Togo,Africa,2005,3,93,436,436,461
+Togo,Africa,2019,3,1,1,1,1
+Togo,Africa,2022,1,4,34,19,59
+Togo,Africa,2022,3,4,28,28,28
+Togo,Africa,2023,1,12,29,29,48
+Togo,Africa,2023,3,8,47,47,47
+Togo,Africa,2024,1,10,46,46,53
+Togo,Africa,2024,3,5,22,22,22
+Togo,Africa,2025,1,5,69,18,69
+Trinidad and Tobago,Americas,1990,1,3,39,32,55
+Tunisia,Africa,2002,3,1,21,21,21
+Tunisia,Africa,2011,1,2,8,8,13
+Tunisia,Africa,2012,1,2,3,3,3
+Tunisia,Africa,2013,1,8,29,29,30
+Tunisia,Africa,2014,1,22,51,51,61
+Tunisia,Africa,2015,1,23,77,77,79
+Tunisia,Africa,2015,3,3,60,60,60
+Tunisia,Africa,2016,1,15,88,88,89
+Tunisia,Africa,2017,1,10,15,12,21
+Tunisia,Africa,2018,1,12,24,23,24
+Tunisia,Africa,2018,3,1,1,0,1
+Tunisia,Africa,2019,1,9,20,20,20
+Tunisia,Africa,2020,1,5,12,12,12
+Tunisia,Africa,2021,1,9,18,18,19
+Tunisia,Africa,2022,1,1,3,3,3
+Tunisia,Africa,2023,1,1,3,3,3
+Turkey,Middle East,1989,1,163,442,442,442
+Turkey,Middle East,1989,3,38,96,96,96
+Turkey,Middle East,1990,1,187,544,532,544
+Turkey,Middle East,1990,3,36,86,86,86
+Turkey,Middle East,1991,1,140,397,397,402
+Turkey,Middle East,1991,3,18,51,51,51
+Turkey,Middle East,1992,1,285,1710,1710,1723
+Turkey,Middle East,1992,3,56,216,205,216
+Turkey,Middle East,1993,1,397,2346,2346,3553
+Turkey,Middle East,1993,3,103,419,419,421
+Turkey,Middle East,1994,1,589,3975,3975,4079
+Turkey,Middle East,1994,3,49,207,207,211
+Turkey,Middle East,1995,1,798,3586,3579,4284
+Turkey,Middle East,1995,3,18,64,64,64
+Turkey,Middle East,1996,1,637,3776,3774,3868
+Turkey,Middle East,1996,3,10,35,25,35
+Turkey,Middle East,1997,1,492,2581,2578,2694
+Turkey,Middle East,1997,3,6,19,19,19
+Turkey,Middle East,1998,1,320,2033,2032,2039
+Turkey,Middle East,1998,3,8,25,25,25
+Turkey,Middle East,1999,1,257,1116,1116,1193
+Turkey,Middle East,1999,3,10,39,39,39
+Turkey,Middle East,2000,1,33,153,153,157
+Turkey,Middle East,2001,1,49,139,139,154
+Turkey,Middle East,2002,1,39,55,55,59
+Turkey,Middle East,2003,1,66,162,162,164
+Turkey,Middle East,2003,3,4,45,45,45
+Turkey,Middle East,2004,1,162,273,273,411
+Turkey,Middle East,2004,3,1,1,1,1
+Turkey,Middle East,2005,1,162,393,391,424
+Turkey,Middle East,2006,1,131,317,317,368
+Turkey,Middle East,2007,1,193,631,625,654
+Turkey,Middle East,2007,3,5,7,7,8
+Turkey,Middle East,2008,1,161,541,527,556
+Turkey,Middle East,2008,3,5,17,17,23
+Turkey,Middle East,2009,1,79,195,190,195
+Turkey,Middle East,2010,1,78,234,225,292
+Turkey,Middle East,2011,1,114,410,409,437
+Turkey,Middle East,2011,3,2,1,1,2
+Turkey,Middle East,2012,1,140,788,788,801
+Turkey,Middle East,2012,3,1,1,1,1
+Turkey,Middle East,2013,1,5,20,20,24
+Turkey,Middle East,2013,2,3,3,3,3
+Turkey,Middle East,2013,3,1,52,0,53
+Turkey,Middle East,2014,1,8,11,10,12
+Turkey,Middle East,2015,1,224,915,910,1104
+Turkey,Middle East,2015,3,8,146,146,146
+Turkey,Middle East,2016,1,228,1445,1445,1541
+Turkey,Middle East,2016,3,9,120,120,120
+Turkey,Middle East,2017,1,61,420,420,434
+Turkey,Middle East,2017,3,6,47,47,47
+Turkey,Middle East,2018,1,176,453,453,454
+Turkey,Middle East,2018,2,5,7,5,18
+Turkey,Middle East,2019,1,137,284,284,299
+Turkey,Middle East,2019,2,7,21,21,21
+Turkey,Middle East,2019,3,2,9,9,9
+Turkey,Middle East,2020,1,114,217,217,227
+Turkey,Middle East,2020,3,5,13,13,13
+Turkey,Middle East,2021,1,82,135,135,153
+Turkey,Middle East,2021,2,2,2,2,2
+Turkey,Middle East,2022,1,61,96,96,109
+Turkey,Middle East,2022,2,2,4,4,4
+Turkey,Middle East,2022,3,2,7,7,7
+Turkey,Middle East,2023,1,56,106,106,112
+Turkey,Middle East,2023,3,2,2,2,2
+Turkey,Middle East,2024,1,25,37,37,46
+Turkey,Middle East,2024,3,3,6,6,6
+Turkey,Middle East,2025,1,2,10,9,10
+Turkey,Middle East,2025,3,1,1,1,1
+Uganda,Africa,1989,1,18,1022,1022,1043
+Uganda,Africa,1989,3,6,35,35,67
+Uganda,Africa,1990,1,15,626,626,638
+Uganda,Africa,1990,3,19,183,183,183
+Uganda,Africa,1991,1,9,857,857,857
+Uganda,Africa,1991,3,12,161,161,161
+Uganda,Africa,1992,1,2,72,72,72
+Uganda,Africa,1992,2,2,4,4,4
+Uganda,Africa,1994,1,13,150,150,227
+Uganda,Africa,1994,3,5,10,10,13
+Uganda,Africa,1995,1,16,265,265,302
+Uganda,Africa,1995,3,4,272,272,282
+Uganda,Africa,1996,1,58,1186,1186,1532
+Uganda,Africa,1996,3,62,612,612,692
+Uganda,Africa,1997,1,53,738,738,1029
+Uganda,Africa,1997,3,23,576,576,576
+Uganda,Africa,1998,1,70,767,767,980
+Uganda,Africa,1998,2,4,138,138,138
+Uganda,Africa,1998,3,47,309,309,373
+Uganda,Africa,1999,1,32,352,352,352
+Uganda,Africa,1999,2,5,388,388,608
+Uganda,Africa,1999,3,52,284,276,324
+Uganda,Africa,2000,1,60,364,364,383
+Uganda,Africa,2000,2,17,701,701,701
+Uganda,Africa,2000,3,39,173,173,189
+Uganda,Africa,2001,1,31,108,108,156
+Uganda,Africa,2001,2,5,43,43,43
+Uganda,Africa,2001,3,19,61,61,82
+Uganda,Africa,2002,1,93,722,722,783
+Uganda,Africa,2002,2,2,17,17,17
+Uganda,Africa,2002,3,69,577,577,605
+Uganda,Africa,2003,1,93,633,632,1091
+Uganda,Africa,2003,2,26,360,360,544
+Uganda,Africa,2003,3,75,635,635,922
+Uganda,Africa,2004,1,199,1215,1214,1805
+Uganda,Africa,2004,2,6,42,42,55
+Uganda,Africa,2004,3,46,747,706,840
+Uganda,Africa,2005,1,163,610,610,729
+Uganda,Africa,2005,2,8,91,91,91
+Uganda,Africa,2005,3,50,221,221,227
+Uganda,Africa,2006,1,78,220,220,330
+Uganda,Africa,2006,2,7,65,65,65
+Uganda,Africa,2006,3,13,49,45,49
+Uganda,Africa,2007,1,11,93,93,149
+Uganda,Africa,2007,2,4,43,43,43
+Uganda,Africa,2007,3,6,20,20,43
+Uganda,Africa,2008,2,7,31,30,73
+Uganda,Africa,2008,3,1,1,1,1
+Uganda,Africa,2009,2,4,39,39,39
+Uganda,Africa,2009,3,2,20,20,20
+Uganda,Africa,2010,3,1,74,74,76
+Uganda,Africa,2014,3,1,7,7,7
+Uganda,Africa,2016,2,2,30,30,30
+Uganda,Africa,2017,1,1,0,0,1
+Uganda,Africa,2018,3,2,2,2,2
+Uganda,Africa,2019,3,2,2,2,2
+Uganda,Africa,2021,1,10,22,22,22
+Uganda,Africa,2021,3,2,1,1,2
+Uganda,Africa,2022,1,6,25,25,28
+Uganda,Africa,2023,1,6,22,17,22
+Uganda,Africa,2023,3,6,57,57,64
+Uganda,Africa,2024,3,2,2,0,2
+Uganda,Africa,2025,1,2,4,4,4
+Ukraine,Europe,2014,1,1302,4901,4778,5642
+Ukraine,Europe,2014,2,1,45,45,45
+Ukraine,Europe,2015,1,871,1894,1739,1951
+Ukraine,Europe,2016,1,514,699,488,768
+Ukraine,Europe,2017,1,216,447,422,497
+Ukraine,Europe,2018,1,153,243,168,257
+Ukraine,Europe,2019,1,199,311,259,311
+Ukraine,Europe,2020,1,145,196,113,257
+Ukraine,Europe,2021,1,167,208,167,213
+Ukraine,Europe,2022,1,7292,99472,72534,172383
+Ukraine,Europe,2022,3,210,1132,676,1691
+Ukraine,Europe,2023,1,10751,76154,70974,135001
+Ukraine,Europe,2023,3,7,313,12,416
+Ukraine,Europe,2024,1,11091,91762,72613,119372
+Ukraine,Europe,2024,3,11,17,13,19
+Ukraine,Europe,2025,1,7496,90323,83717,137314
+Ukraine,Europe,2025,3,8,22,8,22
+United Arab Emirates,Middle East,2010,1,1,1,1,1
+United Arab Emirates,Middle East,2022,1,1,3,3,3
+United Kingdom,Europe,1989,1,21,35,35,36
+United Kingdom,Europe,1989,3,6,6,6,6
+United Kingdom,Europe,1990,1,26,41,41,43
+United Kingdom,Europe,1990,3,6,6,6,6
+United Kingdom,Europe,1991,1,20,26,26,27
+United Kingdom,Europe,1991,3,12,12,12,12
+United Kingdom,Europe,1992,1,14,17,17,17
+United Kingdom,Europe,1992,3,16,22,22,22
+United Kingdom,Europe,1993,1,14,15,15,15
+United Kingdom,Europe,1993,3,20,32,32,32
+United Kingdom,Europe,1994,1,6,6,6,6
+United Kingdom,Europe,1994,3,10,10,10,10
+United Kingdom,Europe,1996,1,2,2,2,2
+United Kingdom,Europe,1997,1,2,3,3,3
+United Kingdom,Europe,1997,3,2,2,2,2
+United Kingdom,Europe,1998,1,1,29,29,29
+United Kingdom,Europe,1998,3,2,2,2,2
+United Kingdom,Europe,2000,3,1,1,1,1
+United Kingdom,Europe,2001,3,1,1,1,1
+United Kingdom,Europe,2002,3,4,3,3,4
+United Kingdom,Europe,2003,3,2,1,1,2
+United Kingdom,Europe,2004,3,1,1,1,1
+United Kingdom,Europe,2005,3,2,53,53,53
+United Kingdom,Europe,2006,3,1,0,0,1
+United Kingdom,Europe,2009,1,1,2,2,2
+United Kingdom,Europe,2009,3,1,0,0,1
+United Kingdom,Europe,2011,1,1,1,1,1
+United Kingdom,Europe,2019,1,2,2,2,2
+United Kingdom,Europe,2019,3,1,2,2,2
+United States of America,Americas,2001,1,2,233,233,233
+United States of America,Americas,2001,3,1,2753,2753,2753
+United States of America,Americas,2010,2,1,2,2,2
+United States of America,Americas,2014,3,1,1,1,1
+United States of America,Americas,2015,2,1,1,1,1
+United States of America,Americas,2015,3,2,14,14,15
+United States of America,Americas,2016,2,3,3,3,3
+United States of America,Americas,2016,3,5,6,6,6
+United States of America,Americas,2017,2,4,5,5,5
+United States of America,Americas,2017,3,6,13,13,13
+United States of America,Americas,2018,2,1,1,1,1
+United States of America,Americas,2018,3,2,1,1,2
+United States of America,Americas,2019,2,2,5,5,5
+United States of America,Americas,2019,3,1,0,0,1
+United States of America,Americas,2022,2,1,1,1,1
+Uzbekistan,Asia,1999,1,6,50,47,58
+Uzbekistan,Asia,2000,1,16,297,266,307
+Uzbekistan,Asia,2004,1,8,37,19,50
+Uzbekistan,Asia,2009,1,2,16,16,16
+Venezuela,Americas,1989,3,54,58,58,439
+Venezuela,Americas,1990,3,66,64,64,79
+Venezuela,Americas,1991,3,38,30,30,41
+Venezuela,Americas,1992,1,4,144,144,263
+Venezuela,Americas,1992,3,71,79,79,95
+Venezuela,Americas,1993,3,75,63,63,92
+Venezuela,Americas,1994,2,1,127,127,127
+Venezuela,Americas,1994,3,46,37,37,53
+Venezuela,Americas,1995,3,45,28,28,80
+Venezuela,Americas,1996,3,53,33,33,58
+Venezuela,Americas,1997,2,2,30,30,30
+Venezuela,Americas,1997,3,3,3,3,3
+Venezuela,Americas,1998,3,14,10,10,17
+Venezuela,Americas,1999,3,42,29,29,50
+Venezuela,Americas,2000,3,40,27,27,48
+Venezuela,Americas,2001,3,50,27,27,60
+Venezuela,Americas,2002,2,2,7,7,7
+Venezuela,Americas,2002,3,29,21,21,33
+Venezuela,Americas,2003,3,40,25,25,53
+Venezuela,Americas,2004,3,50,31,22,67
+Venezuela,Americas,2005,3,32,30,19,45
+Venezuela,Americas,2006,3,21,22,22,28
+Venezuela,Americas,2007,1,1,2,2,2
+Venezuela,Americas,2007,3,24,15,15,35
+Venezuela,Americas,2008,3,44,27,27,63
+Venezuela,Americas,2009,3,50,29,29,68
+Venezuela,Americas,2010,3,44,23,23,55
+Venezuela,Americas,2011,3,22,11,11,23
+Venezuela,Americas,2012,2,1,25,25,35
+Venezuela,Americas,2012,3,28,8,8,30
+Venezuela,Americas,2013,3,41,9,9,57
+Venezuela,Americas,2014,3,43,50,50,56
+Venezuela,Americas,2015,3,30,32,32,39
+Venezuela,Americas,2016,3,60,60,60,97
+Venezuela,Americas,2017,3,94,76,76,113
+Venezuela,Americas,2018,3,91,94,94,127
+Venezuela,Americas,2019,3,76,83,83,101
+Venezuela,Americas,2020,3,4,5,5,5
+Venezuela,Americas,2021,1,1,1,1,1
+Venezuela,Americas,2021,2,2,7,7,7
+Venezuela,Americas,2021,3,7,12,12,12
+Venezuela,Americas,2022,1,1,0,0,1
+Venezuela,Americas,2022,2,5,9,8,9
+Venezuela,Americas,2022,3,17,30,30,30
+Venezuela,Americas,2023,3,15,16,16,17
+Venezuela,Americas,2024,3,10,12,8,12
+Venezuela,Americas,2025,3,1,2,0,2
+Yemen (North Yemen),Middle East,1994,1,72,1489,1283,3253
+Yemen (North Yemen),Middle East,2002,1,1,2,2,2
+Yemen (North Yemen),Middle East,2003,2,1,6,6,6
+Yemen (North Yemen),Middle East,2004,2,2,29,28,30
+Yemen (North Yemen),Middle East,2007,3,2,6,4,6
+Yemen (North Yemen),Middle East,2008,1,7,54,54,132
+Yemen (North Yemen),Middle East,2008,2,2,62,62,62
+Yemen (North Yemen),Middle East,2008,3,4,8,4,8
+Yemen (North Yemen),Middle East,2009,1,97,1413,1288,1611
+Yemen (North Yemen),Middle East,2009,2,2,33,33,33
+Yemen (North Yemen),Middle East,2010,1,125,716,610,889
+Yemen (North Yemen),Middle East,2010,2,5,43,34,43
+Yemen (North Yemen),Middle East,2011,1,252,1699,1520,1748
+Yemen (North Yemen),Middle East,2011,2,30,619,263,1009
+Yemen (North Yemen),Middle East,2011,3,64,297,216,300
+Yemen (North Yemen),Middle East,2012,1,253,2462,2417,2568
+Yemen (North Yemen),Middle East,2012,2,30,533,309,583
+Yemen (North Yemen),Middle East,2012,3,2,2,2,2
+Yemen (North Yemen),Middle East,2013,1,129,599,593,667
+Yemen (North Yemen),Middle East,2013,2,26,275,139,373
+Yemen (North Yemen),Middle East,2014,1,251,1855,1810,2241
+Yemen (North Yemen),Middle East,2014,2,33,549,549,700
+Yemen (North Yemen),Middle East,2015,1,543,7761,7217,8872
+Yemen (North Yemen),Middle East,2015,2,60,387,385,396
+Yemen (North Yemen),Middle East,2015,3,6,19,13,19
+Yemen (North Yemen),Middle East,2016,1,244,3161,3036,3262
+Yemen (North Yemen),Middle East,2016,2,111,1008,1005,1028
+Yemen (North Yemen),Middle East,2016,3,3,3,3,3
+Yemen (North Yemen),Middle East,2017,1,301,3190,3016,3619
+Yemen (North Yemen),Middle East,2017,2,102,473,443,532
+Yemen (North Yemen),Middle East,2017,3,3,4,4,4
+Yemen (North Yemen),Middle East,2018,1,318,4704,4603,6816
+Yemen (North Yemen),Middle East,2018,2,75,350,284,414
+Yemen (North Yemen),Middle East,2018,3,2,2,2,2
+Yemen (North Yemen),Middle East,2019,1,225,2641,2107,3546
+Yemen (North Yemen),Middle East,2019,2,84,378,262,431
+Yemen (North Yemen),Middle East,2019,3,2,2,2,2
+Yemen (North Yemen),Middle East,2020,1,591,6311,3776,16295
+Yemen (North Yemen),Middle East,2020,2,63,406,338,459
+Yemen (North Yemen),Middle East,2020,3,8,52,32,53
+Yemen (North Yemen),Middle East,2021,1,730,23369,22114,33667
+Yemen (North Yemen),Middle East,2021,2,22,62,54,70
+Yemen (North Yemen),Middle East,2021,3,17,35,25,37
+Yemen (North Yemen),Middle East,2022,1,401,2940,2147,3622
+Yemen (North Yemen),Middle East,2022,2,44,259,222,285
+Yemen (North Yemen),Middle East,2022,3,11,26,17,29
+Yemen (North Yemen),Middle East,2023,1,273,816,740,4627
+Yemen (North Yemen),Middle East,2023,2,37,107,88,125
+Yemen (North Yemen),Middle East,2023,3,10,12,3,12
+Yemen (North Yemen),Middle East,2024,1,160,936,506,1031
+Yemen (North Yemen),Middle East,2024,2,25,67,57,74
+Yemen (North Yemen),Middle East,2024,3,10,27,14,48
+Yemen (North Yemen),Middle East,2025,1,323,1410,854,1741
+Yemen (North Yemen),Middle East,2025,2,63,262,182,264
+Yemen (North Yemen),Middle East,2025,3,34,46,12,51
+Zambia,Africa,1989,3,27,89,88,89
+Zambia,Africa,1990,3,9,40,40,40
+Zambia,Africa,1993,3,1,1,1,1
+Zambia,Africa,2000,3,1,1,1,1
+Zambia,Africa,2001,3,2,7,7,17
+Zimbabwe (Rhodesia),Africa,1989,1,1,4,4,4
+Zimbabwe (Rhodesia),Africa,1989,3,6,39,26,39
+Zimbabwe (Rhodesia),Africa,1990,3,3,14,14,14
+Zimbabwe (Rhodesia),Africa,1995,3,2,4,1,4
+Zimbabwe (Rhodesia),Africa,1998,3,1,1,1,1
+Zimbabwe (Rhodesia),Africa,1999,3,1,1,1,1
+Zimbabwe (Rhodesia),Africa,2001,3,1,0,0,1
+Zimbabwe (Rhodesia),Africa,2003,3,1,0,0,2
+Zimbabwe (Rhodesia),Africa,2007,3,2,0,0,7
+Zimbabwe (Rhodesia),Africa,2008,3,40,253,253,317
+Zimbabwe (Rhodesia),Africa,2009,3,1,0,0,1
+Zimbabwe (Rhodesia),Africa,2011,3,1,1,1,1
+Zimbabwe (Rhodesia),Africa,2012,3,1,1,1,1
+Zimbabwe (Rhodesia),Africa,2018,3,2,4,4,4
+Zimbabwe (Rhodesia),Africa,2019,3,8,8,8,9
+Zimbabwe (Rhodesia),Africa,2020,3,1,2,2,2

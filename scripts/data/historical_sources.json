@@ -1,0 +1,87 @@
+{
+  "cdb90": {
+    "title": "CDB90 battles database (HERO / CAA, 1990), cleaned by Jeffrey B. Arnold",
+    "publisher": "Jeffrey B. Arnold (github.com/jrnold/CDB90); original by the U.S. Army Concepts Analysis Agency",
+    "license": "CC0-1.0 (derived data); the original data is in the public domain",
+    "source_url": "https://github.com/jrnold/CDB90",
+    "version": "commit 8d984f1a1ede0d8aed857b330621773ce6dade20",
+    "columns": "CDB90_COLUMNS",
+    "reduction": "flat/battles.csv joined with the first relational/terrain.csv row of each battle; numbers as given, missing values empty",
+    "confidence": 0.6,
+    "reliability_notes": [
+      "Compiled in the 1980s from secondary histories; strengths and casualties of older battles are estimates and the CAA itself flagged data-quality problems.",
+      "Battles are division- to army-level engagements from 1600 to 1973 (one in 1982)."
+    ],
+    "missing_data": [
+      "6 of 660 battles lack a strength or casualty figure for one side",
+      "terrain codes are 0 (not available) for some battles"
+    ]
+  },
+  "ucdp_ged": {
+    "title": "UCDP Georeferenced Event Dataset (GED) Global version 26.1",
+    "publisher": "Uppsala Conflict Data Program, Uppsala University",
+    "license": "CC BY 4.0 (cite Sundberg & Melander 2013; Davies, Pettersson & Öberg 2025)",
+    "source_url": "https://ucdp.uu.se/downloads/ged/ged261-csv.zip",
+    "version": "26.1",
+    "columns": "UCDP_COLUMNS",
+    "reduction": "events summed per country, year and type of violence: event count and best / low / high fatality estimates",
+    "confidence": 0.8,
+    "reliability_notes": [
+      "Events coded from news and NGO reports; fatality figures are estimates with low and high bounds.",
+      "Only events with at least one fatality in a conflict reaching 25 battle-related deaths a year are included."
+    ],
+    "missing_data": [
+      "individual events, coordinates and actors are not kept in the reduced records"
+    ]
+  },
+  "fema_declarations": {
+    "title": "OpenFEMA Disaster Declarations Summaries v2",
+    "publisher": "U.S. Federal Emergency Management Agency",
+    "license": "Public domain (U.S. Government work); FEMA asks not to imply endorsement",
+    "source_url": "https://www.fema.gov/api/open/v2/DisasterDeclarationsSummaries",
+    "version": "v2, retrieved 2026-12-04",
+    "columns": "FEMA_COLUMNS",
+    "reduction": "weather incidents (hurricane, flood, severe / coastal / tropical storm) beginning 2011 or later, one row per declaration with its designated-area count and days from incident start to declaration",
+    "confidence": 0.9,
+    "reliability_notes": [
+      "Administrative records: dates are exact; incident periods are as declared, not as measured."
+    ],
+    "missing_data": [
+      "incident_end is empty for incidents FEMA still lists as continuing"
+    ]
+  },
+  "noaa_storm_events": {
+    "title": "NOAA NCEI Storm Events Database, details file for 2021",
+    "publisher": "NOAA National Centers for Environmental Information",
+    "license": "Public domain (U.S. Government work)",
+    "source_url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2021_c20261119.csv.gz",
+    "version": "d2021_c20261119",
+    "columns": "NOAA_COLUMNS",
+    "reduction": "Louisiana flood and wind events of 2021 with duration in hours (local standard time as recorded) and property damage in dollars",
+    "confidence": 0.8,
+    "reliability_notes": [
+      "Damage figures are estimates entered by National Weather Service offices."
+    ],
+    "missing_data": [
+      "damage_property_usd is empty where no estimate was entered"
+    ]
+  },
+  "oe417": {
+    "title": "DOE / EIA OE-417 Electric Emergency and Disturbance Reports, annual summaries 2011-2023",
+    "publisher": "U.S. Department of Energy (form OE-417), via Sierra Porta et al., Zenodo record 15507759",
+    "license": "Public domain (U.S. Government work); republished on Zenodo under CC BY 4.0",
+    "source_url": "https://zenodo.org/records/15507759",
+    "version": "Zenodo 15507759 (2025-05-25)",
+    "columns": "OE417_COLUMNS",
+    "reduction": "every event of the 2011-2023 annual summaries with its duration in hours when both ends are known",
+    "confidence": 0.7,
+    "reliability_notes": [
+      "Self-reported by utilities within hours of an event; restoration is the reported time most customers were restored.",
+      "www.eia.gov refused automated requests, so the files come from a research republication; their content was not compared with the EIA originals."
+    ],
+    "missing_data": [
+      "restoration time, demand loss or customers are 'Unknown' for part of the events",
+      "years before 2011 use another layout and are not reduced"
+    ]
+  }
+}

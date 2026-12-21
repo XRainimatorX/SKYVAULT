@@ -1,0 +1,103 @@
+{
+  "catalog_id": "worldgen_sites",
+  "version": "1.0",
+  "description": "The places a generated world can stand on. Each site is a committed domain spec (the standard format the domain builders read); world generation changes only the fields its draft names and keeps the rest of the template. Aliases are what a request may call the place, in English and Traditional Chinese.",
+  "sites": [
+    {
+      "site_id": "junction",
+      "domain": "military",
+      "template": "data/domains/military/scenarios/military_junction_001.json",
+      "attacker": "RED",
+      "defender": "BLUE",
+      "aliases": ["road junction", "junction", "bridge", "river crossing", "路口", "橋", "渡河"],
+      "description": "A road junction across a single bridge over a river; the attacker comes from the west."
+    },
+    {
+      "site_id": "mountain",
+      "domain": "military",
+      "template": "data/domains/military/scenarios/military_mountain_001.json",
+      "attacker": "RED",
+      "defender": "BLUE",
+      "aliases": ["ridge", "mountain", "hill", "uphill", "山脊", "山地", "高地"],
+      "description": "A ridge between rocks; the defender is dug in on the high ground."
+    },
+    {
+      "site_id": "open_field",
+      "domain": "military",
+      "template": "data/domains/military/scenarios/military_squad_001.json",
+      "attacker": "RED",
+      "defender": "BLUE",
+      "aliases": ["open ground", "open field", "forest patches", "meeting engagement", "開闊地", "平原", "遭遇戰"],
+      "description": "Open ground with patches of forest."
+    },
+    {
+      "site_id": "courtyard",
+      "domain": "military",
+      "template": "data/domains/military/scenarios/military_urban_001.json",
+      "attacker": "RED",
+      "defender": "BLUE",
+      "aliases": ["courtyard", "urban", "buildings", "town block", "庭院", "城鎮", "巷戰", "建築群"],
+      "description": "A courtyard inside a ring of buildings."
+    },
+    {
+      "site_id": "gettysburg",
+      "domain": "military",
+      "template": "data/domains/military/scenarios/military_gettysburg_001.json",
+      "attacker": "RED",
+      "defender": "BLUE",
+      "aliases": ["gettysburg", "cemetery ridge", "pennsylvania", "蓋茨堡", "葛底斯堡"],
+      "description": "The real ground south of Gettysburg (OpenStreetMap and USGS elevation, 100 m cells), high ground in the south-east.",
+      "real_data": {"geo_site": "gettysburg", "historical": {"dataset": "cdb90", "record": "199"}}
+    },
+    {
+      "site_id": "harbor_city",
+      "domain": "city",
+      "template": "data/domains/city/scenarios/city_takeover_001.json",
+      "aliases": ["the city", "harbor city", "old center", "market quarter", "industrial works", "港市", "舊城區", "市場區", "工業區"],
+      "description": "A fictional harbour city of eight districts with one power plant and four substations.",
+      "places": {
+        "center": ["Old Center", "舊城區"],
+        "market": ["Market Quarter", "市場區"],
+        "harbor": ["Harbor", "港區"],
+        "north": ["North Residential", "北住宅區"],
+        "east": ["East Residential", "東住宅區"],
+        "south": ["South Slums", "南貧民區"],
+        "west": ["West Suburbs", "西郊"],
+        "works": ["Industrial Works", "工業區"],
+        "sub_center": ["Old Center substation", "舊城區變電站"],
+        "sub_north": ["North substation", "北變電站"],
+        "sub_south": ["South substation", "南變電站"],
+        "sub_works": ["Works substation", "工業區變電站"]
+      }
+    },
+    {
+      "site_id": "new_orleans",
+      "domain": "city",
+      "template": "data/domains/city/geo/geo_new_orleans_001.json",
+      "aliases": ["new orleans", "louisiana", "nola", "紐奧良", "新奧爾良"],
+      "description": "New Orleans on its real districts, substations and roads (OpenStreetMap); six-hour phases.",
+      "real_data": {"geo_site": "new_orleans", "historical": {"dataset": "noaa_storm_events"}},
+      "places": {
+        "new_orleans_east": ["New Orleans East", "紐奧良東區"],
+        "french_quarter": ["French Quarter", "法國區"],
+        "gentilly": ["Gentilly"],
+        "lakeshore": ["Lakeshore"],
+        "mid_city": ["Mid-City"],
+        "bywater": ["Bywater"],
+        "uptown": ["Uptown"],
+        "garden_district": ["Garden District"]
+      }
+    },
+    {
+      "site_id": "power_station",
+      "domain": "airspace",
+      "template": "data/domains/airspace/scenarios/airspace_defence_001.json",
+      "aliases": ["power station", "command post", "drone", "air defence", "air defense", "發電廠", "指揮所", "無人機", "防空"],
+      "description": "A power station and a command post on a 20 x 20 grid with radars, guns and a missile launcher.",
+      "places": {
+        "power_station": ["power station", "發電廠"],
+        "command_post": ["command post", "指揮所"]
+      }
+    }
+  ]
+}

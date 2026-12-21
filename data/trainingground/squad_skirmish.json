@@ -1,0 +1,90 @@
+{
+  "generator_id": "squad_skirmish",
+  "version": "1.0",
+  "description": "Squad-size seize / hold fights for the TAC ANGEL training ground (Phase 25): the learner (RED) takes an objective near the east edge from a defending BLUE. Maps are the committed military maps, the real Gettysburg ground among them, and procedural fields. The learner's doctrine and command are fixed (the learner decides for its side; doctrine only steers the baseline policy); the opponent's doctrine varies.",
+  "learner": "RED",
+  "opponent": "BLUE",
+  "max_ticks": 25,
+  "maps": [
+    {
+      "id": "urban",
+      "source": "spec",
+      "spec": "military_urban_001"
+    },
+    {
+      "id": "junction",
+      "source": "spec",
+      "spec": "military_junction_001"
+    },
+    {
+      "id": "mountain",
+      "source": "spec",
+      "spec": "military_mountain_001"
+    },
+    {
+      "id": "gettysburg",
+      "source": "spec",
+      "spec": "military_gettysburg_001"
+    },
+    {
+      "id": "open_field",
+      "source": "procedural",
+      "width": 14,
+      "height": 10,
+      "terrain": {
+        "forest": 0.15,
+        "hill": 0.08
+      }
+    },
+    {
+      "id": "village",
+      "source": "procedural",
+      "width": 12,
+      "height": 10,
+      "terrain": {
+        "building": 0.2,
+        "rubble": 0.05
+      }
+    }
+  ],
+  "sides": {
+    "RED": {
+      "units": [
+        4,
+        7
+      ],
+      "types": {
+        "rifleman": 4,
+        "machine_gunner": 1,
+        "marksman": 1,
+        "squad_leader": 1,
+        "logistics": 1
+      },
+      "doctrines": [
+        "aggressive"
+      ],
+      "command": [
+        "radio"
+      ]
+    },
+    "BLUE": {
+      "units": [
+        3,
+        5
+      ],
+      "types": {
+        "rifleman": 3,
+        "machine_gunner": 1,
+        "marksman": 1
+      },
+      "doctrines": [
+        "aggressive",
+        "defensive",
+        "overwatch"
+      ],
+      "command": [
+        "radio"
+      ]
+    }
+  }
+}

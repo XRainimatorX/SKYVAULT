@@ -1,0 +1,90 @@
+{
+  "criteria_id": "historical_validation",
+  "version": "1.0",
+  "registered": "2026-12-04",
+  "issue": 40,
+  "note": "Registered before any validation result is computed (issue #40, design boundary 1). A change to a standard is a new version: the old version and its results stay in this file's history and in ADR 026.",
+  "cases": {
+    "military_cdb90": {
+      "description": "CDB90 battles replayed in the military pack: who wins and what each side loses.",
+      "dataset": "cdb90",
+      "selection": "attacker_str, defender_str, attacker_cas and defender_cas present and positive; wina in {1, 0, -1}",
+      "split": {"test": "isqno % 3 == 0", "train": "isqno % 3 != 0"},
+      "seeds": [1, 2, 3],
+      "harness": {
+        "width": 18,
+        "height": 12,
+        "units": 16,
+        "max_ticks": 30,
+        "attacker": {"doctrine": "aggressive", "command": "radio", "units": ["rifleman", "rifleman", "machine_gunner"]},
+        "defender": {"doctrine": "defensive", "command": "radio", "units": ["rifleman", "machine_gunner"]},
+        "terrain": {
+          "terra1": {"G": {"hill": 0.2}, "R": {"hill": 0.1}},
+          "terra2": {"M": {"forest": 0.2}},
+          "terra3": {"U": {"building": 0.3}, "M": {"water": 0.1}}
+        },
+        "posture_cover": {"FD": "building", "PD": "rubble", "HD": "hill"},
+        "scaling": "the defender gets round(units / (1 + force_ratio)) units (2 to 10), the attacker round(defender units x force_ratio) (1 to 16); the historical force ratio is attacker_str / defender_str",
+        "model_attacker_win": "the attacker's seize succeeds, or at the end the defender keeps a smaller share of its starting hp than the attacker does",
+        "model_exchange_ratio": "(attacker hp lost + 1) / (defender hp lost + 1), geometric mean over seeds",
+        "historical_attacker_win": "wina == 1 (a draw counts as no attacker win)",
+        "historical_exchange_ratio": "attacker_cas / defender_cas"
+      },
+      "assumptions": [
+        "Division- and corps-level battles are compared with a squad-scale model only through scale-free quantities: outcome, exchange ratio and their trend with force ratio.",
+        "Strength is scaled to 16 units at the historical force ratio; hp lost stands for casualties."
+      ],
+      "metrics": {
+        "outcome_skill": {
+          "description": "Brier skill score of the model's attacker-win probability on the test battles, against always predicting the training set's attacker-win rate",
+          "baseline": "training-set base rate",
+          "standard": ">= 0.0"
+        },
+        "exchange_skill": {
+          "description": "1 - median |log10(model / historical exchange ratio)| / median |log10(historical exchange ratio)| on the test battles",
+          "baseline": "an exchange ratio of 1:1",
+          "standard": ">= 0.0"
+        },
+        "exchange_trend": {
+          "description": "Spearman correlation of force ratio with the exchange ratio on the test battles: the model's has the historical sign and lies within 0.3 of it",
+          "baseline": "the historical correlation",
+          "standard": "same sign and |model - historical| <= 0.3"
+        }
+      },
+      "calibration": {
+        "allowed_parameters": ["morale.*", "logistics.*", "units.*.ammo", "weapons.*.accuracy", "weapons.*.damage"],
+        "rule": "Fit only on the training battles; adopt only if every test standard passes; otherwise keep the pack as it was and mark the case not validated."
+      }
+    },
+    "city_outage_duration": {
+      "description": "How long a district stays dark in the city model against how long severe-weather outages lasted in the United States.",
+      "dataset": "oe417",
+      "selection": "event type mentions weather; at least 50,000 customers affected; restoration known and within 60 days",
+      "split": {"train": "years 2011-2017", "test": "years 2018-2023"},
+      "model": {
+        "scenarios": ["city_blackout_001/v0.1", "urban_crisis_test_001/v0.1"],
+        "seeds": [1, 2, 3, 4, 5],
+        "duration": "hours from a district losing power to it getting power back; a tick-clock city counts 6 hours a tick (calibration.json time), a phase-clock city its own time unit"
+      },
+      "assumptions": [
+        "An OE-417 event lasts until most customers are restored; a district's dark time stands for the restoration of the customers in it."
+      ],
+      "metrics": {
+        "median_in_iqr": {
+          "description": "The model's median district dark time lies inside the test events' interquartile range",
+          "baseline": "the test events' interquartile range",
+          "standard": "q25 <= model median <= q75"
+        },
+        "median_ratio": {
+          "description": "|log2(model median / test events' median)|",
+          "baseline": "the test events' median",
+          "standard": "<= 1.0 (within a factor of two)"
+        }
+      },
+      "calibration": {
+        "allowed_parameters": ["repair.failure_ticks"],
+        "rule": "Fit only on the 2011-2017 events; adopt only if every test standard passes; otherwise keep the rules as they were and mark the case not validated."
+      }
+    }
+  }
+}

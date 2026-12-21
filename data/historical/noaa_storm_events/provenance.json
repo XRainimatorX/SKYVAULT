@@ -1,0 +1,27 @@
+{
+  "scenario_id": null,
+  "sources": [
+    {
+      "source_id": "noaa_storm_events",
+      "source_type": "historical_record",
+      "timestamp": "2026-12-04",
+      "confidence": 0.8,
+      "version": "d2021_c20261119",
+      "modified_by": "scripts/data/extract_historical.py"
+    }
+  ],
+  "timestamps": {
+    "retrieved": "2026-12-04"
+  },
+  "confidence": {
+    "noaa_storm_events": 0.8
+  },
+  "modified_by": "scripts/data/extract_historical.py",
+  "input_version": "d2021_c20261119",
+  "reliability_notes": [
+    "Damage figures are estimates entered by National Weather Service offices."
+  ],
+  "missing_data": [
+    "damage_property_usd is empty where no estimate was entered"
+  ]
+}
