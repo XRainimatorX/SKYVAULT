@@ -2,7 +2,7 @@
 
 給下一個接手 SKYVAULT 的人。假設你沒參與過先前任何階段。
 
-先讀 [`architecture.md`](architecture.md) 了解系統怎麼運作 —— 這份文件只講「接手時要注意什麼」。
+先讀 [`architecture.md`](architecture.md) 了解系統怎麼運作 —— 這份文件只講「接手時要注意什麼」。接手的是 AI 代理的話，先讀 [`ai_handoff.md`](ai_handoff.md)（開發方法、雲端環境的操作、現在停在哪、下一步）。
 
 ---
 
@@ -256,6 +256,9 @@ Phase 26 再發現：**「有來源」要有反例：引用存在、卻沒說出
 | `data/trainingground/` | generator spec 改了要升 version（episode 的世界由 `generator:version:seed` 決定）；`cem_junction.json` 由 `scripts/dev/train_cem.py` 重產（約 4 分鐘），acceptance 會在五個測試 seed 上重跑它 |
 | 測試模組名稱 | tests/ 沒有 `__init__.py`，同名的 `test_*.py` 會讓整套收集停下 |
 | UI 路由的 404 | 只有 `NoSuchRun` 是 404；其他例外是 500。不要用 LookupError（KeyError 是它的子類） |
+| 世界生成的錄音 | `data/worldgen/recordings/` 以 sha256(messages + schema) 為鍵。改 `worldgen/extract.py` 的 prompt、`sites.json` 的 aliases / description 或 schema，錄音全部失效、驗收紅；那等於開新的 criteria 版本並重跑三個模型 |
+| 世界生成的模型 | 只能是 `data/worldgen/models.json` 登記、鐵律五項都為 true 的 open-weights 模型；權重不進 repo。`src/` 出現封閉 API 的 import、主機或相依，守護測試就紅 |
+| 換行 | `.gitattributes` 讓所有檔案以 LF checkout；歷史資料與錄音以 sha256 / 位元比對，不要改掉 |
 
 ---
 
